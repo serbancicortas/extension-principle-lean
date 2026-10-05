@@ -1,3 +1,3 @@
-import Mathlib
+import ExtensionPrinciple.StatementInterface
 
-/-! Setup smoke test. Mathematical formalization awaits the approved source. -/
+/-! Statement interfaces only. The main propositions remain unproved. -/

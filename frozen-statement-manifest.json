@@ -1,0 +1,147 @@
+{
+  "schema": "extension-principle-statement-freeze",
+  "schema_version": 1,
+  "revision": 3,
+  "state": "AUTHOR_APPROVED_FROZEN_INTERFACE",
+  "approval": {
+    "approved_by": "project user",
+    "approval_ref": "User instruction: revision-3 statement interface has passed external review and is approved for freezing",
+    "scope": "Current interface at the exact supplied SHA-256; no mathematical changes"
+  },
+  "workflow": {
+    "guidance": ".agents/skills/lean-statement-audit/SKILL.md",
+    "adaptation": "User-directed whole-module byte freeze of existing proposition definitions. The installed one-declaration theorem-anchor checker is not applicable to this multi-definition interface. No DRAFT_SORRY theorem or proof-sealing claim is introduced. This manifest records identity and approval, not a new independent mathematical audit."
+  },
+  "source": {
+    "path": "bounded-blueshift-extension.tex",
+    "sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+    "sole_mathematical_source": true,
+    "main_statement_lines": [
+      119,
+      131
+    ],
+    "standing_assumptions_lines": [
+      58,
+      117
+    ],
+    "continuation_application_lines": [
+      1924,
+      1963
+    ]
+  },
+  "artifacts": [
+    {
+      "path": "ExtensionPrinciple/StatementInterface.lean",
+      "sha256": "3821030d7706d7274851e790cb81dbf32c9c1bd58d20b8a7485a3cac167276f4",
+      "role": "Single owned frozen interface artifact; pins all supporting definitions and both target bodies as the project definition closure"
+    },
+    {
+      "path": "ExtensionPrinciple.lean",
+      "sha256": "d3aad5e2ee779fde20527466699400c5f35a0c1c1e77ba6b12e60babe87f1714",
+      "role": "Top-level interface import"
+    }
+  ],
+  "targets": [
+    {
+      "id": "uniformly_bounded_blueshift_implies_mu_decay_v3",
+      "export": "ExtensionPrinciple.uniformly_bounded_blueshift_implies_mu_decay",
+      "kind": "def : Prop",
+      "state": "FROZEN_UNPROVED_PROPOSITION",
+      "path": "ExtensionPrinciple/StatementInterface.lean",
+      "lines": [
+        276,
+        295
+      ],
+      "declaration_sha256": "a4433a918fdab7e5a19b4416ec2389447e9ac74b46e9b2481a8d3cd4094b7150",
+      "declaration_hash_convention": "UTF-8 bytes from def through last body token; excludes following newline",
+      "proof_begun": false,
+      "bv_hypotheses": [
+        "ExtensionPrinciple.AlphaRatioULaw",
+        "ExtensionPrinciple.WeightedAlphaDerivativeULaw"
+      ]
+    },
+    {
+      "id": "uniformly_bounded_blueshift_and_continuation_v3",
+      "export": "ExtensionPrinciple.uniformly_bounded_blueshift_and_continuation",
+      "kind": "def : Prop",
+      "state": "FROZEN_UNPROVED_PROPOSITION",
+      "path": "ExtensionPrinciple/StatementInterface.lean",
+      "lines": [
+        299,
+        320
+      ],
+      "declaration_sha256": "2920af3af9bf293cd2a562274c8c9ff65eab37ac19324dd2eec5ebf32913cb06",
+      "declaration_hash_convention": "UTF-8 bytes from def through last body token; excludes following newline",
+      "proof_begun": false,
+      "bv_hypotheses": [
+        "ExtensionPrinciple.AlphaRatioULaw",
+        "ExtensionPrinciple.WeightedAlphaDerivativeULaw",
+        "ExtensionPrinciple.BVContinuation51",
+        "ExtensionPrinciple.BVUniqueness31"
+      ]
+    }
+  ],
+  "explicit_bv_black_boxes": [
+    {
+      "reference": "BV (4.10a), p.1164",
+      "export": "ExtensionPrinciple.AlphaRatioULaw",
+      "source_use_lines": [
+        379,
+        396
+      ]
+    },
+    {
+      "reference": "BV (5.2), p.1173",
+      "export": "ExtensionPrinciple.WeightedAlphaDerivativeULaw",
+      "source_use_lines": [
+        711,
+        739
+      ]
+    },
+    {
+      "reference": "BV Theorem 5.1, p.1172",
+      "export": "ExtensionPrinciple.BVContinuation51",
+      "source_use_lines": [
+        1924,
+        1957
+      ],
+      "boundary": "Returned normalized C1 solution on closedTriangle 0 w1 with vstar < w1"
+    },
+    {
+      "reference": "BV Theorem 3.1, p.1148",
+      "export": "ExtensionPrinciple.BVUniqueness31",
+      "source_use_lines": [
+        1957,
+        1963
+      ],
+      "boundary": "Admissible closed development triangles based at 0; same C1 initial alpha datum; agreement on actual intersection"
+    }
+  ],
+  "trust_policy": {
+    "imported_bv_results": "Explicit types of hypotheses only; not global axioms and not proved here",
+    "other_imported_equations": "All ten primitive differential laws remain explicit target premises",
+    "internal_estimates": "Remain proof obligations; not added as premises",
+    "uniform_bounds": "BVC1ClassBounds belongs to NormalizedC1Solution, not the original punctured-solution premises; obtain internally on smaller closed triangles by compactness"
+  },
+  "proof_status": {
+    "main_proof_begun": false,
+    "targets_proved": false,
+    "global_axioms_introduced": false,
+    "sorry_introduced": false,
+    "internal_obligations": [
+      "translation to base 0 and back",
+      "C1 alpha cutoff extension",
+      "smaller closed-triangle bounds by compactness",
+      "decay estimates and full-triangle limit",
+      "application of explicit BV continuation and uniqueness inputs",
+      "boundary continuity and restriction to smaller closed triangle"
+    ]
+  },
+  "verification": {
+    "build_command": "bash scripts/lake.sh build",
+    "parallelism_cpus": 2,
+    "hashes": "Verify source and all artifacts before commit; exact-byte preservation required",
+    "build_result": "PASS: Build completed successfully (8961 jobs)."
+  },
+  "change_policy": "Any change to frozen source, interface bodies, target declarations or supporting definitions requires explicit user approval of a versioned successor; no in-place mathematical revision."
+}
