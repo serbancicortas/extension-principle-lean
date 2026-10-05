@@ -1,0 +1,17 @@
+.lake
+.agents/skills/
+.claude/skills/
+.codex/
+.aws/
+.env
+.env.*
+*.log
+*.olean
+*.ilean
+__pycache__/
+scratch/
+tmp/
+audits/
+audit/
+auxiliary-papers/
+research-bundles/

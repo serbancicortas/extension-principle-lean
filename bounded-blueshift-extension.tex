@@ -1,0 +1,2083 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\newcommand{\dd}{\mathrm{d}}
+\allowdisplaybreaks[1]
+\emergencystretch=1em
+\title{Uniformly bounded blueshift and continuation at the centre}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We prove a continuation criterion for the spherically symmetric
+Einstein--scalar field equations. If the complete blueshift integrals
+are bounded uniformly on the incoming null cones in the past of a
+central endpoint, then $2m/r$ tends to zero uniformly throughout its
+past triangle. Christodoulou's extension theorem then gives a $C^1$
+continuation. The solution is assumed to be $C^1$ in Christodoulou's
+sense before the endpoint, with $C^1$ characteristic datum $\alpha$.
+The uniform bound need not be small. The result does not cover the
+assumption that the blueshift is finite only on the past light cone
+of the endpoint, nor does the proof establish the criterion for
+arbitrary absolutely continuous characteristic data.
+\end{abstract}
+
+\section{Introduction and statement}
+
+Christodoulou's extension theorem gives continuation across a central
+endpoint if the mass ratio $2m/r$ is sufficiently small in a whole
+past triangle \cite[p.~1172, Theorem~5.1 and (5.1)]{ChristodoulouBV}.
+Finiteness of the blueshift on the single incoming cone ending at
+that point implies decay of the mass ratio along that cone
+\cite[p.~190, Lemma~2 and (2.3)]{ChristodoulouInstability}.
+These are different smallness statements. The purpose of this note
+is to obtain the required full-triangle decay under a uniform bound
+for the blueshift on all incoming cones in the past region.
+
+A related extension criterion is Singh's
+\cite[p.~200, Theorem~15]{SinghThesis}, presented there as joint
+work with Xinliang An and Haoyang Chen. It assumes a uniform bound
+for the incoming blueshift integrals and the additional restriction
+$\sup\mu\le3/8-\delta$. The scalar comparison below adapts
+Proposition~31 of that work. The continuation argument here is
+proved separately and does not impose that additional restriction.
+
+\subsection{Coordinates and regularity}
+
+We use $\operatorname{Ric}=2\,\dd\phi\otimes\dd\phi$ and the
+notation of \cite[pp.~1131, 1135--1137, (1.1c), (1.8),
+(1.11)--(1.17)]{ChristodoulouBV}:
+\begin{align}
+ \lambda&=\partial_vr,& \nu&=\partial_ur,& \mu&=\frac{2m}{r},
+                                                        \label{eq:est-notation}\\
+ \theta&=r\partial_v\phi,& \zeta&=r\partial_u\phi,&
+ \alpha&=\partial_v(r\phi)=\lambda\phi+\theta.\nonumber
+\end{align}
+Choose the double-null coordinates once, with matching labels on the
+regular axis, the endpoint at $(0,0)$, and initial radius gauge
+\[
+ r(u_i,v)=\frac{v-u_i}{2},\qquad \lambda(u_i,v)=\frac12.
+\]
+These conditions are compatible: the axis labels can be
+reparametrized simultaneously using the initial radius, and then
+translated to put the endpoint at zero; compare
+\cite[pp.~1135--1136]{ChristodoulouBV}. The region is
+\[
+ \mathcal Q=\{(u,v):u_i\le u<0,\ u\le v\le0\},
+ \qquad \Gamma=\{u=v\}.
+\]
+The coordinates $(u,v)$ and the meanings of $\nu,\lambda,\zeta,\theta$
+remain fixed. Section~\ref{sec:observation} uses one explicitly named
+auxiliary chart $(s,t)$ solely to prove a boundary estimate; its
+conclusion is expressed using a boundary measure independent of
+that chart. In particular, $u$ is never rescaled along a selected
+ray or when a smaller cylinder is considered.
+We assume a solution with a regular centre on this region, with
+\[
+ \lambda>0,\qquad \nu<0,\qquad 0\le\mu<1.
+\]
+On every compact regular subdomain, including its axis boundary,
+$\lambda,\nu,\phi,\theta,\zeta$ are $C^1$. This is the local
+regularity class in \cite[p.~1157, definition of a $C^1$ solution]
+{ChristodoulouBV}; its bounds $\inf\lambda>0$ and
+$\inf\nu>-\infty$ hold on these compact subdomains. They are not
+assumed uniformly up to $(0,0)$.
+The characteristic datum $\alpha$ on $u=u_i$ is $C^1$ on a
+neighborhood of $u_i\le v\le0$ in this fixed initial gauge. Its endpoint on $v=0$ has positive radius. No regularity at
+the missing central endpoint is assumed.
+
+At fixed $u$, write
+\begin{equation}\label{eq:est-alpha-prime}
+ \partial_r=\lambda^{-1}\partial_v.
+\end{equation}
+The radial derivative of $\alpha/\lambda$ used below is
+\begin{equation}\label{eq:alpha-prime-definition}
+ \alpha'=\partial_r\left(\frac\alpha\lambda\right),
+\end{equation}
+exactly as defined in \cite[p.~1173, immediately before (5.2)]
+{ChristodoulouBV}. In particular,
+\[
+ \frac\alpha\lambda=\phi+\frac\theta\lambda,
+ \qquad r\partial_r\left(\frac\theta\lambda\right)
+       =r\alpha'-\frac\theta\lambda.
+\]
+A partial $u$-derivative is taken at fixed $v$ unless a fixed-radius
+derivative is expressly indicated. A derivative of a boundary value,
+such as $\dd\psi(u,L)/\dd u$, is along $r=L$.
+
+\begin{theorem}\label{thm:main}
+Under these assumptions, suppose that
+\begin{equation}\label{eq:hypothesis}
+ \sup_{u_i<v<0}\int_{u_i}^{v}
+ \frac{\mu(-\nu)}{(1-\mu)r}(u,v)\,\dd u<\infty.
+\end{equation}
+Then
+\begin{equation}\label{eq:mu-limit}
+ \lim_{u\uparrow0}\ \sup_{u\le v\le0}\mu(u,v)=0.
+\end{equation}
+The solution consequently admits a $C^1$ continuation across
+$(0,0)$, by \cite[p.~1172, Theorem~5.1]{ChristodoulouBV}.
+\end{theorem}
+
+The integral in \eqref{eq:hypothesis} runs from the initial outgoing
+cone to the regular axis along $v=\mathrm{constant}$. It is unchanged
+by an increasing reparametrization of $u$. Its relation to the null
+expansion is the exact identity
+\[
+ \lambda(u,v)=\lambda(u_i,v)
+ \exp\left(-\int_{u_i}^{u}
+       \frac{\mu(-\nu)}{(1-\mu)r}(s,v)\,\dd s\right).
+\]
+Thus the hypothesis gives a uniform bound for the corresponding
+exponential factors. The corresponding characterization of a
+positive lower bound for $\lambda$ is stated in
+\cite[p.~1147, following the definition of a BV solution]{ChristodoulouBV}.
+The hypothesis also bounds the improper integral on $v=0$;
+the proof of this assertion is included below. Uniform decay of the
+integral tails on the other cones is not an assumption.
+
+\subsection{Strategy and relation to the BV argument}
+
+The organization from geometric bounds through scalar nonconcentration
+to continuation parallels \cite[Section~1.3.1 and Sections~3.3--3.5]
+{Cicortas2026}. The estimates below are for the four-dimensional
+system; no circular-symmetry estimate is imported.
+
+The proof has three parts. First, the uniform integral bound gives
+positive lower bounds for $\lambda$ and $1-\mu$. A comparison on a
+thin strip adjacent to an arbitrary incoming ray then bounds
+$\theta/\lambda$. This adapts Singh's running-maximum strip
+bootstrap \cite[pp.~205--209, Proposition~31, especially
+(7.27)--(7.29)]{SinghThesis}: control the scalar field near a cone
+where it is large and use the mass equation to rule out excessive
+concentration. Singh attributes the underlying bootstrap to Liu--Li~\cite{LiuLi2018}
+in footnote~1 on p.~205. Related comparison-and-concentration
+arguments occur in \cite[pp.~204--205, (2.63a)--(2.64) and
+(2.70b)--(2.72)]{ChristodoulouInstability}.
+Here the comparison is made inside an arbitrary incoming cone,
+without normalizing its outgoing coordinate, and the constants are
+uniform in that cone. The differentiated equation for $\alpha'$ is
+Christodoulou's equation \cite[p.~1173, (5.2)]{ChristodoulouBV}.
+Its integrating factor, together with the uniform blueshift bound,
+gives a bound for $r\alpha'$. Integrating the radial mass equation
+on an interval where $\theta/\lambda$ is comparable to its value at
+the right endpoint then gives
+\[
+ \left|\frac\theta\lambda\right|^3\le C\mu.
+\]
+This is the same interpolation principle used in
+\cite[p.~1175, (5.7)--(5.8)]{ChristodoulouBV}. The hypotheses used to
+close the estimates differ: in \cite[p.~1172, (5.1)]{ChristodoulouBV}
+smallness of $\mu$ on the whole triangle is already available. Here
+that smallness is the conclusion still to be proved.
+
+Second, on a cylinder $0\le r\le b$, we estimate its boundary
+energy in terms of the scalar data on $r=b$ during a time interval
+of length comparable to $b$. Elapsed time on that boundary is measured by
+$\dd\tau_b=(-\nu)(u,b)\dd u$; this does not change $u$. The estimate is uniform even when
+$m(u,b)/b$ is arbitrarily small. It yields decay, on successive
+intervals, of
+\[
+ \frac b2\left[
+    \left(\frac\theta\lambda\right)_b^2-\log(1-\mu_b)\right]
+\]
+up to an error controlled by the variation of
+$(\alpha/\lambda)_b$. The uniform boundary estimate in
+Section~\ref{sec:observation} is proved here; it is an additional
+argument, not an invocation of a result from the BV paper.
+
+Finally, finite blueshift on $v=0$ gives $m(u,0)=o(-u)$.
+If \eqref{eq:mu-limit} failed, radial mass monotonicity would confine
+all points with $\mu>\varepsilon$ to radii $o(-u)$. A dyadic
+selection produces a cylinder whose duration divided by its radius
+is arbitrarily large and whose exterior has $\mu\le\varepsilon$.
+The equation for $r\alpha'$ makes the variation of
+$(\alpha/\lambda)_b$ small after a specified waiting time. The
+boundary energy then decays below the mass required by a point
+with $\mu>\varepsilon$ inside that cylinder. This contradiction
+proves the full-triangle limit needed for Theorem~5.1.
+
+Constants in the proof may depend on the uniform integral bound
+and on the fixed initial data. The constants in the local boundary
+estimates depend only on the two geometric constants specified
+there. They are independent of the cylinder radius and of the
+small mass threshold used in the final contradiction.
+
+\subsection{The boundary identity driving the argument}
+\label{sec:central-identity}
+
+The principal identity is an exact balance law on a fixed-radius
+boundary. It is useful to state and derive it before the estimates.
+On $r=b$, define
+\begin{equation}\label{eq:central-Q}
+ Q_b(u)=\frac b2\left[
+       \left(\frac\theta\lambda\right)_b^2-\log(1-\mu_b)\right].
+\end{equation}
+Here and throughout this subsection, every ordinary derivative is
+tangential to $r=b$ and uses the original coordinate $u$.
+The identity is
+\begin{equation}\label{eq:central-identity}
+ \boxed{\displaystyle
+ \frac{\dd Q_b}{\dd u}
+ +\frac{b^2}{2(-\nu_b)}\left(\frac{\dd\phi_b}{\dd u}\right)^2
+ =b\left(\frac\theta\lambda\right)_b
+          \frac{\dd}{\dd u}\left(\frac\alpha\lambda\right)_b.}
+\end{equation}
+Its three terms are the change of boundary energy, a nonnegative
+scalar flux, and a term controlled by the variation of the trace
+$(\alpha/\lambda)_b$. No smallness assumption is used in this identity.
+
+\paragraph{The cancellation.}
+Since $v_b'=-\nu_b/\lambda_b$, the field equations give
+\begin{align*}
+ b\frac{\dd\phi_b}{\dd u}
+ &=\zeta_b-\nu_b\left(\frac\theta\lambda\right)_b,\\
+ \frac{\dd m_b}{\dd u}
+ &=\frac{1-\mu_b}{2}\left[
+       \frac{\zeta_b^2}{\nu_b}
+       -\nu_b\left(\frac\theta\lambda\right)_b^2\right].
+\end{align*}
+The logarithm in \eqref{eq:central-Q} is chosen precisely because
+\[
+ \frac{\dd}{\dd u}\left[-\frac b2\log(1-\mu_b)\right]
+ =\frac{1}{1-\mu_b}\frac{\dd m_b}{\dd u}.
+\]
+It cancels the factor $1-\mu_b$ in the mass flux. Next use
+$(\theta/\lambda)_b=(\alpha/\lambda)_b-\phi_b$.
+The terms left after differentiating its square combine exactly as
+\begin{align*}
+ \frac{1}{1-\mu_b}\frac{\dd m_b}{\dd u}
+ -b\left(\frac\theta\lambda\right)_b\frac{\dd\phi_b}{\dd u}
+ &=\frac{1}{2\nu_b}
+    \left[\zeta_b-\nu_b\left(\frac\theta\lambda\right)_b\right]^2\\
+ &=-\frac{b^2}{2(-\nu_b)}
+                    \left(\frac{\dd\phi_b}{\dd u}\right)^2.
+\end{align*}
+This proves \eqref{eq:central-identity}, including its sign and lapse
+factor, directly in the fixed chart.
+
+\paragraph{Why this is the right energy.}
+It controls both quantities needed at the end of the proof:
+\[
+ Q_b\ge m_b,\qquad
+ Q_b\ge\frac b2\left(\frac\theta\lambda\right)_b^2,
+\]
+because $-\log(1-\mu)\ge\mu$. It is also unchanged by adding a
+constant to $\phi$. The right side of \eqref{eq:central-identity}
+involves the derivative of $\alpha/\lambda$, whose total variation
+becomes small on the selected cylinder; the value of this trace
+itself need not be small. If that trace were constant, $Q_b$ would
+be nonincreasing, with its loss exactly equal to the integrated
+nonnegative term on the left.
+
+\paragraph{Why the identity still needs an estimate.}
+Monotonicity alone would allow a positive energy to remain while the
+flux is very small. Section~\ref{sec:observation} excludes this
+possibility uniformly in the mass ratio: over a boundary interval
+with $\int(-\nu_b)\dd u=Hb$, for a fixed sufficiently large $H$
+depending only on the geometric bounds, it controls $Q_b$ by the scalar flux
+and the variation of $(\alpha/\lambda)_b$. Combined with
+\eqref{eq:central-identity}, this gives
+\[
+ Q_b(a_1)\le qQ_b(a_0)+Cb\left[
+  \operatorname{TV}_{[a_0,a_1]}(\alpha/\lambda)_b\right]^2,
+ \qquad 0<q<1.
+\]
+This is the decay estimate used in the final contradiction. The
+uniform boundary estimate supplies the quantitative loss; the exact
+identity converts that loss into decay of an energy controlling the
+enclosed mass. Both ingredients are necessary.
+
+\subsection{The wave-map argument and the provenance of the identity}
+
+Christodoulou--Tahvildar-Zadeh's wave-map argument informed the
+search for an estimate excluding concentration. Its logarithmic
+multiplier controls kinetic energy near the axis; a separate
+target-space argument controls spatial energy
+\cite[Section~2, Lemma~2 and Corollary~2, pp.~38--40;
+Lemma~3, pp.~40--43]{CTZ1993}. A coupled logarithmic analogue was
+investigated during this work, but its remaining bulk terms did
+not have an established sign. That current is not used in the
+proof below.
+
+The exact boundary balance \eqref{eq:central-identity} does enter
+the proof. Its derivation above comes directly from the
+Einstein--scalar field equations. The related energy
+$\mathcal E_c=r[(\phi-c)^2-\log(1-\mu)]/2$, for a fixed scalar
+constant $c$, is used in Section~\ref{sec:observation} to prove the
+uniform boundary estimate. Thus the boundary identity and the
+wave-map logarithmic multiplier have distinct mathematical roles.
+We neither quote the boundary identity from that paper nor identify
+it with an unpublished identity.
+
+\subsection{Why \texorpdfstring{$C^1$}{C1} data suffice, and the limitation for AC data}
+
+The differentiated transport equation used below does not require
+$C^2$ regularity of the datum $\alpha$. On any compact characteristic
+rectangle in $r>0$, $1-\mu>0$, the first-order fields and $m$ are
+$C^1$, and
+\[
+ \frac\alpha\lambda(u,v)=\frac\alpha\lambda(u_0,v)
+ -\int_{u_0}^{u}
+   \frac{\mu\nu}{(1-\mu)r}\frac\theta\lambda(s,v)\,\dd s.
+\]
+The integrand has a continuous $v$-derivative. Difference quotients
+therefore converge uniformly on a smaller compact rectangle, so this
+identity can be differentiated under the integral in $v$.
+The resulting identity is continuously differentiable in $u$.
+This supplies the mixed derivative used to derive the equation for
+$\alpha'$, without assuming any pure second derivative of $\alpha$.
+The remaining estimates use first derivatives, characteristic
+integration, and continuity on compact regular sets. For example,
+$\psi=r(\phi-c)$ has $C^1$ first derivatives, since
+$\psi_v=\alpha-c\lambda$ and
+$\psi_u=\nu(\phi-c)+\zeta$. The boundary energy identities and
+the equation for $\psi_{uv}$ are consequently classical.
+At the regular axis,
+$\theta/\lambda=r\phi_r=O(r)$, $m=O(r^3)$, and $r\alpha'\to0$
+locally. None of these local assertions assumes uniform derivative
+bounds at the missing endpoint.
+
+The initial derivative bound needed in Section~\ref{sec:estimates} is
+\[
+ \sup_{u_i\le v\le0}
+ \left|\frac r\lambda
+       \partial_v\left(\frac\alpha\lambda\right)(u_i,v)\right|<\infty.
+\]
+The stated $C^1$ hypotheses give this bound. In Christodoulou's
+initial gauge $u=0$, $r=v/2$, writing the datum as $\alpha_0(v)$,
+the expression inside the absolute value is
+$2v\,\dd\alpha_0/\dd v$.
+Absolute continuity alone does not control it. For instance, a datum
+$\alpha_0(v)=\chi(v)|v-v_c|^\beta$, where $v_c>0$,
+$0<\beta<1$, and $\chi$ is a smooth cutoff equal to one near $v_c$,
+is absolutely continuous with finite total variation but has an
+unbounded weighted derivative there. The amplitude can be arbitrarily
+small. Thus the present estimates cannot be passed to general AC
+data merely by approximation: the constants depending on this initial
+derivative need not remain bounded. This is a limitation of the
+proof, not a counterexample to an AC continuation criterion.
+The final theorem we invoke is itself a $C^1$ theorem
+\cite[p.~1172, Theorem~5.1]{ChristodoulouBV}. No optimality of
+$C^1$ regularity is claimed here.
+
+
+\section{Uniform geometric and scalar estimates}
+\label{sec:estimates}
+
+The field equations \cite[p.~1137, (1.14)--(1.16)]{ChristodoulouBV}
+take the form
+\begin{align}
+ r_u&=\nu,&r_v&=\lambda,&
+ \lambda_u&=\frac{\mu\lambda\nu}{(1-\mu)r},&
+ \nu_v&=\frac{\mu\lambda\nu}{(1-\mu)r},
+                                             \label{eq:est-basic-geometry}\\
+ m_u&=\frac{(1-\mu)\zeta^2}{2\nu},&
+ m_v&=\frac{(1-\mu)\theta^2}{2\lambda},&
+ m_r&=\frac{1-\mu}{2}\left(\frac\theta\lambda\right)^2,
+                                             \label{eq:est-basic-mass}\\
+ \theta_u&=-\frac{\lambda\zeta}{r},&
+ \zeta_v&=-\frac{\nu\theta}{r},&
+ \left(\frac\alpha\lambda\right)_u
+   &=-\frac{\mu\nu}{(1-\mu)r}\frac\theta\lambda.
+                                             \label{eq:est-basic-wave}
+\end{align}
+The last identity is also \cite[p.~1164, (4.10a)]{ChristodoulouBV}.
+At the regular axis, $r=m=\theta=\zeta=0$, and we set $\mu=0$
+by continuity. We shall also use the
+following consequences of these equations:
+\begin{align}
+ \bigl(\log(1-\mu)\bigr)_u
+    &=-\frac{\zeta^2}{\nu r}
+                  +\frac{\mu\nu}{(1-\mu)r},
+                                             \label{eq:est-raychaudhuri}\\
+ \nu_r&=\frac{\mu\nu}{(1-\mu)r},&
+ \left(\log\frac{-\nu}{1-\mu}\right)_r
+    &=\frac1r\left(\frac\theta\lambda\right)^2,
+                                             \label{eq:est-radial-coefficients}\\
+ \partial_r\left(\frac{\mu\nu}{(1-\mu)r}\right)
+    &=\frac{\nu}{(1-\mu)r^2}
+          \left[\left(\frac\theta\lambda\right)^2-2\mu\right].
+                                             \label{eq:est-focusing-derivative}
+\end{align}
+Expressions involving division by $r$ are used for $r>0$ and extended
+to the regular axis by their regular-axis limits whenever needed.
+Fix $B_*<\infty$ such that
+\begin{equation}\label{eq:est-full-focusing}
+ \sup_{u_i<v<0}\int_{u_i}^{v}
+       \frac{-\mu\nu}{(1-\mu)r}(u,v)\,\dd u\le B_*.
+\end{equation}
+
+\begin{lemma}[Geometric estimates]\label{lem:est-geometry}
+There are constants $\ell,\Lambda,\kappa>0$ such that
+\begin{equation}\label{eq:est-geometric-bounds}
+ \ell\le\lambda\le\Lambda,\qquad
+ \kappa\le1-\mu\le1.
+\end{equation}
+In the gauge $u=v$ on the axis,
+\begin{equation}\label{eq:est-axis-gauge}
+ -\nu\ge\ell,\qquad
+ \ell(-u)\le r(u,0)\le\Lambda(-u).
+\end{equation}
+Set $K=\Lambda/\ell$. Let $u_i\le a_0<a_1<0$ and
+$0<b\le r(a_1,0)$. Define $v_b(u)$ and $\tau(u)$ on $[a_0,a_1]$ by
+\[
+ r(u,v_b(u))=b,\qquad
+ \tau(u)=\int_{a_0}^u[-\nu(s,v_b(s))]\,\dd s.
+\]
+For $u_0\in[a_0,a_1]$ put $v_0=v_b(u_0)$. Then
+\[
+ \frac{\lambda(u_0,v_0)}{\lambda(u,v_0)}\le K
+ \quad\text{if }u_0\le u\le\min\{a_1,v_0\}.
+\]
+Moreover,
+\[
+ \tau(a_1)-\tau(u_0)\ge Kb
+ \quad\Longrightarrow\quad
+ v_0\le a_1,\qquad \tau(v_0)-\tau(u_0)\le Kb.
+\]
+In this conclusion, $(v_0,v_0)$ is the regular axis endpoint of the incoming ray $v=v_0$.
+Thus the last assertion specifies both the available time interval
+and the time required to reach the axis.
+\end{lemma}
+
+\begin{proof}
+The initial values of $\lambda$ and $1-\mu$ have positive lower
+bounds. Since $-\zeta^2/(\nu r)\ge0$, integration of
+\eqref{eq:est-basic-geometry} and \eqref{eq:est-raychaudhuri} gives
+\[
+ \lambda(u_i,v)e^{-B_*}\le\lambda(u,v)\le\lambda(u_i,v),
+ \qquad
+ 1-\mu(u,v)\ge[1-\mu(u_i,v)]e^{-B_*}.
+\]
+These bounds also hold on $v=0$ by continuity on compact regular
+segments. More explicitly, fix $a\in(u_i,0)$ and take $v_n\uparrow0$ with
+$v_n>a$. Fatou's lemma and \eqref{eq:est-full-focusing} give
+\[
+ \int_{u_i}^{a}\frac{-\mu\nu}{(1-\mu)r}(u,0)\,\dd u
+ \le\liminf_{n\to\infty}
+       \int_{u_i}^{a}\frac{-\mu\nu}{(1-\mu)r}(u,v_n)\,\dd u
+ \le B_*.
+\]
+Letting $a\uparrow0$ and using monotone convergence yields
+\[
+ \int_{u_i}^{0}\frac{-\mu\nu}{(1-\mu)r}(u,0)\,\dd u\le B_*.
+\]
+
+Differentiating $r(u,u)=0$ gives $-\nu=\lambda$ on the axis.
+The equation for $\nu_r$ implies that $-\nu$ is nondecreasing in $r$,
+and therefore $-\nu\ge\ell$. Moreover,
+\[
+ r(u,0)=\int_u^0\lambda(u,v)\,\dd v,
+\]
+which proves \eqref{eq:est-axis-gauge}.
+
+The bound for $\lambda(u_0,v_0)/\lambda(u,v_0)$ follows from
+\eqref{eq:est-geometric-bounds}. The function $v_b$ exists uniquely
+because $r(u,\cdot)$ increases from $0$ to $r(u,0)\ge b$. Also
+\[
+ v_b'(u)=\frac{-\nu(u,v_b(u))}{\lambda(u,v_b(u))},\qquad
+ \tau'(u)=-\nu(u,v_b(u)),\qquad
+ \dd\tau=\lambda(u,v_b(u))\,\dd v_b.
+\]
+While $u<v_0$, the ray $v=v_0$ has not reached the axis, and
+\[
+ \tau(u)-\tau(u_0)
+ \le\Lambda[v_b(u)-v_0]
+ <\Lambda[v_b(u)-u]
+ \le\frac{\Lambda}{\ell}b=Kb.
+\]
+The last inequality follows from
+$b=\int_u^{v_b(u)}\lambda(u,v)\,\dd v\ge\ell[v_b(u)-u]$.
+If $\tau(a_1)-\tau(u_0)\ge Kb$, this strict inequality rules out
+$a_1<v_0$. Letting $u\uparrow v_0$ then proves the asserted bound
+for $\tau(v_0)-\tau(u_0)$.
+\end{proof}
+
+\begin{lemma}[Scalar-field estimates]\label{lem:est-scalar}
+There is a constant $C$ such that
+\begin{equation}\label{eq:est-scalar-bounds}
+ \left|\frac\theta\lambda\right|
+ +\left|\frac\alpha\lambda\right|+|\phi|\le C.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The proof adapts the running-maximum bootstrap of
+\cite[pp.~205--209, Proposition~31, especially (7.27)--(7.29)]
+{SinghThesis}; Singh credits Liu--Li in footnote~1 on p.~205.
+We apply the comparison to every incoming ray, retain the original
+null coordinates and their lapse weights, and make the constants
+uniform even for rays approaching the initial vertex.
+We keep the fixed null coordinates throughout. Choose any
+$v_*\in(u_i,0]$, and let a subscript $0$ denote restriction to the
+incoming ray $v=v_*$. Thus
+\[
+ r_0(u)=r(u,v_*),\qquad \frac{\dd r_0}{\dd u}=\nu_0(u)<0.
+\]
+We use this decreasing radius as an integration variable on the
+selected ray; we do not change the outgoing coordinate. The initial
+transverse Lipschitz bounds for $\lambda$ and $\theta$ are uniform
+on the compact initial segment by the $C^1$ hypotheses.
+
+If $d=v_*-v\ge0$ and $\Lambda d\le r_0(u)/2$, then
+\begin{equation}\label{eq:est-selected-wedge}
+ \frac12r_0\le r\le r_0,
+ \qquad
+ 2^{-(1-\kappa)/\kappa}\le\frac\nu{\nu_0}\le1.
+\end{equation}
+Indeed, an axis point between $v$ and $v_*$ would imply
+$r_0\le\Lambda d$, which is impossible. Therefore the entire radial
+segment lies in the domain, and
+$0\le r_0-r\le\Lambda d$. Also
+\[
+ \log\frac{-\nu_0(u)}{-\nu(u,v)}
+ =\int_{r(u,v)}^{r_0(u)}\frac{\mu}{(1-\mu)s}\,\dd s
+ \in\left[0,\frac{1-\kappa}{\kappa}\log2\right].
+\]
+This proves the lapse-ratio bound. A strip satisfying the radius
+restriction at its final time satisfies it at all preceding times,
+since $r_0$ is decreasing.
+
+On the selected ray, $\zeta_0=r_0\phi_{u,0}$, so
+\eqref{eq:est-raychaudhuri} gives the weighted energy identity
+\begin{equation}\label{eq:est-selected-energy}
+ \int_{u_i}^{u}\frac{r_0|\phi_{u,0}|^2}{-\nu_0}\,\dd t
+ =\log\frac{1-\mu_0(u)}{1-\mu_0(u_i)}
+   +\int_{u_i}^{u}
+       \frac{\mu_0(-\nu_0)}{(1-\mu_0)r_0}\,\dd t
+ \le B_*+\log(1/\kappa).
+\end{equation}
+For $v_*=0$, the last bound uses the limiting-cone integral already
+established in Lemma~\ref{lem:est-geometry}.
+
+Fix $u_i\le u_*<v_*$ and set
+\[
+ F=1+\max_{u_i\le u\le u_*}|\theta_0(u)|.
+\]
+Choose $K_0\ge4$ larger than the uniform initial scalar bound. On
+\[
+ [u_i,u_*]\times[v_*-\eta,v_*],
+ \qquad \eta=\delta\frac{r_0(u_*)}{F},
+\]
+we bootstrap $|\theta|\le K_0F$. Initially take
+$0<\delta\le(2\Lambda)^{-1}$. Since $F\ge1$, this ensures the
+wedge condition on the whole rectangle. It also keeps its initial
+edge within the given data segment, uniformly in $v_*$: indeed,
+\[
+ \eta\le\delta r_0(u_i)
+ =\delta\int_{u_i}^{v_*}\lambda(u_i,v)\,\dd v
+ \le\delta\Lambda(v_*-u_i)\le\tfrac12(v_*-u_i).
+\]
+Thus the rectangle is a compact regular subset of $\mathcal Q$.
+
+Under the bootstrap assumption, the radial equations give
+\begin{align}
+ |r-r_0|&\le Cd,&
+ \left|\frac\nu{\nu_0}-1\right|&\le C\frac d{r_0},
+                         \label{eq:est-transverse-comparisons}\\
+ |m-m_0|&\le CK_0^2F^2d,&
+ \frac{|\zeta-\zeta_0|}{-\nu_0}
+     &\le CK_0F\frac d{r_0}.\nonumber
+\end{align}
+For the lapse comparison, divide $\nu_v=\mu\lambda\nu/[(1-\mu)r]$
+by the fixed value $\nu_0(u)$ on each outgoing slice and integrate
+in $v$; the ratio in \eqref{eq:est-selected-wedge} is at most one.
+For the last comparison use
+$|\zeta_v|=|\nu\theta|/r\le2(-\nu_0)K_0F/r_0$.
+No time derivative of $\nu/\nu_0$ or $\zeta/\nu_0$ is used.
+
+It follows, using $m_0\le r_0/2$ and $1-\mu\ge\kappa$, that
+\begin{align*}
+ |\mu-\mu_0|
+ +\left|\frac{\nu/\nu_0}{1-\mu}-\frac1{1-\mu_0}\right|
+ &\le CK_0^2F^2\frac d{r_0},\\
+ \left|\frac{\mu\nu}{(1-\mu)r}
+             -\frac{\mu_0\nu_0}{(1-\mu_0)r_0}\right|
+ &\le C(-\nu_0)K_0^2F^2\frac d{r_0^2}.
+\end{align*}
+The constants here are independent of $K_0,F,u_*,v_*$ and of the
+size of $-\nu_0$. Integrating the difference of the equations for
+$\log\lambda$ uses the exact identity
+\[
+ \int_{u_i}^{u}\frac{-\nu_0(t)}{r_0(t)^2}\,\dd t
+ =\frac1{r_0(u)}-\frac1{r_0(u_i)}\le\frac1{r_0(u)}.
+\]
+The initial Lipschitz difference is bounded by $Cd$ and can be
+absorbed using the uniform upper bound for $r_0(u)$. Since
+$\ell\le\lambda\le\Lambda$, the mean-value theorem for the
+exponential function then gives
+\begin{equation}\label{eq:est-lambda-comparison}
+ |\lambda(u,v)-\lambda_0(u)|
+ \le CK_0^2F^2\frac d{r_0(u)}.
+\end{equation}
+This deduction does not require the right-hand side to be small.
+
+Since $\phi_u=\zeta/r$ and $\theta_u=-\lambda\phi_u$, the preceding
+estimates imply
+\begin{align*}
+ |\phi_u-\phi_{u,0}|
+ &\le CK_0F\frac{(-\nu_0)d}{r_0^2}
+       +C\frac d{r_0}|\phi_{u,0}|,\\
+ |\theta_u-\theta_{u,0}|
+ &\le CK_0^2F^2d
+       \left(\frac{-\nu_0}{r_0^2}
+                    +\frac{|\phi_{u,0}|}{r_0}\right).
+\end{align*}
+The weight in \eqref{eq:est-selected-energy} supplies exactly the
+factor needed to integrate the second term. Cauchy--Schwarz gives
+\begin{equation}\label{eq:est-critical-cauchy-schwarz}
+ \begin{aligned}
+ \int_{u_i}^{u}\frac{|\phi_{u,0}|}{r_0}\,\dd t
+ &\le\left(\int_{u_i}^{u}
+             \frac{r_0|\phi_{u,0}|^2}{-\nu_0}\,\dd t\right)^{1/2}
+       \left(\int_{u_i}^{u}\frac{-\nu_0}{r_0^3}\,\dd t\right)^{1/2}\\
+ &\le\frac C{r_0(u)},
+ \end{aligned}
+\end{equation}
+because
+\[
+ \int_{u_i}^{u}\frac{-\nu_0(t)}{r_0(t)^3}\,\dd t
+ =\frac12\left(\frac1{r_0(u)^2}-\frac1{r_0(u_i)^2}\right).
+\]
+Integration of the $\theta_u$ comparison, including its uniform
+initial Lipschitz difference, therefore yields
+\begin{equation}\label{eq:est-theta-comparison}
+ |\theta(u,v)-\theta_0(u)|
+ \le CK_0^2F^2\frac d{r_0(u)}.
+\end{equation}
+
+Fix $K_0$, and reduce $\delta$ until $CK_0^2\delta\le1/4$ for the
+constant in the last estimate. Throughout the rectangle,
+\[
+ CK_0^2F^2\frac d{r_0(u)}
+ \le CK_0^2\delta F\frac{r_0(u_*)}{r_0(u)}\le F/4.
+\]
+To close the bootstrap, vary the width from zero to $\eta$ while
+keeping the time interval fixed. The maximum of $|\theta|$ on the
+resulting rectangles is continuous in their width: parametrize each
+rectangle by $(u,v)=(u,v_*-w\sigma)$ with
+$u\in[u_i,u_*]$, $\sigma\in[0,1]$, and use uniform continuity on
+this compact parameter set. The bootstrap holds strictly at width
+zero. At any width where it holds, \eqref{eq:est-theta-comparison}
+improves it to
+\[
+ |\theta|\le F-1+F/4<K_0F.
+\]
+The admissible widths consequently form a nonempty relatively open
+and closed subset of $[0,\eta]$, and therefore fill that interval. For a related continuity closure
+of a strip bootstrap, see
+\cite[pp.~1177--1179, (5.13)--(5.21)]{ChristodoulouBV}.
+
+Suppose now that $u_*$ attains the maximum defining $F$ and that
+$F\ge2$. Then $|\theta(u_*,v)|\ge F/4$ throughout the final strip.
+The radial mass equation and the nonnegativity of the mass at the
+strip's left endpoint imply
+\[
+ m_0(u_*)\ge
+ \int_{v_*-\eta}^{v_*}\frac{(1-\mu)\theta^2}{2\lambda}\,\dd v
+ \ge\frac{\kappa\delta}{32\Lambda}F r_0(u_*).
+\]
+Since $m_0(u_*)<r_0(u_*)/2$, this bounds $F$ uniformly. For an
+arbitrary evaluation time, take a maximizer on its preceding compact
+time interval and apply the same argument with that maximizer as the
+final time; the value of $F$ is unchanged. If the maximizer is the
+initial time, the fixed initial bound suffices. The case $F<2$ is
+already bounded. Every $v_*\in(u_i,0]$ was allowed, and regular-axis
+values follow by continuity. Thus $\theta$, and hence
+$\theta/\lambda$, are bounded uniformly on $\mathcal Q$.
+
+Finally, integrate the last equation in \eqref{eq:est-basic-wave}
+along each incoming ray. Its coefficient has absolute integral at
+most $B_*$, and $\theta/\lambda$ is now bounded. The initial values
+of $\alpha/\lambda$ are bounded, so $\alpha/\lambda$ is uniformly
+bounded as well. The identity
+$\phi=\alpha/\lambda-\theta/\lambda$ completes the proof of
+\eqref{eq:est-scalar-bounds}.
+\end{proof}
+
+
+\begin{lemma}[A radial derivative estimate]\label{lem:pointwise}
+There is a constant $C$ such that
+\begin{equation}\label{eq:est-pointwise-conclusion}
+ |r\alpha'|\le C,
+ \qquad \left|\frac\theta\lambda\right|^3\le C\mu.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The commutator identity
+\[
+ [\partial_u,\partial_r]
+       =-\frac{\mu\nu}{(1-\mu)r}\partial_r
+\]
+together with \eqref{eq:est-basic-wave} and
+\eqref{eq:est-focusing-derivative} gives
+\cite[p.~1173, (5.2)]{ChristodoulouBV}
+\begin{equation}\label{eq:est-derivative-transport}
+ (r\alpha')_u
+ =\frac\nu r\left(1-\frac{2\mu}{1-\mu}\right)r\alpha'
+ -\frac{\nu}{(1-\mu)r}\frac\theta\lambda
+       \left[\left(\frac\theta\lambda\right)^2-3\mu\right].
+\end{equation}
+Along a fixed ingoing characteristic, the homogeneous propagator from
+$t$ to $u$ is
+\[
+ \frac{r(u,v)}{r(t,v)}
+ \exp\left(2\int_t^u
+       \frac{-\mu\nu}{(1-\mu)r}(s,v)\,\dd s\right)
+ \le e^{2B_*}\frac{r(u,v)}{r(t,v)}.
+\]
+The initial value of $r\alpha'$ is uniformly bounded, including at
+the initial axis point. Lemmas~\ref{lem:est-geometry} and
+\ref{lem:est-scalar} control the remaining factors in the
+inhomogeneous term. Variation of constants therefore gives
+\begin{align}
+ |r\alpha'(u,v)|
+ &\le e^{2B_*}\frac{r(u,v)}{r(u_i,v)}
+          |r\alpha'(u_i,v)|
+   +Ce^{2B_*}r(u,v)\int_{u_i}^{u}
+             \frac{-\nu(t,v)}{r(t,v)^2}\,\dd t
+                          \label{eq:est-derivative-duhamel-bound}\\
+ &\le C,\nonumber
+\end{align}
+where we used the exact identity
+\begin{equation}\label{eq:est-radial-duhamel-integral}
+ r(u,v)\int_{u_i}^{u}\frac{-\nu(t,v)}{r(t,v)^2}\,\dd t
+       =1-\frac{r(u,v)}{r(u_i,v)}\le1.
+\end{equation}
+
+Choose $C_0\ge1$ such that
+\[
+ \left|\frac\theta\lambda\right|
+ +\left|r\partial_r\left(\frac\theta\lambda\right)\right|
+       \le C_0.
+\]
+On a fixed outgoing cone, let $A=|\theta/\lambda|(r)$ at a point
+with $r>0$, and set $d=rA/(8C_0)$. If $A=0$, the second conclusion
+is immediate. Otherwise $d\le r/8$, and for $t\in[r-d,r]$,
+\[
+ \left|\left(\frac\theta\lambda\right)(t)
+             -\left(\frac\theta\lambda\right)(r)\right|
+       \le C_0\log\frac rt
+       \le C_0\frac d{r-d}\le A/2.
+\]
+Integrating the radial mass equation over this interval gives
+\[
+ m(r)\ge\int_{r-d}^{r}\frac{1-\mu}{2}
+                 \left(\frac\theta\lambda\right)^2\,\dd t
+       \ge\frac{\kappa}{64C_0}rA^3.
+\]
+Since $\mu=2m/r$, this proves the cubic estimate. This local-interval
+proof uses the same mass/derivative interpolation principle as
+\cite[p.~1175, (5.7)--(5.8)]{ChristodoulouBV}; it does not use that
+paper's weighted estimate or its small-mass hypothesis.
+\end{proof}
+
+
+\section{A uniform boundary energy estimate}
+\label{sec:observation}
+
+We shall prove that the mass inside $r=L$ is controlled by the
+scalar field on $r=L$ over a time interval proportional to $L$.
+The estimate will be uniform as the initial mass divided by $L$
+tends to zero. We first prove it with constants depending on a
+positive lower bound for this ratio. We then show that, if the boundary integral is small,
+most of the mass must remain inside a radius proportional to the
+initial mass. Applying the first estimate at that smaller radius
+removes the dependence on the initial mass ratio.
+
+For a boundary $r=b$, let $v=v_b(u)$. Define its measure and
+its tangential derivative by
+\begin{equation}\label{eq:boundary-measure}
+ \dd\tau_b=(-\nu_b)\,\dd u,\qquad
+ \frac{\dd f_b}{\dd\tau_b}
+ =\frac{f_u-\nu_b f_r}{-\nu_b}\bigg|_{r=b}.
+\end{equation}
+Here $f_u$ is still the null derivative at fixed $v$, whereas
+$f_b$ denotes the restriction to $r=b$. The formula follows from
+$v_b'=-\nu_b/\lambda_b$. Both the measure and derivative are
+unchanged by separate increasing reparametrizations of the null
+labels. For $\psi=r(\phi-c)$, the boundary integral is consequently
+\begin{equation}\label{eq:invariant-boundary-integral}
+ \int\left[\psi_r^2+
+           \left(\frac{\dd\psi_b}{\dd\tau_b}\right)^2\right]\dd\tau_b
+ =\int\left[(-\nu_b)\psi_r^2+
+        \frac{(\psi_u-\nu_b\psi_r)^2}{-\nu_b}\right]_{r=b}\dd u.
+\end{equation}
+A cylinder's duration below means the integral of this measure on
+its outer boundary. All boundary estimates are statements about
+\eqref{eq:invariant-boundary-integral}, with these durations.
+
+For their proof only, fix a cylinder $0\le r\le L$ between
+$u=a_0$ and $u=a_1$, and introduce auxiliary characteristic parameters
+\[
+ s(u)=\int_{a_0}^u[-\nu(w,v_L(w))]\,\dd w,\qquad
+ t(v)=s\bigl(v_L^{-1}(v)\bigr)
+\]
+on incoming rays entering through $r=L$. Extend $t$ as a
+$C^2$ function with $t'>0$ to earlier labels if needed. Bounds using an entry
+value below are asserted only on rays that have entered after $a_0$.
+Put $T=s(a_1)$. The outer boundary is $t=s$. On entered rays,
+\[
+ \frac{\dd s}{\dd u}=-\nu_L,\qquad
+ \frac{\dd t}{\dd v}=\lambda(v_L^{-1}(v),v),\qquad
+ r_s=\frac\nu{-\nu_L},\qquad
+ r_t=\frac{\lambda(u,v)}{\lambda(v_L^{-1}(v),v)}.
+\]
+In particular, $r_s=-1$ and $r_t=1$ on $r=L$.
+We keep this one auxiliary chart throughout the boundary argument,
+including the estimates at smaller radii. We write $r_s,r_t,r\phi_s$
+explicitly; they are not assigned the symbols $\nu,\lambda,\zeta$.
+The ratios $\theta/\lambda=r\phi_r$ and
+$\alpha/\lambda=(r\phi)_r$ retain their original meanings.
+On $r=L$, $\dd\tau_L=\dd s$, so the integrals and durations written
+in $s$ below are exactly those just defined. For any smaller radius,
+\[
+ \dd\tau_b=(-r_s)_b\,\dd s=(-\nu_b)\,\dd u.
+\]
+Thus statements proved below apply at $r=b$ with that measure,
+without choosing another chart.
+A partial $s$-derivative is at fixed $t$; a boundary value has derivative
+\[
+ \frac{\dd}{\dd s}\psi(s,b)=\psi_s(s,b)-r_s(s,b)\psi_r(s,b),
+ \qquad \partial_r=r_t^{-1}\partial_t.
+\]
+We assume the conclusions of Lemma~\ref{lem:est-geometry}, with
+$K\ge1$, in the following precise form:
+\begin{equation}\label{eq:obs-geometry}
+ 1-\mu\ge\kappa>0,\qquad
+ \frac{ r_t (a,t_b(a))}{ r_t (s,t_b(a))}\le K.
+\end{equation}
+Here $r(s,t_b(s))=b$, $0<b\le L$, and the second estimate holds
+along each ray $t=t_b(a)$ between its crossing of $r=b$ at time
+$a$ and its meeting with the axis. Moreover, whenever
+\[
+ \int_a^T(- r_s )(s,b)\,\dd s\ge Kb,
+\]
+there exists $\sigma\in[a,T]$ such that
+\[
+ r(\sigma,t_b(a))=0,
+ \qquad \int_a^\sigma(- r_s )(s,b)\,\dd s\le Kb.
+\]
+These assumptions apply to every smaller regular cylinder contained
+in the given one. Thus the same $K$ bounds both the ratio in
+\eqref{eq:obs-geometry} and the time to the axis measured by
+$\dd\tau_b=(-r_s)_b\dd s$. All constants in this section
+depend only on $\kappa,K$, unless a mass-ratio threshold is indicated.
+Indeed, along a fixed incoming ray the factor $\dd t/\dd v$ cancels:
+\[
+ \frac{r_t(s_0,t)}{r_t(s,t)}
+ =\frac{\lambda(u_0,v)}{\lambda(u,v)}.
+\]
+Together with $\dd\tau_b=(-\nu_b)\dd u$, this proves that the
+hypotheses of Lemma~\ref{lem:est-geometry} pass to this chart with
+exactly the same constants. No bound for $\dd s/\dd u$ is used.
+
+
+Fix a constant $c$ and set
+\[
+ \psi=r(\phi-c).
+\]
+Then
+\[
+ \psi_r=\frac\alpha\lambda-c,
+ \qquad \frac\theta\lambda=\psi_r-\frac\psi r.
+\]
+The equations \eqref{eq:est-basic-geometry}--\eqref{eq:est-basic-wave}
+give
+\begin{align}
+ m_r&=\frac{1-\mu}{2}\left(\frac\theta\lambda\right)^2,
+ &m_s&=\frac{1-\mu}{2r_s}(r\phi_s)^2,
+ \label{eq:obs-field1}\\
+ \partial_r(r\phi_s)&=-\frac{r_s}{r}\frac\theta\lambda,
+ &(r_s)_r&=\frac{\mu r_s}{(1-\mu)r},\nonumber\\
+ r_{st}&=\frac{\mu r_s r_t}{(1-\mu)r},
+ &\psi_{st}&=-V\psi,\qquad
+ V=-\frac{\mu r_s r_t}{(1-\mu)r^2}\ge0.
+ \label{eq:obs-field2}
+\end{align}
+In particular, along $r=L$,
+\[
+ \frac{\dd}{\dd s}\psi(s,L)=(r\phi_s)_L+\frac{\theta_L}{\lambda_L},
+ \qquad
+ \frac{\dd}{\dd s}m(s,L)
+ =\frac{1-\mu_L}{2}
+       \left[\left(\frac{\theta_L}{\lambda_L}\right)^2-(r\phi_s)_L^2\right].
+\]
+Define the boundary energy by
+\begin{equation}\label{eq:obs-boundary-energy}
+ \mathcal E_c(s,L)
+ =\frac{\psi(s,L)^2}{2L}-\frac L2\log(1-\mu_L)\ge m(s,L).
+\end{equation}
+The preceding identities imply the exact relation
+\begin{equation}\label{eq:boundary-energy-derivative}
+ \frac{\dd}{\dd s}\mathcal E_c(s,L)
+ =\psi_r(s,L)\frac{\dd}{\dd s}\psi(s,L)
+       -\frac12\left(\frac{\dd}{\dd s}\psi(s,L)\right)^2.
+\end{equation}
+Indeed, the derivative of the logarithmic term is
+$\tfrac12[(\theta_L/\lambda_L)^2-(r\phi_s)_L^2]$; substituting the
+first boundary identity gives \eqref{eq:boundary-energy-derivative}.
+Whenever an interval $I$ is specified, we write
+\[
+ E=\int_I\left[\psi_r(s,L)^2
+             +\left(\frac{\dd}{\dd s}\psi(s,L)\right)^2\right]\dd s
+\]
+for its boundary integral. There is only one such integral in each
+argument below, and its interval will be stated explicitly.
+
+\subsection{A positive lower bound for the initial mass ratio}
+
+The next argument uses lapse comparison and weighted
+Cauchy--Schwarz to control an annular mass difference, as in
+\cite[Section~4, p.~35, (4.1)--(4.4)]{Cicortas2026}.
+Here the outer boundary has fixed radius; the four-dimensional
+coefficients and the resulting Gronwall estimate are derived below.
+
+\begin{lemma}\label{lem:collar}
+Let $M_0=m(0,L)>0$ and set
+\[
+ J_{\rm in}=\int_0^T\frac{1-\mu_L}{2}
+              \left(\frac{\theta_L}{\lambda_L}\right)^2\dd s,
+ \qquad
+ J_{\rm out}=\int_0^T\frac{1-\mu_L}{2}(r\phi_s)_L^2\dd s,
+ \qquad M_+=M_0+J_{\rm in}.
+\]
+Choose $2M_+<b<L$. The incoming ray through $(0,L)$, written as
+$r=z(s)$, reaches $b$ within time
+\[
+ (L-b)+2M_+\log\frac{L-2M_+}{b-2M_+},
+\]
+provided the cylinder exists for that duration. Put
+\[
+ d(x)=1-\frac{2M_+}{x},\qquad
+ H=2\int_b^L\frac{x^{-1}-L^{-1}}{d(x)^2}\,\dd x.
+\]
+Until that ray reaches $b$,
+\begin{equation}\label{eq:collar-deficit}
+ \begin{split}
+ m(s,L)-m(s,z(s))&\le
+ D_*:=e^H\left[J_{\rm in}
+             +\left(\frac2{d(b)}-1\right)J_{\rm out}\right],\\
+ m(s,z(s))&\ge M_0-D_*-J_{\rm out}.
+ \end{split}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Boundary mass balance and $m_r\ge0$ give $0\le m\le M_+$.
+Radial integration of the equation for $ r_s $ gives
+$d(r)\le- r_s \le1$ for $r\ge b$. Also
+\[
+ \partial_r\log\frac{- r_s }{1-\mu}
+ =\frac1r\left(\frac\theta\lambda\right)^2
+ =\frac{2m_r}{r-2m}.
+\]
+Since $z>2M_+$ and $m_r\ge0$,
+\[
+ \frac{1-\mu_z}{-(r_s)_z}
+ =(1-\mu_L)\exp\left(\int_z^L\frac{2m_r}{r-2m}\dd r\right)
+ \le(1-\mu_L)\frac{z-2m_z}{z-2m_L}
+ \le\frac{1-\mu_L}{d(z)}.
+\]
+The first inequality replaces $r-2m$ by the smaller positive
+quantity $z-2m$. The same radial identity gives
+\[
+ \frac{(- r_s )^2}{1-\mu}\le\frac1{1-\mu_L}.
+\]
+Since $z'=(r_s)_z$, integrating $-z'\ge d(z)$ proves the stated
+time bound.
+
+Write $D(s)=m(s,L)-m(s,z(s))$. By Cauchy--Schwarz,
+\[
+ |(r\phi_s)_L-(r\phi_s)_z|^2
+ \le2D\int_z^L\frac{(- r_s )^2}{(1-\mu)r^2}\dd r
+ \le\frac{2D}{1-\mu_L}\left(\frac1z-\frac1L\right).
+\]
+Together with $(r\phi_s)_z^2\le2(r\phi_s)_L^2+2((r\phi_s)_z-(r\phi_s)_L)^2$,
+this implies
+\[
+ \frac{(1-\mu_z)(r\phi_s)_z^2}{2(-(r_s)_z)}
+ \le\frac{1-\mu_L}{d(z)}(r\phi_s)_L^2
+       +\frac{2(z^{-1}-L^{-1})}{d(z)}D.
+\]
+Along the ray, $\dd m(s,z(s))/\dd s=m_s(s,t)$ with its incoming
+label fixed. Hence
+\[
+ D'\le\frac{1-\mu_L}{2}
+       \left[\left(\frac{\theta_L}{\lambda_L}\right)^2
+             +\left(\frac2{d(z)}-1\right)(r\phi_s)_L^2\right]
+       +\frac{2(z^{-1}-L^{-1})}{d(z)}D.
+\]
+The time integral of the last coefficient is at most $H$, since
+$-z'\ge d(z)$. Gronwall's inequality, $D(0)=0$, and
+$d(z)\ge d(b)$ prove the first bound in \eqref{eq:collar-deficit}.
+The second follows from $m(s,L)\ge M_0-J_{\rm out}$.
+\end{proof}
+
+\begin{lemma}\label{lem:threshold-observation}
+Suppose $\epsilon\le2m(0,L)/L\le1-\kappa$. There are positive
+$C_\epsilon,e(\epsilon)$ such that every regular cylinder of
+duration $C_\epsilon L$ satisfies, for every constant $c$,
+\begin{equation}\label{eq:threshold-observation}
+ \int_0^{C_\epsilon L}\left[\psi_r(s,L)^2
+            +\left(\frac{\dd}{\dd s}\psi(s,L)\right)^2\right]\dd s
+ >e(\epsilon)L.
+\end{equation}
+For sufficiently small $\epsilon>0$ they may be chosen with
+\begin{equation}\label{eq:threshold-orders}
+ C_\epsilon\le C(1+|\log\epsilon|),\qquad
+ e(\epsilon)\ge\frac{\epsilon^3}{C(1+|\log\epsilon|)^2}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Let $M_0=m(0,L)$ and $J=J_{\rm in}+J_{\rm out}$, with the integrals
+taken over the full cylinder. Set $\delta_0=\kappa/8$ and
+$b=2M_0(1+\delta_0)$. Suppose
+$J\le c_0\epsilon^2M_0$, where $c_0>0$ will be fixed using only
+$\kappa$. Taking $c_0\le\delta_0/2$ gives
+\[
+ b<L,\qquad b-2M_+\ge\delta_0M_0,
+ \qquad d(b)\ge\frac{\delta_0}{2(1+\delta_0)}.
+\]
+The first inequality follows from
+$b/L\le(1-\kappa)(1+\kappa/8)<1$. The integral in the preceding
+lemma obeys
+\[
+ H\le2\log\frac{L}{\delta_0M_0}+\frac4{\delta_0}+2
+ \le2\log\frac{2}{\epsilon\delta_0}+\frac4{\delta_0}+2.
+\]
+To see the coefficient of the logarithm explicitly, put $a=2M_+$
+and use
+\[
+ H\le2\int_b^L\left[\frac1{x-a}+\frac{a}{(x-a)^2}\right]\dd x
+ \le2\log\frac{L}{\delta_0M_0}+\frac{4(1+c_0)}{\delta_0}.
+\]
+Thus $e^H\le C\epsilon^{-2}$, with $C$ depending only on $\kappa$.
+It follows that $D_*+J_{\rm out}\le C\epsilon^{-2}J$.
+Fix $c_0$ still smaller so that this is at most $\delta_0M_0$.
+The ray reaches $b$ by time
+$[1+\log(2/(\epsilon\delta_0))]L$, and at that point
+\[
+ 1-\mu(s,b)\le1-\frac{1-\delta_0}{1+\delta_0}
+ =\frac{2\delta_0}{1+\delta_0}<\kappa.
+\]
+Consequently
+\begin{equation}\label{eq:preliminary-total-flux}
+ J>c_0\epsilon^2M_0\ge\frac{c_0\epsilon^3L}{2}.
+\end{equation}
+
+Choose
+\begin{gather*}
+ C_\epsilon=\max\left\{1+\log\frac{2}{\epsilon\delta_0},K+1\right\},
+ \qquad \eta^2=\frac{c_0\epsilon^3}{96C_\epsilon},\\
+ e(\epsilon)=\min\left\{\frac{\eta^2}{16K},
+       \frac{c_0\epsilon^3}{16(1+6C_\epsilon^2)},K^{-1}\right\}.
+\end{gather*}
+Write $E$ for the integral in \eqref{eq:threshold-observation} and
+suppose $E\le e(\epsilon)L$.
+If $|\psi(0,L)|<\eta L$, Cauchy--Schwarz gives
+\[
+ \int_0^{C_\epsilon L}\left(\frac{\theta_L}{\lambda_L}\right)^2\dd s
+ \le2\int\psi_r(s,L)^2\dd s+4C_\epsilon L\eta^2
+       +4C_\epsilon^2\int\left(\frac{\dd}{\dd s}\psi(s,L)\right)^2\dd s.
+\]
+Use $(r\phi_s)_L=\dd\psi(s,L)/\dd s-\theta_L/\lambda_L$ and
+$1-\mu_L\le1$ to obtain
+\begin{align*}
+ J&\le3\int\psi_r(s,L)^2\dd s
+       +(1+6C_\epsilon^2)\int
+                   \left(\frac{\dd}{\dd s}\psi(s,L)\right)^2\dd s
+       +6C_\epsilon L\eta^2\\
+  &\le(1+6C_\epsilon^2)E+6C_\epsilon L\eta^2
+  \le\frac{c_0\epsilon^3L}{8},
+\end{align*}
+Here $C_\epsilon\ge K+1\ge2$ justifies the second inequality.
+The result contradicts \eqref{eq:preliminary-total-flux}.
+
+Otherwise, reverse the sign of $\psi$ if necessary and put
+$q=\psi(0,L)\ge\eta L$. Integrating $\psi_{st}=-V\psi$ first along an incoming ray and then
+along an outgoing slice gives
+\begin{equation}\label{eq:sideways-volterra}
+ \psi(s,t)=\psi(s,L)-\int_t^s\psi_r(\sigma,L)\dd \sigma
+       +\int_t^s\int_t^\sigma V(\sigma,z)\psi(\sigma,z)\dd z\dd \sigma.
+\end{equation}
+Let $\rho=\kappa\eta^2/(64+\kappa\eta^2)$, and follow the ray
+$t=0$ until its radius is $\rho L$. This takes at most $KL$.
+The first two terms in \eqref{eq:sideways-volterra} are at least
+\[
+ q-\sqrt{2KLE}\ge q/2.
+\]
+Every integration point satisfies $t\le z\le \sigma\le s$ and
+$r(\sigma,z)\ge r(\sigma,t)\ge r(s,t)\ge\rho L$. The operator defined by
+the double integral therefore preserves this region and has a
+nonnegative kernel. On this compact region its $n$th iterate has
+norm at most $(T^2\sup V)^n/n!$, by the ordered time integrations.
+Its Neumann series converges and preserves nonnegative functions.
+It follows that $\psi\ge q/2$ throughout the region.
+
+The once-integrated equation now gives
+\[
+ (\psi_r)_+(s,t)\le\frac{|\psi_r(t,L)|}{ r_t (s,t)},
+ \qquad \int_{\rho L}^L(\psi_r)_+^2\dd r\le KE
+\]
+on the final outgoing slice; here $\dd r= r_t \dd t$ and
+$ r_t ^{-1}\le K$. For real $x$ and $a>0$,
+$(x-a)^2\ge a^2/2-(x_+)^2$. Hence the mass equation yields
+\[
+ m(s,L)\ge\frac{\kappa q^2}{16L}(\rho^{-1}-1)-\frac K2E
+ \ge\frac{4q^2}{\eta^2L}-\frac L2\ge\frac72L,
+\]
+contradicting $2m<L$. This proves \eqref{eq:threshold-observation}.
+The displayed choices give \eqref{eq:threshold-orders}, since
+$c_0$ is fixed, $C_\epsilon\asymp1+|\log\epsilon|$, and
+ $\eta^2\asymp\epsilon^3/(1+|\log\epsilon|)$ as $\epsilon\downarrow0$.
+\end{proof}
+
+\subsection{A bound independent of the initial mass ratio}
+
+\begin{theorem}\label{thm:uniform-mass-observation}
+There are positive constants $C_{\rm obs},\delta_m$, depending
+only on $\kappa,K$, such that every regular cylinder of duration
+$C_{\rm obs}L$ satisfies
+\begin{equation}\label{eq:uniform-mass-observation}
+ \int_0^{C_{\rm obs}L}\left[\psi_r(s,L)^2
+          +\left(\frac{\dd}{\dd s}\psi(s,L)\right)^2\right]\dd s
+ >\delta_m m(0,L)
+\end{equation}
+if $m(0,L)>0$, for every constant $c$ in $\psi=r(\phi-c)$.
+\end{theorem}
+
+\begin{proof}
+Put $M_0=m(0,L)$ and let $E$ denote the integral on the left of
+\eqref{eq:uniform-mass-observation}. Suppose
+$E\le\delta M_0$, with $0<\delta\le1$ to be fixed below. The
+constant $C_{\rm obs}$ will also be fixed at the end; it will be at
+least $K+4$. Constants denoted by $C$ below are independent of
+$M_0/L$ and $\delta$.
+
+If $\psi(0,L)^2\ge M_0L$, reverse the sign of $\psi$ if necessary
+and put $q=\psi(0,L)>0$. The positive-kernel argument in the
+preceding proof applies with
+\[
+ \rho=\frac{\kappa q^2}{64L^2+\kappa q^2}.
+\]
+Indeed, its boundary-data error is at most
+$\sqrt{2KLE}\le\sqrt{2K\delta}\,q$, so the nonintegral term is at
+least $q/2$ for fixed sufficiently small $\delta$. The resulting
+mass estimate is
+$m(s,L)\ge4L-KE/2>L/2$, a contradiction. Thus
+$\psi(0,L)^2<M_0L$. The energy identity and
+$-\log(1-\mu)\le\mu/(1-\mu)$ imply
+\begin{equation}\label{eq:obs-mass-upper}
+ m(s,r)\le\mathcal E_c(s,L)\le M_*:=AM_0,
+ \qquad A=2+\kappa^{-1}.
+\end{equation}
+The other direction of the same identity gives
+\begin{equation}\label{eq:obs-energy-lower}
+ \mathcal E_c(s,L)\ge M_0-E.
+\end{equation}
+For the latter inequality, the absolute value of the mixed integral
+is at most the geometric mean of the two parts of $E$, and the
+negative square term contributes at most half of its part of $E$.
+
+Write the axis in the fixed auxiliary chart as $t=\gamma(s)$.
+The time-to-axis assumption gives $\gamma(s)\ge0$ for $s\ge KL$.
+Every incoming label on such a slice has therefore crossed $r=L$
+within the cylinder. It follows that
+\[
+ K^{-1}\le r_t \le1,
+ \qquad
+ 0<\gamma'=\frac{-(r_s)_{\rm axis}}{(r_t)_{\rm axis}}\le K
+ \qquad(s\ge KL).
+\]
+Here $-(r_s)_{\rm axis}\le1$ follows by integrating $r_{sr}$ to the
+outer boundary. In particular,
+\[
+ \frac{t-\gamma(s)}K\le r(s,t)\le t-\gamma(s).
+\]
+
+The boundary-data part of \eqref{eq:sideways-volterra} can be written
+as a term independent of $t$ and an integral starting at the axis
+label. We denote just that first term by
+\begin{equation}\label{eq:boundary-coefficient}
+ a(s)=\psi(s,L)-\int_{\gamma(s)}^s\psi_r(\sigma,L)\dd \sigma,
+ \qquad s\ge KL.
+\end{equation}
+Then
+\[
+ \psi(s,L)-\int_t^s\psi_r(\sigma,L)\dd \sigma
+ =a(s)+\int_{\gamma(s)}^t\psi_r(\sigma,L)\dd \sigma.
+\]
+The integral on the right is controlled directly by $E$; the term
+$a(s)$ will be controlled by the radial mass equation.
+Differentiating \eqref{eq:boundary-coefficient} gives
+\[
+ a'(s)=\frac{\dd}{\dd s}\psi(s,L)-\psi_r(s,L)
+                  +\psi_r(\gamma(s),L)\gamma'(s).
+\]
+Since $\gamma$ is increasing, $0\le\gamma(s)\le s\le T$, and
+$\gamma'\le K$, changing variables from $s$ to $\gamma(s)$ yields
+\begin{equation}\label{eq:charge-derivative}
+ \int_{KL}^T|a'(s)|^2\dd s\le3(1+K)E.
+\end{equation}
+Also, by Cauchy--Schwarz,
+\begin{equation}\label{eq:primitive-bound}
+ \left|\int_{\gamma(s)}^t\psi_r(\sigma,L)\dd \sigma\right|
+ \le\sqrt{KrE}.
+\end{equation}
+
+Set $b_0=32M_*$ and for now assume $L\ge2b_0$.
+On $s\ge KL$, $r\ge b_0$, the mass bound implies
+\begin{equation}\label{eq:weak-collar-bounds}
+ \frac12\le1-\mu\le1,
+ \qquad \frac12\le- r_s \le1,
+ \qquad \frac12\le r_t \le1.
+\end{equation}
+For $- r_s $, integrate its radial equation from $r$ to $L$.
+For $ r_t $, each of the rays under consideration has entry value
+$1$, and along that ray $-\dd r=(- r_s )\dd s$. Thus both logarithmic
+integrals are bounded by
+\[
+ \int_r^L\frac{2M_*}{x(x-2M_*)}\dd x
+ \le-\log(1-2M_*/r).
+\]
+The bound for $ r_t $ is asserted only for entered rays; the
+restriction $s\ge KL$ ensures that all points in
+\eqref{eq:weak-collar-bounds} have this property.
+
+Apply \eqref{eq:sideways-volterra} on the explicitly defined region
+\[
+ \mathcal D=\{(s,t):KL\le t\le s\le T,\ r(s,t)\ge b_0\},
+\]
+and denote its double-integral operator by $\mathcal K$.
+Every integration point $(\sigma,z)$ satisfies $t\le z\le \sigma\le s$,
+and hence
+\[
+ r(\sigma,z)\ge r(\sigma,t)\ge r(s,t)\ge b_0.
+\]
+Thus the operator uses only values within $\mathcal D$.
+Writing $r=r(s,t)$, \eqref{eq:weak-collar-bounds} gives
+\[
+ r(\sigma,t)\ge r+(s-\sigma)/2,
+ \qquad V(\sigma,z)\dd z\le4M_*\frac{\dd r}{r^3}.
+\]
+For every $q<1$, first integrate in radius and then in time:
+\begin{equation}\label{eq:weighted-volterra}
+ \begin{split}
+ \mathcal K(r^q)
+ &\le\frac{4M_*}{2-q}\int_0^\infty(r+\xi/2)^{q-2}\dd \xi\\
+ &=\frac{8M_*}{(2-q)(1-q)}r^{q-1}.
+ \end{split}
+\end{equation}
+In the norm $\|g\|_q=\sup_{\mathcal D}r^{-q}|g|$, the operator norm
+is at most $[4(2-q)(1-q)]^{-1}$. This is at most $1/3$ for
+$q=0,1/2,-1/2$. Consequently $(I-\mathcal K)^{-1}$ has norm at
+most $2$ in each of these spaces, independently of $L/M_*$.
+We shall also use
+\begin{equation}\label{eq:age-moment}
+ \begin{split}
+ \int_t^s\int_t^\sigma V(\sigma,z)\sqrt{s-\sigma}\dd z\dd \sigma
+ &\le2M_*\int_0^\infty\frac{\sqrt \xi}{(r+\xi/2)^2}\dd \xi\\
+ &=\frac{2\sqrt2\pi M_*}{\sqrt r}.
+ \end{split}
+\end{equation}
+
+Let $W$ be the solution of
+\[
+ W=1+\mathcal KW,
+ \qquad W=(I-\mathcal K)^{-1}1.
+\]
+This function accounts for the effect of $V$ on the term $a(s)$
+when that term is held fixed in time. Positivity and the norm bound
+give $1\le W\le2$. Differentiating the integral limits gives
+\[
+ W_s(s,t)=\int_t^s V(s,z)W(s,z)\dd z,
+ \qquad W_t(s,t)=-\int_t^s V(\sigma,t)W(\sigma,t)\dd \sigma.
+\]
+Using \eqref{eq:weak-collar-bounds} and integrating $r^{-3}$ yields
+\begin{equation}\label{eq:W-bounds}
+ 1\le W\le2,\qquad
+ 0\le-W_r\le\frac{CM_*}{r^2},\qquad
+ 0\le W_s\le\frac{CM_*}{r^2}.
+\end{equation}
+Only integrals of $V$ occur here; its derivatives are not needed.
+
+Define $R$ by the exact decomposition
+\begin{equation}\label{eq:psi-decomposition}
+ \psi(s,t)=a(s)W(s,t)
+       +\int_{\gamma(s)}^t\psi_r(\sigma,L)\dd \sigma+R(s,t).
+\end{equation}
+Substitution into \eqref{eq:sideways-volterra} gives
+\[
+ \begin{split}
+ ((I-\mathcal K)R)(s,t)
+ =\int_t^s\int_t^\sigma V(\sigma,z)\left[
+   \int_{\gamma(\sigma)}^z\psi_r(\xi,L)\dd \xi
+             +(a(\sigma)-a(s))W(\sigma,z)\right]\dd z\dd \sigma.
+ \end{split}
+\]
+The first term is bounded by $CM_*r^{-1/2}\sqrt E$, by
+\eqref{eq:primitive-bound} and \eqref{eq:weighted-volterra} with
+$q=1/2$. For the second, \eqref{eq:charge-derivative} gives
+$|a(\sigma)-a(s)|\le C\sqrt{(s-\sigma)E}$, since every $\sigma\ge t\ge KL$.
+Use \eqref{eq:age-moment}, $W\le2$, and the inverse in the
+$q=-1/2$ norm to obtain
+\begin{equation}\label{eq:remainder-bound}
+ |R(s,t)|\le\frac{CM_*}{\sqrt r}\sqrt E.
+\end{equation}
+
+For the derivative estimates, differentiate the original integral
+equation, rather than the bound on $R$:
+\begin{align}
+ \psi_s(s,t)&=\frac{\dd}{\dd s}\psi(s,L)-\psi_r(s,L)
+                 +\int_t^s V(s,z)\psi(s,z)\dd z,
+ \label{eq:psi-U-formula}\\
+ \psi_r(s,t)&=\frac{\psi_r(t,L)}{ r_t (s,t)}
+       -\frac1{ r_t (s,t)}\int_t^s V(\sigma,t)\psi(\sigma,t)\dd \sigma.
+ \label{eq:h-formula}
+\end{align}
+In the second formula, the contribution of $a(s)W$ is $a(s)W_r$.
+The difference $a(\sigma)-a(s)$ is estimated using
+$s-\sigma\le2[r(\sigma,t)-r(s,t)]$ and
+\[
+ \int_r^\infty\sqrt{x-r}\,x^{-3}\dd x=\frac\pi{8r^{3/2}}.
+\]
+The boundary integral in \eqref{eq:psi-decomposition} contributes
+at most $CM_*\sqrt E\int_r^\infty x^{-5/2}\dd x$; $R$ contributes
+at most $CM_*^2\sqrt E\int_r^\infty x^{-7/2}\dd x$.
+Since $M_*/r\le1/32$, these estimates give
+\begin{equation}\label{eq:h-decomposition}
+ \left|\psi_r(s,t)-\frac{\psi_r(t,L)}{ r_t (s,t)}-a(s)W_r(s,t)\right|
+ \le\frac{CM_*}{r^{3/2}}\sqrt E.
+\end{equation}
+The same substitution in \eqref{eq:psi-U-formula}, now integrating
+on an outgoing slice, yields
+\begin{equation}\label{eq:psiU-estimate}
+ \left|\psi_s(s,t)-\frac{\dd}{\dd s}\psi(s,L)+\psi_r(s,L)\right|
+ \le C\left[\frac{M_*|a(s)|}{r^2}
+                    +\frac{M_*}{r^{3/2}}\sqrt E\right].
+\end{equation}
+
+The ray entering at time $KL$ reaches $b_0$ within $2L$, since
+$- r_s \ge1/2$ while its radius is at least $b_0$.
+Thus every annulus $b_0\le r\le L$ on a slice $s\ge(K+2)L$ lies
+in $\mathcal D$. On such a slice, \eqref{eq:psi-decomposition},
+\eqref{eq:remainder-bound}, and \eqref{eq:h-decomposition} give
+\[
+ \begin{split}
+ \left|\frac\theta\lambda-a(s)(W_r-W/r)
+       -\frac{\psi_r(t,L)}{r_t}
+       +\frac1r\int_{\gamma(s)}^t\psi_r(\sigma,L)\dd \sigma\right|
+ \le\frac{CM_*}{r^{3/2}}\sqrt E.
+ \end{split}
+\]
+By \eqref{eq:W-bounds}, $W/r-W_r\ge1/r$.
+On $[b_0,2b_0]$, the squared radial integral of all other terms is
+at most $CE$. For the boundary derivative use
+$\dd r= r_t \dd t$ and $ r_t \ge1/2$; for its primitive use
+\eqref{eq:primitive-bound} and $\int_{b_0}^{2b_0}r^{-1}\dd r=\log2$;
+for the remainder use $M_*^2\int_{b_0}^{2b_0}r^{-3}\dd r\le C$.
+Therefore the radial mass equation and
+$(x+y)^2\ge x^2/2-y^2$ give
+\begin{equation}\label{eq:charge-bound}
+ M_*\ge\frac{\kappa a(s)^2}{8b_0}-CE,
+ \qquad |a(s)|\le CM_*.
+\end{equation}
+The second assertion follows because $b_0=32M_*$ and
+$E\le M_0\le M_*$.
+
+Choose a constant $\mathcal L\ge64$ and put $b=\mathcal LM_*<L$.
+Hardy's inequality gives
+\begin{equation}\label{eq:primitive-hardy}
+ \begin{split}
+ \int_b^L\frac1{r^2}
+       \left|\int_{\gamma(s)}^t\psi_r(\sigma,L)\dd \sigma\right|^2\dd r
+ &\le K^2\int_{\gamma(s)}^s
+   \frac{\left|\int_{\gamma(s)}^t\psi_r(\sigma,L)\dd \sigma\right|^2}
+        {(t-\gamma(s))^2}\dd t\\
+ &\le4K^2E.
+ \end{split}
+\end{equation}
+Here $\dd r\le\dd t$ and $r\ge(t-\gamma(s))/K$.
+The primitive vanishes at its left endpoint. Its boundary term
+there is zero, since
+$\left|\int_{\gamma(s)}^{\gamma(s)+\xi}\psi_r(\sigma,L)\dd \sigma\right|^2/\xi
+\le\int_{\gamma(s)}^{\gamma(s)+\xi}\psi_r(\sigma,L)^2\dd \sigma\to0$;
+the right endpoint term in the integration-by-parts proof of
+Hardy's inequality is nonpositive.
+
+Using \eqref{eq:charge-bound}, the leading term in the preceding
+formula for $\theta/\lambda$ contributes at most
+$CM_*^2\int_b^Lr^{-2}\dd r$. The boundary derivative and its
+primitive contribute at most $CE$, while the remainder contributes
+at most $CM_*^2b^{-2}E$. Hence
+\begin{equation}\label{eq:outer-mass-small}
+ m(s,L)-m(s,b)\le C\left[\frac{M_*}{\mathcal L}+E\right].
+\end{equation}
+At $r=L$, definition \eqref{eq:boundary-coefficient} and
+$s-\gamma(s)\le KL$ imply
+\[
+ \frac{\psi(s,L)^2}{2L}\le C\left[\frac{M_*^2}{L}+E\right].
+\]
+Since
+$\mathcal E_c(s,L)-\psi(s,L)^2/(2L)\le m(s,L)/\kappa$,
+the lower energy estimate \eqref{eq:obs-energy-lower} gives
+\begin{equation}\label{eq:late-mass-lower}
+ m(s,L)\ge\kappa\left[M_0-CE-C\frac{M_*^2}{L}\right].
+\end{equation}
+Choose $\mathcal L$ large, then a fixed $\epsilon_0>0$ small, and
+restrict to $M_0/L\le\epsilon_0$. By reducing $\delta$, the last
+two estimates imply on every slice $s\ge(K+2)L$ that
+\begin{equation}\label{eq:tight-inner-mass}
+ m(s,b)\ge\frac\kappa4 M_0.
+\end{equation}
+Indeed, after division by $M_0$ the three error terms are bounded
+ by constant multiples of $A/\mathcal L$, $\delta$, and
+ $A^2\epsilon_0$, respectively.
+
+We now compare the same boundary integral at $r=b$ and $r=L$ over
+a late interval of outer duration at most $Hb$. Use the boundary measure at
+$r=b$, expressed in the unchanged auxiliary chart:
+\[
+ \dd\tau_b=(-(r_s)_b)\dd s.
+\]
+The integral at $b$ is
+\[
+ \begin{split}
+ E_b&=\int\left[\psi_r(s,b)^2
+             +\left(\frac{\dd\psi_b}{\dd\tau_b}\right)^2\right]\dd\tau_b\\
+ &=\int\left[(-(r_s)_b)\psi_r(s,b)^2
+             +\frac{(\psi_s-(r_s)_b\psi_r)^2}{-(r_s)_b}(s,b)\right]\dd s.
+ \end{split}
+\]
+Both factors of $-(r_s)_b$ follow from the derivative at fixed
+radius and the time measure. On $r=b$, differentiation of the
+equation defining that curve gives
+$\dd s/\dd t=(r_t)_b/(-(r_s)_b)$. Thus the boundary-data term in
+\eqref{eq:h-decomposition} satisfies
+\[
+ \int(-(r_s)_b)\left(\frac{\psi_r(t,L)}{(r_t)_b}\right)^2\dd s
+ =\int\frac{\psi_r(t,L)^2}{(r_t)_b}\dd t\le2E.
+\]
+The term $\dd\psi(s,L)/\dd s-\psi_r(s,L)$ in
+\eqref{eq:psiU-estimate} also has squared time integral at most
+$CE$, including the factor $(-(r_s)_b)^{-1}\le2$.
+By \eqref{eq:charge-bound}, the remaining terms in these two
+estimates are bounded pointwise by
+\[
+ C\left[\frac{M_*^2}{b^2}+\frac{M_*}{b^{3/2}}\sqrt E\right].
+\]
+Squaring and integrating over duration at most $Hb$ therefore gives
+\begin{equation}\label{eq:inner-energy-upper}
+ E_b\le CE+CH\left[\frac{M_*}{\mathcal L^3}
+                              +\frac{E}{\mathcal L^2}\right].
+\end{equation}
+The constants here are independent of $H$ and $\mathcal L$.
+
+At the beginning of this interval,
+\[
+ \frac{2m(s,b)}b\ge\epsilon_b:=\frac{\kappa}{2A\mathcal L}.
+\]
+The geometric hypotheses hold on the smaller cylinder with the same
+$\kappa,K$. Its duration and boundary integral are measured using
+$\dd\tau_b$ as just defined. No coordinate is changed here:
+the identities defining $E_b$ express that boundary integral entirely
+in the fixed $(s,t)$ chart. The parametrization-independent form of
+Lemma~\ref{lem:threshold-observation}, with the same constant $c$,
+therefore gives
+\[
+ E_b>e(\epsilon_b)b
+\]
+over a boundary interval of measure $C_{\epsilon_b}b$.
+Since $-(r_s)_b\ge1/2$, this interval has $s$-length at most
+$Hb$ with $H=2C_{\epsilon_b}$. For sufficiently large
+$\mathcal L$, \eqref{eq:threshold-orders} gives
+\[
+ H\le C(1+\log\mathcal L),\qquad
+ e(\epsilon_b)b\ge
+       \frac{M_*}{C\mathcal L^2(1+\log\mathcal L)^2}.
+\]
+The ratio of $CHM_*/\mathcal L^3$ in
+\eqref{eq:inner-energy-upper} to this lower bound is at most
+$C(1+\log\mathcal L)^3/\mathcal L$, which tends to zero.
+Choose $\mathcal L$ sufficiently large that this ratio is less
+than $1/4$. Then choose $\delta$ sufficiently small that the two
+terms containing $E\le\delta M_*/A$ sum to less than another
+quarter of the same lower bound. This contradicts the lower bound
+for $E_b$.
+
+All choices are independent of $M_0/L$. The radius $b_0=32M_*$ and
+the constants in the integral estimates are fixed first. Choose
+$\mathcal L\ge64$ large enough both for
+\eqref{eq:tight-inner-mass} and the last comparison; this fixes
+$\epsilon_b$ and $H$. Next reduce $\epsilon_0$ until $L\ge2b$,
+$Hb\le L$, and the $M_*^2/L$ term in
+\eqref{eq:late-mass-lower} is sufficiently small. Finally fix
+$\delta$ to satisfy the preceding smallness requirements.
+The late interval starts at $(K+2)L$ and ends by $(K+3)L$.
+Every axis label used lies in $[0,T]$, since $\gamma(s)\ge0$ for
+$s\ge KL$, and the integral equation on $\mathcal D$ uses only
+$t\ge KL$.
+
+If $M_0/L\ge\epsilon_0$, apply
+Lemma~\ref{lem:threshold-observation} with threshold $2\epsilon_0$.
+Choose $C_{\rm obs}\ge\max\{K+4,C_{2\epsilon_0}\}$.
+The boundary integral is then greater than
+$e(2\epsilon_0)L\ge2e(2\epsilon_0)M_0$, since $M_0\le L/2$.
+Taking $\delta_m$ smaller than both this fixed coefficient and the
+fixed $\delta$ above proves the theorem.
+\end{proof}
+
+\subsection{Decay of the boundary energy}
+
+\begin{corollary}\label{cor:full-energy-observation}
+There is $\delta_E>0$, depending only on $\kappa,K$, such that
+the same interval satisfies
+\begin{equation}\label{eq:full-energy-observation}
+ \int_0^{C_{\rm obs}L}\left[\psi_r(s,L)^2
+       +\left(\frac{\dd}{\dd s}\psi(s,L)\right)^2\right]\dd s
+ \ge\delta_E\mathcal E_c(0,L)
+\end{equation}
+for every constant $c$.
+\end{corollary}
+
+\begin{proof}
+Write $E_0=\mathcal E_c(0,L)$ and $D_0=1/2+\kappa^{-1}$.
+The case $E_0=0$ is immediate. If $\psi(0,L)^2/L\le M_0$, then
+$E_0\le D_0M_0$, and Theorem~\ref{thm:uniform-mass-observation}
+gives the result. Otherwise $E_0\le D_0\psi(0,L)^2/L$.
+Suppose the boundary integral $E$ satisfies $E\le\delta_EE_0$.
+The energy identity gives $m(s,r)\le E_0+E/2\le2E_0$ for small
+fixed $\delta_E$. Choose the sign of $\psi$ according to
+$\psi(0,L)$. In \eqref{eq:sideways-volterra}, the nonintegral term
+is at least $|\psi(0,L)|/2$ until the first entered ray reaches
+any fixed radius $\rho L$, because its error is at most
+\[
+ \sqrt{2KLE}\le\sqrt{2KD_0\delta_E}\,|\psi(0,L)|.
+\]
+Choose $\rho\in(0,1)$ so that
+$\kappa(\rho^{-1}-1)/(16D_0)\ge4$.
+The same positive-kernel and mass argument as before gives
+\[
+ m(s,L)\ge\frac{\kappa\psi(0,L)^2}{16L}(\rho^{-1}-1)-\frac K2E
+ \ge4E_0-\frac K2\delta_EE_0>2E_0
+\]
+after reducing $\delta_E$. This is a contradiction.
+\end{proof}
+
+The choice of the scalar constant $c$ can now be removed from the
+energy used in the final argument. Define
+\[
+ Q_L(s)=\frac L2\left[
+    \left(\frac{\theta_L}{\lambda_L}\right)^2-\log(1-\mu_L)\right]
+ \ge m(s,L).
+\]
+
+\begin{corollary}\label{cor:intrinsic-stabilization}
+There are $0<q<1$ and $C<\infty$, depending only on
+$\kappa,K$, such that every complete interval
+$[a,a+C_{\rm obs}L]$ satisfies
+\begin{equation}\label{eq:Q-recurrence}
+ Q_L(a+C_{\rm obs}L)\le qQ_L(a)+CL
+ \left[\operatorname{TV}_{[a,a+C_{\rm obs}L]}
+                         \left(\frac{\alpha_L}{\lambda_L}\right)\right]^2.
+\end{equation}
+On every subinterval,
+\begin{equation}\label{eq:Q-square-root}
+ \sqrt{Q_L(s)}\le\sqrt{Q_L(a)}+\sqrt{L/2}\,
+ \operatorname{TV}_{[a,s]}\left(\frac{\alpha_L}{\lambda_L}\right).
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+For the boundary estimate choose $c=\alpha(a,L)/\lambda(a,L)$.
+Then $\psi_r(a,L)=0$ and
+$\psi(a,L)/L=-\theta(a,L)/\lambda(a,L)$, so
+$\mathcal E_c(a,L)=Q_L(a)$.
+Write $V_a$ for the total variation in \eqref{eq:Q-recurrence}.
+Since $|\psi_r(s,L)|\le V_a$, the preceding corollary gives
+\[
+ \int_a^{a+C_{\rm obs}L}
+       \left(\frac{\dd}{\dd s}\psi(s,L)\right)^2\dd s
+       +C_{\rm obs}LV_a^2\ge\delta_EQ_L(a).
+\]
+Along $r=L$,
+\[
+ \frac{\dd}{\dd s}\left(\frac{\theta_L}{\lambda_L}\right)
+ =\frac{\dd}{\dd s}\left(\frac{\alpha_L}{\lambda_L}\right)
+                   -\frac{\dd}{\dd s}\phi(s,L).
+\]
+Combining this with the boundary mass identity and
+$L\,\dd\phi(s,L)/\dd s=(r\phi_s)_L+\theta_L/\lambda_L$ yields
+\begin{equation}\label{eq:Q-work}
+ \frac{\dd Q_L}{\dd s}
+       +\frac{L^2}{2}\left(\frac{\dd}{\dd s}\phi(s,L)\right)^2
+ =L\frac{\theta_L}{\lambda_L}
+             \frac{\dd}{\dd s}\left(\frac{\alpha_L}{\lambda_L}\right).
+\end{equation}
+Since $|\theta_L/\lambda_L|\le\sqrt{2Q_L/L}$, for
+$\varepsilon>0$ this implies
+\[
+ \frac{\dd}{\dd s}\sqrt{Q_L+\varepsilon}
+ \le\sqrt{L/2}\left|
+            \frac{\dd}{\dd s}\left(\frac{\alpha_L}{\lambda_L}\right)
+                              \right|.
+\]
+Integrate and let $\varepsilon\downarrow0$ to prove
+\eqref{eq:Q-square-root}, including at zeros of $Q_L$.
+The absolute value of the integrated right side of
+\eqref{eq:Q-work} is therefore at most
+\[
+ \sqrt{2LQ_L(a)}V_a+LV_a^2.
+\]
+Moreover, $\dd\psi(s,L)/\dd s=L\,\dd\phi(s,L)/\dd s$.
+Combining the lower bound for its squared integral with
+\eqref{eq:Q-work}, and using
+\[
+ \sqrt{2LQ_L(a)}V_a
+ \le\frac{\delta_E}{4}Q_L(a)+\frac2{\delta_E}LV_a^2,
+\]
+gives \eqref{eq:Q-recurrence} with
+\[
+ q=1-\delta_E/4,
+ \qquad C=1+C_{\rm obs}/2+2/\delta_E.
+\]
+We may take $0<\delta_E\le1$. The definition of $Q_L$ and identity
+\eqref{eq:Q-work} are independent of the constant $c$ used on this
+particular boundary interval.
+\end{proof}
+
+
+\section{Continuation at the central endpoint}
+\label{sec:endpoint}
+
+By the preceding estimates, there are constants independent of the
+radius such that
+\begin{equation}\label{eq:endpoint-bounds}
+ \ell\le\lambda\le\Lambda,\qquad 1-\mu\ge\kappa>0,
+ \qquad
+ \left|\frac\theta\lambda\right|+|r\alpha'|\le C,
+ \qquad
+ \left|\frac\theta\lambda\right|^3\le C\mu.
+\end{equation}
+Since $-\nu=\lambda$ on the axis and $\partial_r(-\nu)\ge0$, we
+also have $-\nu\ge\ell$ in the fixed coordinates. Write
+\[
+ R(u)=r(u,0),\qquad M(u)=m(u,0).
+\]
+Then
+\begin{equation}\label{eq:radius-axis-time}
+ \ell(-u)\le R(u)=\int_u^0\lambda(u,v)\,\dd v\le\Lambda(-u).
+\end{equation}
+
+On a regular cylinder $0\le r\le b$, set, as a function of the
+original outgoing coordinate $u$,
+\begin{equation}\label{eq:endpoint-Q}
+ Q_b(u)=\frac b2\left[
+       \left(\frac\theta\lambda\right)_b^2-\log(1-\mu_b)\right]
+       \ge m_b.
+\end{equation}
+Use the boundary measure $\dd\tau_b=(-\nu_b)\dd u$ from
+\eqref{eq:boundary-measure}. Corollary~\ref{cor:intrinsic-stabilization}
+gives constants $H>0$, $0<q<1$, and $C>0$ such that, for any
+regular cylinder interval $[a_0,a_1]$ with
+\[
+ \int_{a_0}^{a_1}(-\nu_b)\,\dd u=Hb,
+\]
+we have
+\begin{equation}\label{eq:endpoint-decay}
+ Q_b(a_1)\le qQ_b(a_0)
+ +Cb\left[\operatorname{TV}_{[a_0,a_1]}
+                 \left(\frac\alpha\lambda\right)_b\right]^2.
+\end{equation}
+On every regular subinterval, with no prescribed duration,
+\begin{equation}\label{eq:endpoint-sqrt}
+ \sqrt{Q_b(a_1)}\le\sqrt{Q_b(a_0)}
+ +\sqrt{b/2}\,\operatorname{TV}_{[a_0,a_1]}
+                     \left(\frac\alpha\lambda\right)_b.
+\end{equation}
+These are boundary identities and estimates in the fixed chart.
+Total variation is invariant under increasing parametrizations of
+the boundary, which justifies the use of the original $u$-endpoints.
+Moreover, \eqref{eq:endpoint-bounds} implies $Q_b\le Cb$.
+All constants in this section are independent of the parameter
+$\varepsilon$ introduced below.
+
+\subsection{Decay of the mass ratio on the limiting cone}
+
+The integral in \eqref{eq:hypothesis} is finite also on $v=0$.
+Indeed, continuity on compact regular segments as $v\uparrow0$ gives the same bound on
+every segment $u_i\le u\le u_0<0$, and monotone convergence then
+gives the bound on the whole cone. Since $R$ decreases to zero, a
+change of variable from $u$ to $r=R(u)$ yields
+\[
+ \int_0^{R(u_i)}\frac{\mu}{(1-\mu)r}\,\dd r<\infty.
+\]
+Along this cone, $m$ is nondecreasing as a function of the outward
+radius, because $m_u\le0$ and $r_u<0$. If
+$\mu(r_j)\ge\eta>0$ for a sequence $r_j\downarrow0$, then
+\[
+ \mu(r)\ge\frac{r_j}{r}\mu(r_j)\ge\frac\eta2
+ \qquad (r_j\le r\le2r_j).
+\]
+A subsequence can be chosen so that these intervals are disjoint.
+Each contributes at least $(\eta/2)\log2$ to the preceding integral,
+which is impossible. This is the monotonicity argument of
+\cite[p.~190, Lemma~2]{ChristodoulouInstability}, in the present
+coordinates. Thus
+\begin{equation}\label{eq:cone-mass}
+ M(u)=o(R(u))=o(-u),\qquad \partial_uM\le0.
+\end{equation}
+
+\subsection{The trace on a cylinder with small exterior mass ratio}
+
+Suppose that $r=b$ is contained in the regular region on an interval
+starting at $u_0$, and that $\mu\le\varepsilon$ at every point of
+this interval with $r\ge b$. An incoming characteristic ending at
+$(u,b)$ remains in $r\ge b$ when followed backwards to $u_0$.
+The differentiated field equation is
+\begin{align}
+ \partial_u(r\alpha')
+ ={}&\frac{-\nu}{r}\left(\frac{2\mu}{1-\mu}-1\right)(r\alpha')
+ \notag\\
+ &+\frac{-\nu}{(1-\mu)r}\frac\theta\lambda
+            \left[\left(\frac\theta\lambda\right)^2-3\mu\right].
+ \label{eq:endpoint-derivative-equation}
+\end{align}
+By \eqref{eq:endpoint-bounds},
+\[
+ \frac1{1-\mu}\left|\frac\theta\lambda
+       \left[\left(\frac\theta\lambda\right)^2-3\mu\right]\right|
+       \le C\mu.
+\]
+The homogeneous propagator from $t$ to $u$ is
+\[
+ \frac{r(u,v)}{r(t,v)}\exp\left(
+       2\int_t^u\frac{\mu(-\nu)}{(1-\mu)r}(s,v)\,\dd s\right).
+\]
+Writing $r_i=r(u_0,v)$ and using the uniform integral bound, we obtain
+\begin{align*}
+ |r\alpha'(u,v)|
+ &\le C\frac{r(u,v)}{r_i}
+   +C\varepsilon r(u,v)\int_{u_0}^u
+                       \frac{-\nu(s,v)}{r(s,v)^2}\,\dd s\\
+ &\le C\left(\frac{r(u,v)}{r_i}+\varepsilon\right),
+\end{align*}
+where the last step uses $r_u=\nu$. At the endpoint $r=b$,
+$r_i\ge b+\ell(u-u_0)$. Differentiation along the cylinder gives
+\begin{equation}\label{eq:endpoint-input-derivative}
+ \frac1{-\nu_b}\frac{\dd}{\dd u}
+                 \left(\frac\alpha\lambda\right)_b
+ =\frac1b\left[b\alpha'_b+
+          \frac{\mu_b}{1-\mu_b}\left(\frac\theta\lambda\right)_b\right].
+\end{equation}
+Consequently, after $u-u_0\ge b/(\ell\varepsilon)$,
+\begin{equation}\label{eq:endpoint-small-variation}
+ \operatorname{TV}\left(\frac\alpha\lambda\right)_b\le C\varepsilon
+\end{equation}
+on every subsequent interval $[a_0,a_1]$ contained in the cylinder
+with $\int_{a_0}^{a_1}(-\nu_b)\dd u\le Hb$.
+
+\subsection{Decay of the boundary energy}
+
+Starting after this waiting period, apply
+\eqref{eq:endpoint-decay} on consecutive intervals $[a_k,a_{k+1}]$
+chosen by
+\[
+ \int_{a_k}^{a_{k+1}}(-\nu_b)\,\dd u=Hb.
+\]
+At their endpoints,
+\[
+ Q_b(a_k)\le Cq^k b+C\varepsilon^2b.
+\]
+Choose $\varepsilon>0$ sufficiently small and then
+$N=N(\varepsilon)$ sufficiently large that the two terms on the
+right are each at most $\varepsilon b/64$ for $k\ge N$.
+For any point between consecutive endpoints,
+\eqref{eq:endpoint-sqrt} and \eqref{eq:endpoint-small-variation}
+give, after decreasing the permitted upper bound for $\varepsilon$
+if necessary,
+\begin{equation}\label{eq:endpoint-small-Q}
+ Q_b\le2(\varepsilon b/32)+C\varepsilon^2b
+       \le\varepsilon b/8.
+\end{equation}
+The same estimate holds on a final interval whose boundary measure
+is less than $Hb$.
+Thus \eqref{eq:endpoint-small-Q} holds for the remainder of any
+such cylinder after the waiting period and $N$ complete intervals.
+
+\subsection{Selection of the cylinder}
+
+Suppose that \eqref{eq:mu-limit} fails. Choose $\varepsilon$ small
+enough for the preceding estimates and strictly below the resulting
+positive full-triangle $\limsup\mu$. There are then points with
+$\mu>\varepsilon$ at arbitrarily late outgoing times. By
+\eqref{eq:cone-mass}, we may restrict to a fixed late subtriangle
+on which $\mu(u,0)\le\varepsilon$. Define
+\[
+ b_*(u)=\sup\{r(t,v):(t,v)\in\mathcal Q,\ t\ge u,\ \mu(t,v)>\varepsilon\}.
+\]
+The set is nonempty for every $u<0$. Radial mass monotonicity and
+$M(t)\le M(u)$ for $t\ge u$ imply
+\begin{equation}\label{eq:endpoint-envelope}
+ 0<b_*(u)\le\frac{2M(u)}\varepsilon=o(-u).
+\end{equation}
+In particular, $b_*$ is nonincreasing and tends to zero.
+
+We record two consequences of regularity needed below. Every point
+with $\mu>\varepsilon$ lies away from both the axis and $v=0$.
+It therefore has a neighborhood in $(u,r)$ coordinates contained
+in the regular region. To prove right-continuity of $b_*$ at $u$,
+choose, for any $\delta>0$, such a point at a time $t\ge u$ with
+radius greater than $b_*(u)-\delta$. If $t>u$, this point remains
+in the defining set for all sufficiently small increases of $u$.
+If $t=u$, continuity preserves $\mu>\varepsilon$ at the same
+radius for sufficiently small increases of $t$. In either case,
+\[
+ \lim_{s\downarrow u}b_*(s)\ge b_*(u)-\delta.
+\]
+Monotonicity and the arbitrariness of $\delta$ prove
+right-continuity. Moreover, for every $t\ge u$, all available
+radii $r\ge b_*(u)$ satisfy $\mu(t,r)\le\varepsilon$.
+For $r>b_*(u)$ this follows from the definition; at equality,
+a strict inequality $\mu>\varepsilon$ would persist at a slightly
+larger radius and give a contradiction.
+
+Choose $b_0>0$ smaller than the value of $b_*$ at the initial
+time of this subtriangle. Set $b_n=2^{-n}b_0$ and let $u_n$ be
+the first time at which $b_*(u)\le b_n$. These times are finite,
+since $b_*(u)\to0$, and the threshold is attained by
+right-continuity. They are nondecreasing, with repeated values
+allowed, and $u_n\uparrow0$: for each fixed $u<0$, positivity of
+$b_*(u)$ implies $b_n<b_*(u)$ and hence $u_n>u$ for large $n$.
+Thus
+\[
+ b_*(u)\le b_n\quad(u\ge u_n),\qquad
+ b_*(u)>b_n/2\quad(u_n\le u<u_{n+1}).
+\]
+For $u<u_n$ we have $b_*(u)>b_n$. Letting $u\uparrow u_n$
+in \eqref{eq:endpoint-envelope}, using continuity of $M$ at the
+regular point $(u_n,0)$, gives
+\[
+ b_n\le\frac{2M(u_n)}\varepsilon=o(-u_n).
+\]
+It follows that
+\begin{equation}\label{eq:endpoint-long-interval}
+ \limsup_{n\to\infty}\frac{u_{n+1}-u_n}{b_n}=\infty.
+\end{equation}
+Indeed, an eventual bound $u_{n+1}-u_n\le Cb_n$ would imply
+\[
+ -u_n=\sum_{j\ge n}(u_{j+1}-u_j)
+       \le C\sum_{j\ge n}b_j=2Cb_n,
+\]
+contrary to $b_n=o(-u_n)$.
+
+Choose indices along which the quotient in
+\eqref{eq:endpoint-long-interval} tends to infinity. For all
+sufficiently large such indices, the cylinder $0\le r\le b_n$
+exists throughout $[u_n,u_{n+1}]$, because $R$ is decreasing and
+\[
+ R(u_{n+1})\ge\ell(-u_{n+1})\gg b_{n+1}=b_n/2.
+\]
+Its exterior satisfies $\mu\le\varepsilon$ throughout this
+interval. The waiting period has original coordinate length
+$b_n/(\ell\varepsilon)$, and, since $-\nu_b\ge\ell$,
+the next $N$ intervals of boundary measure $Hb_n$ require at
+most $NHb_n/\ell$ further units of $u$. By
+\eqref{eq:endpoint-long-interval}, both fit before $u_{n+1}$,
+with a nonempty interval remaining.
+
+Choose $u_*<u_{n+1}$ after these intervals. Since
+$b_*(u_*)>b_n/2$, its defining supremum supplies a point
+$(t,r_*)$ such that
+\[
+ t\ge u_*,\qquad b_n/2<r_*\le b_n,
+ \qquad \mu(t,r_*)>\varepsilon.
+\]
+In fact $t<u_{n+1}$, because $b_*(u_{n+1})\le b_n/2$.
+Radial mass monotonicity then gives
+\[
+ m(t,b_n)\ge m(t,r_*)>\frac{\varepsilon b_n}{4}.
+\]
+On the other hand, \eqref{eq:endpoint-small-Q} applies at $t$,
+and hence
+\[
+ \frac{\varepsilon b_n}{4}<m(t,b_n)
+       \le Q_{b_n}(t)\le\frac{\varepsilon b_n}{8},
+\]
+a contradiction. This proves \eqref{eq:mu-limit}.
+
+\subsection{Application of Christodoulou's extension theorem}
+
+Equation~\eqref{eq:mu-limit} implies that the supremum of $\mu$
+over a past subtriangle tends to zero as its initial outgoing
+slice approaches the endpoint. This is the small-mass hypothesis
+of \cite[p.~1172, Theorem~5.1 and (5.1)]{ChristodoulouBV}.
+
+The initial gauge has already been fixed.  To use the labels in
+\cite[p.~1172, Theorem~5.1]{ChristodoulouBV}, make only the
+translation
+\[
+ U=u-u_i,\qquad V=v-u_i,\qquad v_*=-u_i.
+\]
+The axis remains diagonal, the initial cone becomes $U=0$ with
+$r(0,V)=V/2$, and the endpoint has labels $(v_*,v_*)$.
+The translation introduces no factors in
+$\lambda,\nu,\theta,\zeta$, or $\alpha$.  In particular the
+translated initial datum is $C^1$ on a neighborhood of
+$[0,v_*]$.  Extend it to a $C^1$ function on $[0,\infty)$ by a
+cutoff supported in a slightly larger initial-data interval and
+equal to one near $[0,v_*]$.
+
+For every $0<v_0<v_*$, the given solution on the corresponding
+smaller closed triangle is in the $C^1$ class of
+\cite[p.~1157]{ChristodoulouBV}: regularity and compactness give
+the required lower bounds for $\lambda$ and $\nu$ there.
+These restrictions provide the smaller-triangle solutions with
+the extended datum required by Theorem~5.1.  The full-triangle
+limit already proved gives
+\[
+ \lim_{a\uparrow v_*}
+       \sup_{a<U<V<v_*}\mu(U,V)=0.
+\]
+Thus Theorem~5.1 supplies a $C^1$ solution on a larger triangle.
+Characteristic uniqueness
+\cite[p.~1148, Theorem~3.1]{ChristodoulouBV} identifies it with
+the original solution on every smaller triangle, and continuity
+gives agreement on the regular part of the limiting cone.
+Translating back gives the desired $C^1$ continuation across
+$(0,0)$.
+
+
+\section{What this criterion supplies for weak cosmic censorship}
+
+The contrapositive of Theorem~\ref{thm:main} is a statement about a
+family of cones: a nonextendible central endpoint satisfying the other
+hypotheses cannot have uniformly bounded complete incoming blueshift
+integrals. It does not assert that the integral on its limiting cone
+$v=0$ is infinite. The estimates in Sections~\ref{sec:estimates}
+and~\ref{sec:endpoint} use the uniform bound on the other cones,
+in particular in the characteristic propagator for $r\alpha'$.
+
+To compare the statements precisely, Christodoulou defines the
+blueshift exponent $\gamma$ in
+\cite[p.~189, (2.1)]{ChristodoulouInstability}. On the distinguished
+cone $s=0$, its radius is $r=ae^{-t}$ and
+$\dd\gamma=\mu(1-\mu)^{-1}\dd t$; see
+\cite[p.~187, (1.13), and p.~189, (1.26)]{ChristodoulouInstability}.
+Since $\dd t=-\dd r/r$, boundedness of $\gamma$ is equivalent to
+\[
+ \int_{u_i}^0\frac{\mu(-\nu)}{(1-\mu)r}(u,0)\,\dd u<\infty.
+\]
+Lemma~2, p.~190, proves decay of $\mu$ on this cone. The paragraph
+following it, continued on p.~191, invokes the extension criterion
+and proceeds with unbounded $\gamma$. The extension theorem actually
+requires smallness on a whole triangle, as stated in
+\cite[p.~1172, Theorem~5.1]{ChristodoulouBV}.
+The present proof obtains that interior control under the stronger
+uniform hypothesis. It does not prove the reverse implication from
+finite terminal-cone blueshift to that uniform hypothesis.
+
+This distinction matters for the hypotheses of the instability
+results. Both \cite[p.~192, Theorem~2.1, and pp.~213--214,
+Theorem~3.1]{ChristodoulouInstability} explicitly assume unbounded
+$\gamma$. The exceptional set defined on p.~214 includes that
+condition, and the positive-codimension conclusion of Theorem~4.1,
+p.~216, is stated in $BV\cap L^1(\mathbb R)$, with the data variable
+and logarithmic radial coordinate specified on p.~214, (4.1)--(4.2).
+It is a statement about disjoint two-parameter affine families
+through exceptional data. It should be distinguished from an
+open dense genericity statement in a differentiable topology.
+
+There is a separate regularity issue in applying this criterion to
+such perturbations. In the instability paper the symbol $\alpha$
+means $\partial_r(r\phi)$; it is $\alpha/\lambda$ in the notation
+used here, and differs by a factor of two from our initial datum
+when $r=v/2$. Also, the first perturbation direction in
+\cite[p.~215, (4.5)]{ChristodoulouInstability} vanishes to the left
+of zero and has right limit one there; the second direction is
+chosen absolutely continuous. Thus the full two-parameter family
+as written is a BV family, not a family of $C^1$ data. Neither those
+perturbations nor arbitrary AC data are covered just by the $C^1$
+continuation argument above.
+
+For comparison, \cite[Section~1.4.1, Theorem~1.4 and the following
+discussion]{Cicortas2026} gives an AC formulation of the
+four-dimensional instability result and explicitly identifies the
+missing published passage to unbounded terminal-cone blueshift.
+Its own main theorem concerns circular symmetry in $2+1$ dimensions
+with negative cosmological constant; the mass-gap argument supplying
+its blueshift input is in Section~1.3.3. That argument does not
+supply the missing four-dimensional implication here.
+
+To use the present result in the original four-dimensional WCC
+argument, one would still need either to derive uniform interior-cone
+control from bounded terminal-cone blueshift, to derive the required
+triangle smallness directly from that single-cone hypothesis, or to
+adapt the instability argument to the unbounded family supplied by
+our contrapositive. A formulation for AC or BV data would additionally
+require estimates and a continuation theorem in that class. The
+perturbation, genericity, and global causal conclusions remain
+separate parts of the WCC argument. The criterion proved here resolves
+none of these additional steps by itself.
+
+\clearpage
+\begin{thebibliography}{9}
+\bibitem{ChristodoulouBV}
+D.~Christodoulou,
+\emph{Bounded Variation Solutions of the Spherically Symmetric
+Einstein--Scalar Field Equations},
+Communications on Pure and Applied Mathematics \textbf{46} (1993),
+1131--1220.
+
+\bibitem{ChristodoulouInstability}
+D.~Christodoulou,
+\emph{The instability of naked singularities in the gravitational
+collapse of a scalar field},
+Annals of Mathematics, Second Series, \textbf{149} (1999), no.~1,
+183--217.
+
+\bibitem{Cicortas2026}
+S.~Cicortas,
+\emph{Weak cosmic censorship for the circularly symmetric
+Einstein--scalar field system in $2+1$ dimensions},
+\href{https://arxiv.org/abs/2605.19143v2}{arXiv:2605.19143v2}
+(9 June 2026).
+
+\bibitem{CTZ1993}
+D.~Christodoulou and A.~S.~Tahvildar-Zadeh,
+\emph{On the asymptotic behavior of spherically symmetric wave maps},
+Duke Mathematical Journal \textbf{71} (1993), no.~1, 31--69.
+\href{https://doi.org/10.1215/S0012-7094-93-07103-7}
+{doi:10.1215/S0012-7094-93-07103-7}.
+
+\bibitem{SinghThesis}
+J.~Singh,
+\emph{Regimes of (in-)stability for self-similar naked singularities},
+Ph.D. dissertation, Princeton University, May 2025.
+\href{https://theses-dissertations.princeton.edu/handle/88435/dsp018g84mq69q}
+{Princeton repository}.
+
+\bibitem{LiuLi2018}
+J.~Liu and J.~Li,
+\emph{A robust proof of the instability of naked singularities of a
+scalar field in spherical symmetry},
+Communications in Mathematical Physics \textbf{363} (2018), 561--578.
+\href{https://doi.org/10.1007/s00220-018-3157-1}
+{doi:10.1007/s00220-018-3157-1}.
+\end{thebibliography}
+\end{document}
