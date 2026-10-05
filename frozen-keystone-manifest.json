@@ -1,0 +1,892 @@
+{
+  "schema": "extension-principle-statement-freeze",
+  "schema_version": 1,
+  "revision": 1,
+  "scope": "eight extension-principle internal keystone proposition definitions and their eleven-module byte-frozen definition closure",
+  "state": "AUTHOR_APPROVED_FROZEN_INTERFACE",
+  "approval": {
+    "approved_by": "project user",
+    "approval_ref": "User approval of the eight independently reviewed keystone statement interfaces at their reported module hashes",
+    "scope": "Exact approved bytes; no mathematical changes",
+    "semantic_rulings": [
+      "Explicit boundary-curve carrier accepted absent a precise defect",
+      "Certified-locus real sSup/sInf convention accepted absent a precise defect",
+      "Statement-only proposition definitions with explicit predecessor-output boundaries"
+    ]
+  },
+  "workflow": {
+    "guidance": ".agents/skills/lean-statement-audit/SKILL.md",
+    "adaptation": "Separate whole-module byte-hash freeze compatible with frozen-statement-manifest.json. No conversion to one-theorem anchors, proof placeholders or a different skill schema. No proof or theorem-closure claim."
+  },
+  "root_freeze": {
+    "commit": "f67998aa37248eb6f49540fa6f06ed05462142c7",
+    "manifest_path": "frozen-statement-manifest.json",
+    "manifest_sha256": "f7bbe9ed4a39787acedfcdfeb6975019cf52fe1a9506397ef61d7fbb95700d9f",
+    "artifacts": [
+      {
+        "path": "ExtensionPrinciple/StatementInterface.lean",
+        "sha256": "3821030d7706d7274851e790cb81dbf32c9c1bd58d20b8a7485a3cac167276f4",
+        "role": "Single owned frozen interface artifact; pins all supporting definitions and both target bodies as the project definition closure"
+      },
+      {
+        "path": "ExtensionPrinciple.lean",
+        "sha256": "d3aad5e2ee779fde20527466699400c5f35a0c1c1e77ba6b12e60babe87f1714",
+        "role": "Top-level interface import"
+      }
+    ],
+    "policy": "Previously frozen files remain unchanged"
+  },
+  "source": {
+    "path": "bounded-blueshift-extension.tex",
+    "sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+    "sole_mathematical_source": true,
+    "main_statement_lines": [
+      119,
+      131
+    ],
+    "standing_assumptions_lines": [
+      58,
+      117
+    ],
+    "continuation_application_lines": [
+      1924,
+      1963
+    ]
+  },
+  "reviewed_dependency_graph": {
+    "path": "dependency-graph-proposal.md",
+    "sha256": "30e38f8a0af52114d81ec01412fe18612ae065e0d0dc3783526c4d52e8988f2c"
+  },
+  "independent_review": {
+    "reviewer_a": {
+      "identity": "/root/keystone_a",
+      "scope": "source-faithfulness",
+      "verdict": "PASS",
+      "required_corrections": []
+    },
+    "reviewer_b": {
+      "identity": "/root/keystone_b",
+      "scope": "adversarial Lean-interface",
+      "verdict": "PASS",
+      "required_corrections": []
+    },
+    "unresolved_questions": []
+  },
+  "artifacts": [
+    {
+      "path": "ExtensionPrinciple/Internal/BasicCalculus.lean",
+      "sha256": "020d6507da7c01ad14195f3904b6de9ec9293804c5e62e7313b9f68285584486",
+      "role": "supporting definition closure",
+      "state": "AUTHOR_APPROVED_BYTE_FROZEN_MODULE",
+      "declarations": [
+        {
+          "export": "ExtensionPrinciple.Internal.SourceSolution",
+          "kind": "def",
+          "lines": [
+            12,
+            14
+          ],
+          "declaration_sha256": "7970d6345288fb520a38f87896307572aca3bd7f4cefbcbb88927645315131c5",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.OriginalData",
+          "kind": "def",
+          "lines": [
+            17,
+            19
+          ],
+          "declaration_sha256": "2245e92fb1f311b578a2c9981bb31342c89429c9fb14b51920501de03f952cdd",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.CompleteBlueshiftBound",
+          "kind": "def",
+          "lines": [
+            22,
+            24
+          ],
+          "declaration_sha256": "44a4eaa656b7df93b2ff0f6ab36db18ee5b4f172bcfaa83591db3a1b4e0c69ca",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.endpointFilter",
+          "kind": "def",
+          "lines": [
+            27,
+            27
+          ],
+          "declaration_sha256": "17c7cc94d965c5800726d300db998258f4dc4b1e6deaf69e35e034a73ad9893d",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        }
+      ]
+    },
+    {
+      "path": "ExtensionPrinciple/Internal/BoundaryEnergy.lean",
+      "sha256": "5aa34e258060f11f742513c1207f4900980149635e243b05abdb9b6482880e8f",
+      "role": "supporting definition closure",
+      "state": "AUTHOR_APPROVED_BYTE_FROZEN_MODULE",
+      "declarations": [
+        {
+          "export": "ExtensionPrinciple.Internal.shiftedScalar",
+          "kind": "def",
+          "lines": [
+            11,
+            12
+          ],
+          "declaration_sha256": "430d870205c2d919e9093e75796743329868abb994f957947ecfa60662c7b7d9",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.shiftedBoundaryEnergy",
+          "kind": "def",
+          "lines": [
+            15,
+            17
+          ],
+          "declaration_sha256": "85d16578fd21c1766ef1da05ad7e84e48e2a7fb84c9adb05adf377d3678e62c8",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.intrinsicBoundaryEnergy",
+          "kind": "def",
+          "lines": [
+            20,
+            22
+          ],
+          "declaration_sha256": "721b668c5a6c474dafdead96b4a57558792e87d2e4eb44f7a6868270822d79cd",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.boundaryObservation",
+          "kind": "def",
+          "lines": [
+            26,
+            30
+          ],
+          "declaration_sha256": "8d1e64a9dbb481018fdb87e9725f1a08db78da561248a5e0d69e83aa4e804b39",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.boundaryVariation",
+          "kind": "def",
+          "lines": [
+            33,
+            34
+          ],
+          "declaration_sha256": "781f0393e9d9a5e35d220b93660a72cb606b0100f048b84c121603edc3220894",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.IsVariationValue",
+          "kind": "def",
+          "lines": [
+            37,
+            38
+          ],
+          "declaration_sha256": "9c0b7a7fbfd30f3e8167a39d95ef852d0fbdccf6c8538fb2771e9f21a60a914c",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        }
+      ]
+    },
+    {
+      "path": "ExtensionPrinciple/Internal/CylinderChart.lean",
+      "sha256": "61d5bc0d1c56dd14844cd106f9241dd8c3c9da4c0af89c2a59bb58dd7187fd50",
+      "role": "supporting definition closure",
+      "state": "AUTHOR_APPROVED_BYTE_FROZEN_MODULE",
+      "declarations": [
+        {
+          "export": "ExtensionPrinciple.Internal.RadiusCylinder",
+          "kind": "structure",
+          "lines": [
+            13,
+            17
+          ],
+          "declaration_sha256": "e0ed939446b481724b601cc35826877e1ae501ef643e5f19ec430da7d1dc7276",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.IsRadiusCylinder",
+          "kind": "def",
+          "lines": [
+            20,
+            23
+          ],
+          "declaration_sha256": "4c7556653b8e046e93cc08c292fd33c833ffb9a5cd2f3189db7dad80695d68ab",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.cylinderPoints",
+          "kind": "def",
+          "lines": [
+            26,
+            27
+          ],
+          "declaration_sha256": "b87da352d57303b9fdb62365c9eff5157ad6f3e85dac08649fc230c7d522dc73",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.boundaryTrace",
+          "kind": "def",
+          "lines": [
+            30,
+            30
+          ],
+          "declaration_sha256": "a43a1127c491f3c84cf27227eb6c5129d2bbc15a1139faacc6426c34fd3ca970",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.boundaryMeasure",
+          "kind": "def",
+          "lines": [
+            33,
+            35
+          ],
+          "declaration_sha256": "2a1fb4aecb0d2e399f9ff0a9f817eaf843e2edff4925b7ac7ac4b9c96c8d5c3a",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.boundaryDuration",
+          "kind": "def",
+          "lines": [
+            38,
+            39
+          ],
+          "declaration_sha256": "e6cf7978482ceab48d8cbf08da8347b969ac940c1739e850494cfc55373f16cd",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.RayGeometry",
+          "kind": "def",
+          "lines": [
+            42,
+            48
+          ],
+          "declaration_sha256": "e1760857e6ed050efcec5eedd8a845d1970eb3359bef71660d085417556771a7",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.CylinderGeometry",
+          "kind": "def",
+          "lines": [
+            52,
+            56
+          ],
+          "declaration_sha256": "be7b4aed88efa28e27ef780eb07d24c4017b65fcc4eb275ba171b24cb9041b3c",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        }
+      ]
+    },
+    {
+      "path": "ExtensionPrinciple/Internal/CylinderSelection.lean",
+      "sha256": "9801f38dcf70cf8719d014433eff5927036ec684e1af82c7afb84380d071ba57",
+      "role": "approved keystone and supporting definition closure",
+      "state": "AUTHOR_APPROVED_BYTE_FROZEN_MODULE",
+      "declarations": [
+        {
+          "export": "ExtensionPrinciple.Internal.badRadii",
+          "kind": "def",
+          "lines": [
+            11,
+            13
+          ],
+          "declaration_sha256": "12492c0ea3b5d619d80496520117766c607039fce0758f5e2267880f6b14b82c",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.radiusEnvelope",
+          "kind": "def",
+          "lines": [
+            16,
+            17
+          ],
+          "declaration_sha256": "9061ae3f4d31de9ec94faed78e8fa9bd3fe68e877f6cb1d17995ef9a35708bfa",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.ArbitrarilyLateBadPoints",
+          "kind": "def",
+          "lines": [
+            20,
+            22
+          ],
+          "declaration_sha256": "0fa31b26fd34708dc74d8a89b3385127da2d893bc7e9b82a0631dd6805009b7f",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.EnvelopeConclusion",
+          "kind": "def",
+          "lines": [
+            25,
+            35
+          ],
+          "declaration_sha256": "d3f1ef44631da8f9e5faccd22e5fb0783e3fd71bef34cbdd3b6998a1aeefb36f",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.dyadicRadius",
+          "kind": "def",
+          "lines": [
+            38,
+            38
+          ],
+          "declaration_sha256": "cf6c002f6988855fe832ca939689f1392dc385765eab9af036df8645945b3dd5",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.crossingSet",
+          "kind": "def",
+          "lines": [
+            41,
+            42
+          ],
+          "declaration_sha256": "a80bd426df0f24833e6517fdc60e769434861bf4b40adb5588f0ad2b07317803",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.firstCrossing",
+          "kind": "def",
+          "lines": [
+            44,
+            45
+          ],
+          "declaration_sha256": "eb7165c9017c25e3293de6cb8b3756ff199ac6642a8140663478486860f3f7f7",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.DyadicCrossingConclusion",
+          "kind": "def",
+          "lines": [
+            48,
+            58
+          ],
+          "declaration_sha256": "8660710b33c4eff5759beaa364cfca4cacbf1d35d15669f1536ff6efaa620772",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.FitsDurationBudget",
+          "kind": "def",
+          "lines": [
+            61,
+            68
+          ],
+          "declaration_sha256": "2dde86916a3e56c588936e9b931c0346962d13bca857f48cf2a8586cec90a1fd",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.LateHighMassWitness",
+          "kind": "def",
+          "lines": [
+            71,
+            75
+          ],
+          "declaration_sha256": "ee5a24ac9ae4d41a20d07dd81bea528a4f74847acfe832800c7ef6421f556653",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.LongCylinderConclusion",
+          "kind": "def",
+          "lines": [
+            78,
+            88
+          ],
+          "declaration_sha256": "14c42e6bda00297aa4fcd828c0292bb4884c740df0604973ce2deb3f8ceac401",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.longCylinderSelection",
+          "kind": "def",
+          "lines": [
+            94,
+            103
+          ],
+          "declaration_sha256": "896be9b2a513d44de978ca2a3b5d050d667af2efe24d72cd9fea007de0fabb89",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        }
+      ]
+    },
+    {
+      "path": "ExtensionPrinciple/Internal/Geometry.lean",
+      "sha256": "6644f23982010f8159f1b397ccc2a27849e6e4d28e73c22781c624fe467f9aee",
+      "role": "approved keystone and supporting definition closure",
+      "state": "AUTHOR_APPROVED_BYTE_FROZEN_MODULE",
+      "declarations": [
+        {
+          "export": "ExtensionPrinciple.Internal.PointwiseGeometry",
+          "kind": "def",
+          "lines": [
+            10,
+            15
+          ],
+          "declaration_sha256": "ca501fa0a1e41ee8a0e6cb1c6e17ff9731bc1d950f002b77f727a4c3a1461d4a",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.LimitingConeBlueshiftBound",
+          "kind": "def",
+          "lines": [
+            18,
+            19
+          ],
+          "declaration_sha256": "3b466086b8a5356b6272f13b693f803743d0ef30cd97f37c1d29ee86245a50c2",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.GeometryWitness",
+          "kind": "def",
+          "lines": [
+            22,
+            27
+          ],
+          "declaration_sha256": "5f13bd2a3d6f88097fd61819016ebc0f9ae69d1778171077cb60fb8b65508041",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.GeometryConclusion",
+          "kind": "def",
+          "lines": [
+            30,
+            31
+          ],
+          "declaration_sha256": "39963ec944386b969a27de326d0f431fc2179d6cc1a2ff141dfde060a1099b66",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.uniformGeometry",
+          "kind": "def",
+          "lines": [
+            35,
+            37
+          ],
+          "declaration_sha256": "1918dfc7682e75b27a1b59c995d53b61c9d70c2766c9664bcc1eaa7aa9f4984d",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        }
+      ]
+    },
+    {
+      "path": "ExtensionPrinciple/Internal/RadialInterpolation.lean",
+      "sha256": "e9f7bd7206fa83ca0a39cea95a7333660a01e94a26c4d34155dd73beb00489ff",
+      "role": "approved keystone and supporting definition closure",
+      "state": "AUTHOR_APPROVED_BYTE_FROZEN_MODULE",
+      "declarations": [
+        {
+          "export": "ExtensionPrinciple.Internal.RadialInterpolationConclusion",
+          "kind": "def",
+          "lines": [
+            9,
+            12
+          ],
+          "declaration_sha256": "1012277d7cf5893d9b18ebe82d969b9d5df22396312faea6014cb23d53c0cc34",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.radialDerivativeAndInterpolation",
+          "kind": "def",
+          "lines": [
+            16,
+            21
+          ],
+          "declaration_sha256": "8df86d0c93fafee2431a58fc2c90c63ac21f41202a9693ac1e6e17e4d4cc3ded",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        }
+      ]
+    },
+    {
+      "path": "ExtensionPrinciple/Internal/ScalarBounds.lean",
+      "sha256": "e2d108f43506e76041904bcd7835184f8d341180ea214de366eba7dea00d17db",
+      "role": "approved keystone and supporting definition closure",
+      "state": "AUTHOR_APPROVED_BYTE_FROZEN_MODULE",
+      "declarations": [
+        {
+          "export": "ExtensionPrinciple.Internal.ScalarConclusion",
+          "kind": "def",
+          "lines": [
+            9,
+            11
+          ],
+          "declaration_sha256": "ebf56a82119ee943bb29bb25e507419405d547063954807c5d5a2d343e821a95",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.uniformScalarBounds",
+          "kind": "def",
+          "lines": [
+            15,
+            19
+          ],
+          "declaration_sha256": "8be6d14ca4f77f30e08e9a43fa44883b81e6dd336cfa2e6ffcdad6aa1fe33270",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        }
+      ]
+    },
+    {
+      "path": "ExtensionPrinciple/Internal/Stabilization.lean",
+      "sha256": "809395e9ca2f56d571f66bde93d4ccca33583e58d678650eac3f4b26fc5f558c",
+      "role": "approved keystone and supporting definition closure",
+      "state": "AUTHOR_APPROVED_BYTE_FROZEN_MODULE",
+      "declarations": [
+        {
+          "export": "ExtensionPrinciple.Internal.intrinsicStabilization",
+          "kind": "def",
+          "lines": [
+            11,
+            22
+          ],
+          "declaration_sha256": "640ce65cbdf5462c46aa2790ce1183d66705cb7d6969716d00f6a57563a38a63",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        }
+      ]
+    },
+    {
+      "path": "ExtensionPrinciple/Internal/TerminalCone.lean",
+      "sha256": "d684beb15a5c6094a17ed6b24531ecd97af9077b91c94be714ca944a9eedf84a",
+      "role": "approved keystone and supporting definition closure",
+      "state": "AUTHOR_APPROVED_BYTE_FROZEN_MODULE",
+      "declarations": [
+        {
+          "export": "ExtensionPrinciple.Internal.TerminalMassConclusion",
+          "kind": "def",
+          "lines": [
+            9,
+            13
+          ],
+          "declaration_sha256": "47cafb05415817d464348e8c0f92ed9654d900ad64fef59e42d3d4ab12c3d416",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.terminalConeMassDecay",
+          "kind": "def",
+          "lines": [
+            16,
+            19
+          ],
+          "declaration_sha256": "052e241f5e387c8c4b6dac5b20c0faeeeb7c523ddcc64cb54fb654cc8a6a916b",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        }
+      ]
+    },
+    {
+      "path": "ExtensionPrinciple/Internal/ThresholdObservation.lean",
+      "sha256": "ca480f1184a528d59d41f2dcd7838004dd1751d411de68a22141a7cef4fc6940",
+      "role": "approved keystone and supporting definition closure",
+      "state": "AUTHOR_APPROVED_BYTE_FROZEN_MODULE",
+      "declarations": [
+        {
+          "export": "ExtensionPrinciple.Internal.ThresholdObservationAt",
+          "kind": "def",
+          "lines": [
+            10,
+            16
+          ],
+          "declaration_sha256": "87600b209df2999b6fd5ad3ff07c8872ca56dcf86702ba3dc7ebd450d9df6723",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        },
+        {
+          "export": "ExtensionPrinciple.Internal.thresholdBoundaryObservation",
+          "kind": "def",
+          "lines": [
+            20,
+            27
+          ],
+          "declaration_sha256": "35e5f8520d287f1bcaef2543d0a535c34aecf7366147238af0e5d5876c0cba82",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        }
+      ]
+    },
+    {
+      "path": "ExtensionPrinciple/Internal/UniformObservation.lean",
+      "sha256": "1ce6dc3928f771455184473324e60ccf15996b142d262c610d314589d8e9d7d2",
+      "role": "approved keystone and supporting definition closure",
+      "state": "AUTHOR_APPROVED_BYTE_FROZEN_MODULE",
+      "declarations": [
+        {
+          "export": "ExtensionPrinciple.Internal.uniformMassObservation",
+          "kind": "def",
+          "lines": [
+            10,
+            18
+          ],
+          "declaration_sha256": "479f8989a113f503f8edbcfa61608a4a5d92a65bf456194e9b6015514914deba",
+          "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command"
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "P03_v1",
+      "graph_node": "P03",
+      "export": "ExtensionPrinciple.Internal.uniformGeometry",
+      "kind": "def : Prop",
+      "state": "FROZEN_UNPROVED_PROPOSITION",
+      "path": "ExtensionPrinciple/Internal/Geometry.lean",
+      "module_sha256": "6644f23982010f8159f1b397ccc2a27849e6e4d28e73c22781c624fe467f9aee",
+      "lines": [
+        35,
+        37
+      ],
+      "declaration_sha256": "1918dfc7682e75b27a1b59c995d53b61c9d70c2766c9664bcc1eaa7aa9f4984d",
+      "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command",
+      "source_lines": [
+        422,
+        505
+      ],
+      "proof_status": "UNPROVED",
+      "proof_begun": false,
+      "bv_hypotheses": []
+    },
+    {
+      "id": "P05_v1",
+      "graph_node": "P05",
+      "export": "ExtensionPrinciple.Internal.uniformScalarBounds",
+      "kind": "def : Prop",
+      "state": "FROZEN_UNPROVED_PROPOSITION",
+      "path": "ExtensionPrinciple/Internal/ScalarBounds.lean",
+      "module_sha256": "e2d108f43506e76041904bcd7835184f8d341180ea214de366eba7dea00d17db",
+      "lines": [
+        15,
+        19
+      ],
+      "declaration_sha256": "8be6d14ca4f77f30e08e9a43fa44883b81e6dd336cfa2e6ffcdad6aa1fe33270",
+      "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command",
+      "source_lines": [
+        508,
+        710
+      ],
+      "proof_status": "UNPROVED",
+      "proof_begun": false,
+      "bv_hypotheses": [
+        "ExtensionPrinciple.AlphaRatioULaw"
+      ]
+    },
+    {
+      "id": "P06_v1",
+      "graph_node": "P06",
+      "export": "ExtensionPrinciple.Internal.radialDerivativeAndInterpolation",
+      "kind": "def : Prop",
+      "state": "FROZEN_UNPROVED_PROPOSITION",
+      "path": "ExtensionPrinciple/Internal/RadialInterpolation.lean",
+      "module_sha256": "e9f7bd7206fa83ca0a39cea95a7333660a01e94a26c4d34155dd73beb00489ff",
+      "lines": [
+        16,
+        21
+      ],
+      "declaration_sha256": "8df86d0c93fafee2431a58fc2c90c63ac21f41202a9693ac1e6e17e4d4cc3ded",
+      "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command",
+      "source_lines": [
+        711,
+        786
+      ],
+      "proof_status": "UNPROVED",
+      "proof_begun": false,
+      "bv_hypotheses": [
+        "ExtensionPrinciple.WeightedAlphaDerivativeULaw"
+      ]
+    },
+    {
+      "id": "P11_v1",
+      "graph_node": "P11",
+      "export": "ExtensionPrinciple.Internal.thresholdBoundaryObservation",
+      "kind": "def : Prop",
+      "state": "FROZEN_UNPROVED_PROPOSITION",
+      "path": "ExtensionPrinciple/Internal/ThresholdObservation.lean",
+      "module_sha256": "ca480f1184a528d59d41f2dcd7838004dd1751d411de68a22141a7cef4fc6940",
+      "lines": [
+        20,
+        27
+      ],
+      "declaration_sha256": "35e5f8520d287f1bcaef2543d0a535c34aecf7366147238af0e5d5876c0cba82",
+      "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command",
+      "source_lines": [
+        1030,
+        1150
+      ],
+      "proof_status": "UNPROVED",
+      "proof_begun": false,
+      "bv_hypotheses": []
+    },
+    {
+      "id": "P15_v1",
+      "graph_node": "P15",
+      "export": "ExtensionPrinciple.Internal.uniformMassObservation",
+      "kind": "def : Prop",
+      "state": "FROZEN_UNPROVED_PROPOSITION",
+      "path": "ExtensionPrinciple/Internal/UniformObservation.lean",
+      "module_sha256": "1ce6dc3928f771455184473324e60ccf15996b142d262c610d314589d8e9d7d2",
+      "lines": [
+        10,
+        18
+      ],
+      "declaration_sha256": "479f8989a113f503f8edbcfa61608a4a5d92a65bf456194e9b6015514914deba",
+      "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command",
+      "source_lines": [
+        1152,
+        1543
+      ],
+      "proof_status": "UNPROVED",
+      "proof_begun": false,
+      "bv_hypotheses": []
+    },
+    {
+      "id": "P17_v1",
+      "graph_node": "P17",
+      "export": "ExtensionPrinciple.Internal.intrinsicStabilization",
+      "kind": "def : Prop",
+      "state": "FROZEN_UNPROVED_PROPOSITION",
+      "path": "ExtensionPrinciple/Internal/Stabilization.lean",
+      "module_sha256": "809395e9ca2f56d571f66bde93d4ccca33583e58d678650eac3f4b26fc5f558c",
+      "lines": [
+        11,
+        22
+      ],
+      "declaration_sha256": "640ce65cbdf5462c46aa2790ce1183d66705cb7d6969716d00f6a57563a38a63",
+      "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command",
+      "source_lines": [
+        1589,
+        1718
+      ],
+      "proof_status": "UNPROVED",
+      "proof_begun": false,
+      "bv_hypotheses": []
+    },
+    {
+      "id": "P18_v1",
+      "graph_node": "P18",
+      "export": "ExtensionPrinciple.Internal.terminalConeMassDecay",
+      "kind": "def : Prop",
+      "state": "FROZEN_UNPROVED_PROPOSITION",
+      "path": "ExtensionPrinciple/Internal/TerminalCone.lean",
+      "module_sha256": "d684beb15a5c6094a17ed6b24531ecd97af9077b91c94be714ca944a9eedf84a",
+      "lines": [
+        16,
+        19
+      ],
+      "declaration_sha256": "052e241f5e387c8c4b6dac5b20c0faeeeb7c523ddcc64cb54fb654cc8a6a916b",
+      "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command",
+      "source_lines": [
+        1720,
+        1743
+      ],
+      "proof_status": "UNPROVED",
+      "proof_begun": false,
+      "bv_hypotheses": []
+    },
+    {
+      "id": "P21_v1",
+      "graph_node": "P21",
+      "export": "ExtensionPrinciple.Internal.longCylinderSelection",
+      "kind": "def : Prop",
+      "state": "FROZEN_UNPROVED_PROPOSITION",
+      "path": "ExtensionPrinciple/Internal/CylinderSelection.lean",
+      "module_sha256": "9801f38dcf70cf8719d014433eff5927036ec684e1af82c7afb84380d071ba57",
+      "lines": [
+        94,
+        103
+      ],
+      "declaration_sha256": "896be9b2a513d44de978ca2a3b5d050d667af2efe24d72cd9fea007de0fabb89",
+      "declaration_hash_convention": "UTF-8 bytes from def or structure through last command token; excludes trailing whitespace and following docstring/command",
+      "source_lines": [
+        1823,
+        1915
+      ],
+      "proof_status": "UNPROVED",
+      "proof_begun": false,
+      "bv_hypotheses": []
+    }
+  ],
+  "explicit_bv_black_boxes": [
+    {
+      "reference": "BV (4.10a), p.1164",
+      "export": "ExtensionPrinciple.AlphaRatioULaw",
+      "source_use_lines": [
+        379,
+        396
+      ],
+      "trust_boundary": "Explicit hypothesis type only; no global axiom; not proved in this project",
+      "keystone_consumers": [
+        "P05"
+      ]
+    },
+    {
+      "reference": "BV (5.2), p.1173",
+      "export": "ExtensionPrinciple.WeightedAlphaDerivativeULaw",
+      "source_use_lines": [
+        711,
+        739
+      ],
+      "trust_boundary": "Explicit hypothesis type only; no global axiom; not proved in this project",
+      "keystone_consumers": [
+        "P06"
+      ]
+    },
+    {
+      "reference": "BV Theorem 5.1, p.1172",
+      "export": "ExtensionPrinciple.BVContinuation51",
+      "source_use_lines": [
+        1924,
+        1957
+      ],
+      "boundary": "Returned normalized C1 solution on closedTriangle 0 w1 with vstar < w1",
+      "trust_boundary": "Explicit hypothesis type only; no global axiom; not proved in this project",
+      "keystone_consumers": [],
+      "keystone_policy": "Excluded from all eight decay keystones; continuation-only root input"
+    },
+    {
+      "reference": "BV Theorem 3.1, p.1148",
+      "export": "ExtensionPrinciple.BVUniqueness31",
+      "source_use_lines": [
+        1957,
+        1963
+      ],
+      "boundary": "Admissible closed development triangles based at 0; same C1 initial alpha datum; agreement on actual intersection",
+      "trust_boundary": "Explicit hypothesis type only; no global axiom; not proved in this project",
+      "keystone_consumers": [],
+      "keystone_policy": "Excluded from all eight decay keystones; continuation-only root input"
+    }
+  ],
+  "trust_policy": {
+    "imported_bv_results": "Explicit types of hypotheses only; not global axioms and not proved here",
+    "other_imported_equations": "All ten primitive differential laws remain explicit target premises",
+    "internal_estimates": "Remain proof obligations; not added as premises",
+    "uniform_bounds": "BVC1ClassBounds belongs to NormalizedC1Solution, not the original punctured-solution premises; obtain internally on smaller closed triangles by compactness"
+  },
+  "proof_status": {
+    "status": "UNPROVED",
+    "main_proof_begun": false,
+    "keystone_proofs_begun": false,
+    "targets_proved": false,
+    "global_axioms_introduced": false,
+    "sorry_introduced": false,
+    "meaning": "Proposition definitions record statements, not proofs or inhabitants"
+  },
+  "verification": {
+    "build_command": "bash scripts/lake.sh build",
+    "parallelism_cpus": 2,
+    "build_result": "PASS: Build completed successfully (8961 jobs).",
+    "statement_module_builds": "PASS: all eleven modules compiled directly and sequentially with the two-CPU wrapper",
+    "expansion_and_axiom_checks": {
+      "result": "PASS",
+      "expanded_propositions": 8,
+      "axiom_closures_checked": 45,
+      "allowed_standard_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "project_axioms": false,
+      "sorryAx": false,
+      "probe_storage": "scratch-only; excluded from commit",
+      "probe_command": "bash scripts/lake.sh env lean -j2 /scratch/sc8152/extension-principle-lean/keystone-statement-checks/ElaborationProbe.lean"
+    },
+    "approved_hashes": "Verified exact source, graph, all eleven modules and prior frozen artifacts before manifest creation",
+    "remote": {
+      "url": "https://github.com/serbancicortas/extension-principle-lean",
+      "private": true,
+      "default_branch": "main",
+      "verified_pre_freeze_main": "f67998aa37248eb6f49540fa6f06ed05462142c7"
+    },
+    "statement_module_build_command": "bash scripts/lake.sh env lean -j2 -o .lake/build/lib/lean/ExtensionPrinciple/Internal/MODULE.olean ExtensionPrinciple/Internal/MODULE.lean",
+    "prior_frozen_bytes": "PASS: root manifest and artifacts equal root-freeze commit bytes"
+  },
+  "change_policy": "Frozen module or declaration changes require explicit author approval of a versioned successor; no in-place mathematical revision. Root manifest and previously frozen artifacts are immutable."
+}
