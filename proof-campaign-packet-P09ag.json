@@ -1,0 +1,23 @@
+{
+  "packet": "P09ag",
+  "scope": [
+    "P09"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_collar_deficit_bounds"
+  ],
+  "source_lines": [
+    "973-977",
+    "1020-1028"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/CollarDeficitBound.lean": "5db6cf4541ca7ae54061d31cf733ffdcc5d5f651233d43fdf671907e4bc8a15b"
+  },
+  "boundary": "Both source deficit bounds derived internally by Gronwall consuming only proved coefficient/forcing/regularity/differential packets."
+}

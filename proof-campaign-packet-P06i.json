@@ -1,0 +1,24 @@
+{
+  "packet": "P06i",
+  "scope": [
+    "P06"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.cubicInterpolation_radius_window",
+    "ExtensionPrinciple.Proofs.source_cubicInterpolation_segment"
+  ],
+  "source_lines": [
+    "765-780"
+  ],
+  "parent_build": "PASS focusedCPU2build and expandedstandardonlyaxiomprobe",
+  "axiom_check": "PASS standardonly",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exactfinalhash",
+  "conditional_premises": "Numerical positivity and scalar/log-variation bounds are discharged internally by actual positive radius and P06h producer; level subsegment existence is proved internally.",
+  "modules": {
+    "ExtensionPrinciple/Proofs/CubicInterpolationWindow.lean": "11fda872e85fd1367fc6224dd7b92e27924180d2935e7c91d1182c2a4372ea44",
+    "ExtensionPrinciple/Proofs/CubicInterpolationSegment.lean": "1c7cc96a357f868ec80649ae3876acac7a74113976246c1ef2cfeab011b2b9c8"
+  }
+}

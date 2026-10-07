@@ -1,0 +1,23 @@
+{
+  "packet": "P25a",
+  "scope": [
+    "P25"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.muDecay_translated_pastTriangleSmallness",
+    "ExtensionPrinciple.Proofs.source_BVContinuation51_application"
+  ],
+  "source_lines": [
+    "1924-1957"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/BVContinuationInput.lean": "f0fd18f73dd4c8b57ac3318b6def1fd310c3ae7ad638a9734b85b0c60ad22e01"
+  },
+  "boundary": "Whole P25 reviewed: translated MuDecay midpoint handles initial cutoff, source closed restrictions and common C1 alpha datum supply exact explicit BV5.1 input; returned larger closed development retains same datum; no imported theorem proved."
+}

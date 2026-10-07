@@ -1,0 +1,23 @@
+{
+  "packet": "P10l",
+  "scope": [
+    "P10"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_chartShiftedScalar_mixedDerivatives"
+  ],
+  "source_lines": [
+    "908-910",
+    "1110-1119"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SidewaysChartWaveLaws.lean": "06c8721cf03ff43ae68be8e2a024ca1fe75ade8e5b01676a58f412db9f19e3e2"
+  },
+  "boundary": "Both actual mixed chart laws proved from explicit primitive equations and inverse coordinate calculus without C\u00b2 data."
+}

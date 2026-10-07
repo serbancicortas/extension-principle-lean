@@ -1,0 +1,21 @@
+{
+  "packet": "P04l4",
+  "scope": [
+    "P04"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/ScalarWidthClosure.lean",
+  "module_sha256": "13a6fde690978530789c46956d250a42021bd1d5214a4edeb2c6668cf3d6846e",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.selectedRectangle_theta_bootstrap_closed"
+  ],
+  "source_lines": [
+    "665-680"
+  ],
+  "parent_build": "PASS parent target (14s) and expanded binder/standard-only axiom probe via two-CPU wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS current exact hash",
+  "conditional_premises": "\u03b4 fixed before coordinates/running scale with proved \u039b\u03b4\u22641/4. Only conditional selected-ray running-maximum data; rectangle theta control discharged by certified compact maximum and IVT strict improvement. Final maximizer consumer still pending."
+}

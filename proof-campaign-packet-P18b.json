@@ -1,0 +1,22 @@
+{
+  "packet": "P18b",
+  "scope": [
+    "P18"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.geometry_terminal_radius_tendsto_zero"
+  ],
+  "source_lines": [
+    "1725-1727"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/TerminalRadiusLimit.lean": "bb130f4b1d14e4fbe6930f371fcc2591e443afdbf2267b0fac117e3dc2e37092"
+  },
+  "boundary": "Radius endpoint limit from proved P03 geometry; punctured endpoint filter retained; independent review PASS."
+}

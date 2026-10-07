@@ -1,0 +1,22 @@
+{
+  "packet": "P13aq",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.closedRegion_volterra_solution_outgoing_derivative"
+  ],
+  "source_lines": [
+    "1307-1312"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/ClosedRegionVolterraOutgoingDerivative.lean": "9315ca9f47f188387a33ad0c8cb0c3ed774bb07debfffe68e1b2711ea4aa1a82"
+  },
+  "boundary": "Generic closed-region integral solution outgoing derivative transferred only on certified slice through proved continuous-extension agreement. Integral equation and continuity/invariance inputs must be discharged internally by constructed source W, not new root premises."
+}

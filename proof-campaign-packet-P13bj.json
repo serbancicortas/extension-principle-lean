@@ -1,0 +1,22 @@
+{
+  "packet": "P13bj",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.closedRegion_volterra_remainder_equation"
+  ],
+  "source_lines": [
+    "1320-1333"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/ClosedRegionVolterraRemainderEquation.lean": "9b9735f9fd8fe32a27825c5d50c782dcd8be266b26bf5461909d1c95cbd89773"
+  },
+  "boundary": "Generic exact remainder algebra proved using internally integrated operator linearity. Actual source consumer must produce equations and continuity from proved source identities and constructed W; no root remainder assumption."
+}

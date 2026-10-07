@@ -1,0 +1,29 @@
+{
+  "packet": "06c2",
+  "scope": [
+    "P01"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/TranslationCalculus.lean",
+  "module_sha256": "1c2abdbf22c7a37391c47c9ff17d5435865f869bb63cb5abe9e1ed2d13b41dbe",
+  "exports": [
+    "ExtensionPrinciple.Proofs.shiftPoint_contDiff",
+    "ExtensionPrinciple.Proofs.translatedField_C1On",
+    "ExtensionPrinciple.Proofs.translatedField_continuousOn",
+    "ExtensionPrinciple.Proofs.hasULaw_translatedField",
+    "ExtensionPrinciple.Proofs.hasVLaw_translatedField"
+  ],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_lines": [
+    "58-117",
+    "1931-1945"
+  ],
+  "parent_build": "PASS direct two-CPU compilation",
+  "axiom_check": "PASS five exports: propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS final repaired version",
+  "required_corrections": [
+    "Explicit V-law goal and outer-function lambdas resolve scalar chain-rule instance mismatch; ineffective transparency option removed. All binders/conclusions unchanged."
+  ],
+  "assigned_writer": "/root initial draft; /root/blueshift_recovery (GPT-6.1 Sol medium) one focused repair"
+}

@@ -1,0 +1,22 @@
+{
+  "packet": "P17b4",
+  "scope": [
+    "P17"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.interval_derivative_variation_integral_bound"
+  ],
+  "source_lines": [
+    "1628-1651"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/monotonicity_writer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/IntervalDerivativeVariation.lean": "40a3c223ae75878805ace6db6bf385f654c64897d44f417a51ef5d530e5a8f39"
+  },
+  "boundary": "Actual derivative integral bounded by actual finite variation; compact finiteness before toReal, internally produced uniform mesh/partition approximations and epsilon elimination."
+}

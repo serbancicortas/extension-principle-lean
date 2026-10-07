@@ -1,0 +1,23 @@
+{
+  "packet": "P14q",
+  "scope": [
+    "P14"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.shifted_primitive_over_radius_square_intervalIntegrable",
+    "ExtensionPrinciple.Proofs.shifted_primitive_over_radius_square_hardy"
+  ],
+  "source_lines": [
+    "1405-1420"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/ShiftedHardyPrimitive.lean": "2797464d480fbe22a57247c3732f558ef8bb02592b9579739679a3dfd0b3f0f4"
+  },
+  "boundary": "Independent fresh-byte audit PASS; concrete translated integrand and actual primitive yield arbitrary lower endpoint II and exact Hardy4 bound using only accepted providers. Focused/direct/full expanded both exports+axioms EXIT0 standard-only axioms. No positivity of lower endpoint or estimate premise."
+}

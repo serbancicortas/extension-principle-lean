@@ -1,0 +1,21 @@
+{
+  "packet": "P04j1",
+  "scope": [
+    "P04"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/BoundedExponentialCalculus.lean",
+  "module_sha256": "56627f103044989c157ea960aea6eab9fe1e68d650282afa1b7a52528d44c23a",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.abs_exp_sub_le_of_endpoint_bounds"
+  ],
+  "source_lines": [
+    "624-630"
+  ],
+  "parent_build": "PASS first-try direct and target via two-CPU wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact hash; generic bounded exponential MVT",
+  "conditional_premises": "Ordinary calculus endpoint exponential bounds supplied by proved geometry at eventual loglambda consumer. No smallness or new source assumption."
+}

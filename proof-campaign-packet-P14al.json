@@ -1,0 +1,24 @@
+{
+  "packet": "P14al",
+  "scope": [
+    "P14"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.smallMassOuterLocalizationConstant",
+    "ExtensionPrinciple.Proofs.smallMassOuterLocalizationConstant_pos",
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_outer_localization"
+  ],
+  "source_lines": [
+    "1419-1450"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/monotonicity_writer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassOuterLocalization.lean": "4dcceee8712af881ce4d0beb0e75d70a71b47b82d7518f49e9d9d54110d64de3"
+  },
+  "boundary": "Joint actual current-row outer mass increment and late outer mass lower bound with one literal kappa,K-only coefficient; profile scaling and all signs derived internally."
+}

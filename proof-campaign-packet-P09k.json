@@ -1,0 +1,22 @@
+{
+  "packet": "P09k",
+  "scope": [
+    "P09"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_annular_log_integral_bound"
+  ],
+  "source_lines": [
+    "989-997"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes",
+  "modules": {
+    "ExtensionPrinciple/Proofs/CollarAnnularLogComparison.lean": "cc1860607cbcdb7a6c70ff647395189a655a03b639fc6ce7421e0835c3ec89fd"
+  },
+  "boundary": "Only source/local analytic conditions; all estimates remain internal. No whole P09 closure claimed."
+}

@@ -1,0 +1,8 @@
+# P15 independent whole-node audit
+
+Independent whole-node audit PASS /root/packet_reviewer at final provider bytes. Latest TeX1152–1543 only mathematical source; 45 source parameter/data/condition families, EXCESS=0. Outputs Cobs and deltaM precede D,F,C,c; exact strict observation conclusion, ratio equality covered. Accepted small branch produces actual inner cylinder, retained native mass, exact threshold and integrated P14 estimate; large branch produces same-radius exact-duration prefix and observation monotonicity. Original-domain normalization and translation preserve domains, source, geometry, mass, duration and observation. No internal estimates as premises; all four BV boundaries untouched; no BV51/31 use.
+
+Provider: `ExtensionPrinciple.Proofs.uniformMassObservation_proved`, `ExtensionPrinciple/Proofs/UniformOriginalObservation.lean`, SHA-256 `593156790d9a7ae166a8a2af7fa091050cd8eaaff4af219724d5e43886b6ee90`.
+Frozen proposition: `ExtensionPrinciple.Internal.uniformMassObservation`, module SHA-256 `1ce6dc3928f771455184473324e60ccf15996b142d262c610d314589d8e9d7d2`, declaration SHA-256 `479f8989a113f503f8edbcfa61608a4a5d92a65bf456194e9b6015514914deba`.
+
+Focused build P15m-build-v2, direct check P15m-direct and full pp.all annotated-type/frozen-body/axiom probe P15m-probe each EXIT 0, matching before/after provider hashes. Root inspected actual evidence. Axioms: propext, Classical.choice, Quot.sound only. Sources, manifests, graph, frozen modules/declarations and accepted provider hash guards passed. No placeholders or forbidden declarations. Frozen bytes and manifests unchanged.

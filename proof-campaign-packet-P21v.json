@@ -1,0 +1,22 @@
+{
+  "packet": "P21v",
+  "scope": [
+    "P21"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_dyadicCylinder_lateHighMassWitness"
+  ],
+  "source_lines": [
+    "1902-1915"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/DyadicCylinderHighMass.lean": "1583d6053e34619944d33d01733bcecb2106e35ab7016ec232b3b6c838ad7f88"
+  },
+  "boundary": "Actual bad point selected from certified envelope in the SAME dyadic cylinder; t before future endpoint and boundary mass exceeds \u03b5*b/4 internally proved."
+}

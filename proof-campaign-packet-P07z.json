@@ -1,0 +1,21 @@
+{
+  "packet": "P07z",
+  "scope": [
+    "P07"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/CylinderChartBijection.lean",
+  "module_sha256": "8e16df4eda3925559f4b618fc1e101b39be9c0e6f6f6925c730b02baf55e6944",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_chart_bijection"
+  ],
+  "source_lines": [
+    "801-850"
+  ],
+  "parent_build": "PASS focused compilation and expanded standard-onlyaxioms CPU2wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exactfinalhash",
+  "conditional_premises": "Generic integral calculus conditions internal; source-facing radius andbijection require onlySourceSolution andIsRadiusCylinder. Chartclipped toactualsource."
+}

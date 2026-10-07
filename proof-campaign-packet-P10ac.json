@@ -1,0 +1,22 @@
+{
+  "packet": "P10ac",
+  "scope": [
+    "P10"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_stopped_chart_positive_part_energy"
+  ],
+  "source_lines": [
+    "1137-1140"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SidewaysChartEnergy.lean": "f78e6c186be46f0b621f56f2b17bc9e6355964e2d3b54eb63d7faa7b8592ff54"
+  },
+  "boundary": "Actual final-slice positive-part energy is at most K times boundary observation; continuity/rate/radial premises discharged internally, local forcing remains for P11."
+}

@@ -1,0 +1,24 @@
+{
+  "packet": "P03i",
+  "scope": [
+    "P03",
+    "P07 shared infrastructure"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/CylinderDuration.lean",
+  "module_sha256": "010424c8df9469ac2906fe96c14837f2450a31aa5556f496d53becfa6c61955e",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_boundary_displacement_eq_integral_lapseRatio",
+    "ExtensionPrinciple.Proofs.radiusCylinder_boundaryDuration_le_lapse_mul"
+  ],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_lines": [
+    "487-492"
+  ],
+  "parent_build": "PASS direct two-CPU compilation",
+  "axiom_check": "PASS both exports: propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS",
+  "assigned_writer": "/root/monotonicity_writer",
+  "conditional_premises": "Source and valid cylinder; upperlambda conditional certificate supplied by internal PointwiseGeometry in arrival/provider consumer. No boundaryregularity premise."
+}

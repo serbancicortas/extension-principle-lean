@@ -1,0 +1,22 @@
+{
+  "packet": "P13cc",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_incoming_error_identity"
+  ],
+  "source_lines": [
+    "1320-1366"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingErrorIdentity.lean": "294b82a8f2a4e194f2fbdeb0ad233e169dfddff7da92a984b8a2d700bbfc0132"
+  },
+  "boundary": "Exact original incoming scalar error identity using literal constructed W/R decomposition only at certified source-column points. All integrability produced internally; no estimate premise or differentiation of R inequality. Focused/direct/probe EXIT0; standard-only axioms; final independent byte review PASS. Whole P13 open."
+}

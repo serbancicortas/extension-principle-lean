@@ -1,0 +1,22 @@
+{
+  "packet": "P10ae",
+  "scope": [
+    "P10"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.sideways_mass_density_lower_bound"
+  ],
+  "source_lines": [
+    "1143-1148"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SidewaysMassPointwise.lean": "19b13f74bb1afb32c463d1d303d6e65b77dbe4b03d4cb21da2752162c5c77164"
+  },
+  "boundary": "Real square lower bound has the exact margin-weighted leading coefficient and positive-part penalty; actual source supplies every radius, sign and scalar premise."
+}

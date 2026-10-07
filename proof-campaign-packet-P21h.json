@@ -1,0 +1,22 @@
+{
+  "packet": "P21h",
+  "scope": [
+    "P21"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_bad_point_larger_radius"
+  ],
+  "source_lines": [
+    "1854-1858"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/BadPointLargerRadius.lean": "404d5a4ef3c55a78062e726db87bc7e08c76f1b8ee040c426f334b2e8bb8b322"
+  },
+  "boundary": "Actual bad point persists at larger radius via source continuity and proved radial strict monotonicity; independent final-byte review PASS."
+}

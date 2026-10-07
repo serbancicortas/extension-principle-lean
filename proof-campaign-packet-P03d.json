@@ -1,0 +1,22 @@
+{
+  "packet": "P03d",
+  "scope": [
+    "P03"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/InitialGeometry.lean",
+  "module_sha256": "b68a9cc88b2725af5363be42eee7fd5887160d0517a874df215909ddcea4ee60",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_initial_oneMinusMu_uniform_lower_bound"
+  ],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_lines": [
+    "456-462"
+  ],
+  "parent_build": "PASS direct two-CPU compilation",
+  "axiom_check": "PASS export: propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS",
+  "assigned_writer": "orchestrator",
+  "conditional_premises": "Uniform initial positive margin produced by compact minimum and source signs, no additional data estimate."
+}

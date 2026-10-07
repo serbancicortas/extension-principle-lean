@@ -1,0 +1,23 @@
+{
+  "packet": "P14c",
+  "scope": [
+    "P14"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_smallMassVolterra_chartMass_radial_derivative",
+    "ExtensionPrinciple.Proofs.source_smallMassVolterra_chartMass_coercive_derivative"
+  ],
+  "source_lines": [
+    "1388-1398"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassRadialMassDerivative.lean": "28f5789f87bc9984b915d24635e6a3feb56d1992517ec4f5a708e5a3ad45f7fd"
+  },
+  "boundary": "Actual massV source derivative pulled back through the certified radius coordinate on exact image of S fiber, plus kappa/2 mass-density coercivity. Every offaxis/continuity/rate-nonzero/subset premise derived internally; no equation black box proved. Focusedvariant2/direct/full2export expansion/proofs/axioms EXIT0 standard-only; all frozen/source/declaration/graph guards and finalfreshbyte independent source audit PASS. Whole P14 IN_PROGRESS; annular integration pending."
+}

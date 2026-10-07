@@ -1,0 +1,23 @@
+{
+  "packet": "P17a",
+  "scope": [
+    "P17"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_boundary_variation_has_real_value"
+  ],
+  "source_lines": [
+    "1589-1661",
+    "58-117"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/monotonicity_writer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/BoundaryVariationValue.lean": "909edb856b8be352159b2d329285f2641a7b7f8e42ac7f057b768daed985749f"
+  },
+  "boundary": "Actual C1 alpha-ratio trace yields finite ENNReal variation internally on every closed subinterval, including singleton; finiteness established before toReal. Focused completion recovered from actual tool history, no pre-build file stamp claimed, unrelated log excluded. Independent source/final-byte review PASS. P17 recurrence remains unproved."
+}

@@ -1,0 +1,24 @@
+{
+  "packet": "P10ad",
+  "scope": [
+    "P10"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_stopped_chartMassDensity_continuousOn",
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_stopped_chartMass_integral"
+  ],
+  "source_lines": [
+    "902-903",
+    "1143-1148"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SidewaysChartMassIntegral.lean": "0e01cd8235eb8ddb56824ec54be5635d3be20ce6df7a22873a7ca337d2eaf5b5"
+  },
+  "boundary": "Literal chart mass density continuity and its final-slice mass FTC are internally obtained from source regularity, primitive MassV and inverse chart derivatives."
+}

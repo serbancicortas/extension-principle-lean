@@ -1,0 +1,23 @@
+{
+  "packet": "P04e1",
+  "scope": [
+    "P04"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/IncomingRadiusWeights.lean",
+  "module_sha256": "de604adce9e44177b78be0668e34fc0e079822c787f533f92330280459a171fb",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.selectedRay_inverse_square_integral",
+    "ExtensionPrinciple.Proofs.selectedRay_inverse_cube_integral"
+  ],
+  "source_lines": [
+    "611-617",
+    "645-649"
+  ],
+  "parent_build": "PASS direct and final target via two-CPU wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS final hash",
+  "conditional_premises": "Only SourceSolution and actual segment labels; exact primitives proved from explicit radiusU law."
+}

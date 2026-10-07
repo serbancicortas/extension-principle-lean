@@ -1,0 +1,23 @@
+{
+  "packet": "P13ay",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_chart_radial_coordinate_calculus"
+  ],
+  "source_lines": [
+    "831-844",
+    "1313-1319"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/CylinderRadialCoordinateCalculus.lean": "b70f936f4244b915dc68b5a4e237ebe69429a8713cf47ae7b878884cd4f3c1fd"
+  },
+  "boundary": "Actual source radius row from zero to cylinder radius with positive continuous within derivative and strict monotonicity. All properties internally produced from source and chart; root reran fresh exact export probe after rejecting mismatched worker log."
+}

@@ -1,0 +1,30 @@
+{
+  "packet": "06b",
+  "scope": [
+    "P01"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/DomainRestriction.lean",
+  "module_sha256": "1aae4632bc4196bbdbe9ecb161256a5f78aaed54f67bfd120d2b64230f8c0547",
+  "exports": [
+    "ExtensionPrinciple.Proofs.domain_offAxis_subset",
+    "ExtensionPrinciple.Proofs.domain_uSlice_subset",
+    "ExtensionPrinciple.Proofs.domain_vSlice_subset",
+    "ExtensionPrinciple.Proofs.hasULaw_restrict",
+    "ExtensionPrinciple.Proofs.hasVLaw_restrict",
+    "ExtensionPrinciple.Proofs.source_solution_restrict"
+  ],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_lines": [
+    "58-117",
+    "1944-1963"
+  ],
+  "parent_build": "PASS direct two-CPU compilation",
+  "axiom_check": "PASS six exports: propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS",
+  "required_corrections": [
+    "Renamed Greek tactic-local names after lambda-token parse error; no mathematical change."
+  ],
+  "assigned_writer": "/root after cheap second writer capacity failed before edits"
+}

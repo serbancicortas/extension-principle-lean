@@ -1,0 +1,31 @@
+{
+  "packet": "02",
+  "scope": [
+    "P01"
+  ],
+  "whole_nodes_closed": [],
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radius_continuousOn_vSegment",
+    "ExtensionPrinciple.Proofs.source_lambda_continuousOn_vSegment",
+    "ExtensionPrinciple.Proofs.source_radius_continuousOn_uSegment",
+    "ExtensionPrinciple.Proofs.source_nu_continuousOn_uSegment",
+    "ExtensionPrinciple.Proofs.radius_v_integral",
+    "ExtensionPrinciple.Proofs.radius_u_integral",
+    "ExtensionPrinciple.Proofs.radius_eq_integral_lambda_from_axis",
+    "ExtensionPrinciple.Proofs.radius_terminal_eq_integral_lambda"
+  ],
+  "module": "ExtensionPrinciple/Proofs/BasicCalculus.lean",
+  "module_sha256": "a4b39457e746a1a16a76dd3a59d9360b616f457b69094aef72d86314e3930591",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_lines": [
+    "58-117",
+    "379-415",
+    "480-484"
+  ],
+  "parent_build": "PASS",
+  "axiom_check": "PASS: propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/keystone_a",
+  "source_review": "PASS",
+  "proof_review": "PASS",
+  "required_corrections": []
+}

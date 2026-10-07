@@ -1,0 +1,22 @@
+{
+  "packet": "P10q",
+  "scope": [
+    "P10"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_stopped_chart_volterra_identity"
+  ],
+  "source_lines": [
+    "1110-1119"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SidewaysChartVolterraIdentity.lean": "76e531959c0bfcc9127643431866337b7dc483ce2bac56bd8f0d5f7d1214be51"
+  },
+  "boundary": "Actual source Volterra identity derived by two integrations and actual boundary trace derivative. No identity or estimate assumed."
+}

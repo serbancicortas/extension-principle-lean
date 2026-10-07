@@ -1,0 +1,22 @@
+{
+  "packet": "P04l3",
+  "scope": [
+    "P04"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/ScalarRectangleMaximum.lean",
+  "module_sha256": "20911b4e92970a50f6fd79cff2c61ade1640bc374abdbbf7142ac7b2e8195d2e",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.selectedRectangleMaximum_certified",
+    "ExtensionPrinciple.Proofs.selectedRectangleMaximum_dominates"
+  ],
+  "source_lines": [
+    "665-677"
+  ],
+  "parent_build": "PASS parent target (12s) and two-export standard-only axiom probe via two-CPU wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS current exact hash",
+  "conditional_premises": "Actual varying-width rectangles internally certified by proved geometry; compact nonempty subtype carriers establish supremum continuity, attainment and domination, including zero width. No opaque maximum property assumed."
+}

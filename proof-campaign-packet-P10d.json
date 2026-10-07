@@ -1,0 +1,24 @@
+{
+  "packet": "P10d",
+  "scope": [
+    "P10"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.sidewaysTimeTriangle_retraction_properties",
+    "ExtensionPrinciple.Proofs.sidewaysTimeTriangle_isCompact",
+    "ExtensionPrinciple.Proofs.sidewaysTimeTriangle_extension_properties"
+  ],
+  "source_lines": [
+    "1119-1132"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SidewaysTimeTriangle.lean": "fcde469074680746c887915ff052357b0577bc74c1540bf77241fc88247acea8"
+  },
+  "boundary": "Concrete compact closedtime triangle,retraction and canonical C0 extension proved internally incl degenerate T0; no assumed extension or operator witness."
+}

@@ -1,0 +1,22 @@
+{
+  "packet": "P13ai",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_smallMassWeightedVolterra_resolvent_exists_unique"
+  ],
+  "source_lines": [
+    "1284-1305"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassWeightedVolterraResolvent.lean": "6d1db9c99a5babfd0b3b2c5cc5bdcdd5dd66b772735a7a76ce7c3df5103fa95a"
+  },
+  "boundary": "Actual source weighted resolvent existence uniqueness and norm\u22642 proved for all three exponents by internally derived compactness/opNorm and generic Banach closure. No resolvent witness assumed."
+}

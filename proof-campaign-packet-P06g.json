@@ -1,0 +1,21 @@
+{
+  "packet": "P06g",
+  "scope": [
+    "P06"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/WeightedScalarRatioBounds.lean",
+  "module_sha256": "a7b4892a1c3f9e13eb196a0fa8a64827bb126a2b24d07e7af362d8be2c52be30",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_uniformWeightedScalarRatio_bound"
+  ],
+  "source_lines": [
+    "754-786"
+  ],
+  "parent_build": "PASS focusedCPU2build and expandedstandardonlyaxiomprobe",
+  "axiom_check": "PASS standardonly",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exactfinalhash",
+  "conditional_premises": "Consumes only original data, explicit BV52 and produced P03 geometry/P05 scalar conclusion; joint constant is constructed internally."
+}

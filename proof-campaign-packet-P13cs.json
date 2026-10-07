@@ -1,0 +1,22 @@
+{
+  "packet": "P13cs",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_outgoing_remainder_absorbed"
+  ],
+  "source_lines": [
+    "1367-1373"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingRemainderAbsorption.lean": "c31cc0acf986a368de55cc0943d0c9fc52c7cc201893a4da59961b07ca65d51d"
+  },
+  "boundary": "Actual outgoing cutoff absorption. hp supplies32M<=r/rpositive, accepted CQ raw integral and CM yield1/10 M B r^-3/2. No extraestimatepremises. Focused/direct/expanded own-export checks EXIT0, standard axioms only, independent finalfreshbyte source/proof PASS. Whole P13 open."
+}

@@ -1,0 +1,23 @@
+{
+  "packet": "P09y",
+  "scope": [
+    "P09"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_collar_sharp_arrival"
+  ],
+  "source_lines": [
+    "958-967",
+    "979-1004"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/CollarSharpArrival.lean": "c2318067da1fb55f5d157c5a5331c83a91ae383ece0606960b3a9736b591293a"
+  },
+  "boundary": "Actual arrival, axis exclusion, precise logarithmic duration budget proved internally using accepted geometry, time comparison and monotonicity."
+}

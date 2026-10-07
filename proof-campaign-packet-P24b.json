@@ -1,0 +1,23 @@
+{
+  "packet": "P24b",
+  "scope": [
+    "P24"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_normalized_closed_restrictions"
+  ],
+  "source_lines": [
+    "86-98",
+    "1931-1951"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/NormalizedClosedRestrictions.lean": "9d79a44ba9466c2d45b7d5e04c0bdb8223f4092219cfe46c5d4577e22f49315f"
+  },
+  "boundary": "Joint normalized closed-subtriangle solution family for every0<w<-ui with oneactualP23C1cutoffdatum. Native compactbounds translatedinternally, source/gauge/alpha correctly restricted, canonicalOmegaCompatibilityconsumesP24a. Focused/direct/fullownexport standardaxiomsEXIT0 unchangedbytes; frozen andacceptedguardsPASS; independentfinalwholeP24auditby monotonicity_writerPASS. NoBV51/31proved or originaluniformbounds assumed."
+}

@@ -1,0 +1,27 @@
+{
+  "packet": "P15d",
+  "scope": [
+    "P15"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_duration_prefix"
+  ],
+  "source_lines": [
+    "801-818",
+    "1497-1503",
+    "1540-1543"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/monotonicity_writer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/CylinderDurationPrefix.lean": "8c292a0468eca524f32db92b0f8b51214a4cc6fd4c7bb0d7d358504c01626b77"
+  },
+  "boundary": "Actual positive exact-duration prefix with same source curve, radius and initial mass; geometry inherited and observation monotonicity internally proved from source C0 nonnegative density.",
+  "expanded_binder_evidence": "/scratch/sc8152/extension-principle-lean/proof-campaign/P15d-full-expanded.out",
+  "expanded_binder_evidence_sha256": "ad32a03a9a1e9792ffb1cbad40c7be9339acfb20c7cff4c8e144e0bff717a8ec",
+  "gate_correction": "Original probe used default printing; root completed missing actual pp.all binder+axiom check EXIT0 on unchanged compiled bytes before downstream use."
+}

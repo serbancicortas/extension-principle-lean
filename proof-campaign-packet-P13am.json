@@ -1,0 +1,22 @@
+{
+  "packet": "P13am",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.continuous_sidewaysVolterraOperator_hasDerivAt_outgoing"
+  ],
+  "source_lines": [
+    "1307-1312"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/ContinuousVolterraOutgoingDerivative.lean": "7773332c4e9891631acb390211ac8f79a120147c1d785e110ed89d80f6f04660"
+  },
+  "boundary": "Outer-limit Volterra derivative proved by parameter continuity and FTC without differentiating kernel. Generic global continuous test functions must be produced by certified-domain extension and agreement at actual source consumption."
+}

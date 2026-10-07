@@ -1,0 +1,22 @@
+{
+  "packet": "P13cm",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.smallMass_remainder_power_absorption"
+  ],
+  "source_lines": [
+    "1357-1373"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassPowerAbsorption.lean": "b22ed57ad8993fd5efa3dafc8d18a073ec4f320d985fd5cacdec1ebea654eff8"
+  },
+  "boundary": "Shared generic positive-radius power absorption under cutoff32M<=r. Concrete source consumers must discharge cutoff and positivity; no node closure or new root premise. Focused/expanded correct-export checks EXIT0, standard-only axioms, final freshbyte independent source/proof audit PASS."
+}

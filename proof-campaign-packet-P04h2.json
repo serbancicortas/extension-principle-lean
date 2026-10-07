@@ -1,0 +1,21 @@
+{
+  "packet": "P04h2",
+  "scope": [
+    "P04"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/ScalarNormalizedLapseCalculus.lean",
+  "module_sha256": "32291aa45005aa5d32928e7931594369b1628f33e981e964056e31897794563c",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.normalizedNuMargin_vLaw_on_domain"
+  ],
+  "source_lines": [
+    "606-616"
+  ],
+  "parent_build": "PASS first-try direct and target via two-CPU wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact hash, independently checked algebra",
+  "conditional_premises": "Only SourceSolution and actual point/reference memberships. All imported laws explicit; normalized lapse derivative in v derived internally."
+}

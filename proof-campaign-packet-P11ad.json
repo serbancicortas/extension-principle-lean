@@ -1,0 +1,23 @@
+{
+  "packet": "P11ad",
+  "scope": [
+    "P11"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_threshold_observation_any_domain"
+  ],
+  "source_lines": [
+    "801-850",
+    "1030-1150"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/ThresholdDomainObservation.lean": "2eccafe97726fd8783237e82d7d4b56736f5ce0069f61bb7ec95430a9bf19374"
+  },
+  "boundary": "Universal triangle-domain threshold transported through full source/cylinder/geometry normalization and exact mass/duration/observation translation; excluded original endpoint preserved."
+}

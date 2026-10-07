@@ -1,0 +1,22 @@
+{
+  "packet": "P16b",
+  "scope": [
+    "P16"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_scalar_dominated_observation"
+  ],
+  "source_lines": [
+    "1563-1587"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/FullEnergyScalarObservation.lean": "ed1119b19ebdad5a067f3e118b0b5ea628e3db69b1fd29ff4807991d7809becd"
+  },
+  "boundary": "Scalar-dominated branch derives stopped-ray forcing and mass comparison versus actual energy envelope. Numerical conditions chosen before source; sign reversal covers negative scalar. No K*E<=L premise, source estimate hypothesis or BV continuation input. Full P16 awaits mass-branch/zero-energy assembly."
+}

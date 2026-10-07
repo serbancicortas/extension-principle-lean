@@ -1,0 +1,26 @@
+{
+  "packet": "P09b",
+  "scope": [
+    "P09"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/CollarMassBounds.lean",
+  "module_sha256": "768730d495e8292027dde8b673c36db6c3822f22a3fe1a05037491bb0fbbf8b0",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_boundaryMass_cumulative_bounds"
+  ],
+  "source_lines": [
+    "949-979",
+    "1027"
+  ],
+  "parent_build": "PASS focusedCPU2build and expandedstandardonlyaxiomprobe",
+  "axiom_check": "PASS standardonly",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exactfinalhash",
+  "conditional_premises": "Only SourceSolution and actual cylinder; concrete flux totals and all cumulative mass bounds are produced internally from accepted boundary flux balance.",
+  "definitions": [
+    "ExtensionPrinciple.Proofs.radiusCylinderIncomingFluxTotal",
+    "ExtensionPrinciple.Proofs.radiusCylinderOutgoingFluxTotal"
+  ]
+}

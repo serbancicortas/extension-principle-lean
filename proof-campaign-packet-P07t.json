@@ -1,0 +1,22 @@
+{
+  "packet": "P07t",
+  "scope": [
+    "P07"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/CylinderCoordinateInverse.lean",
+  "module_sha256": "5134a2da8da86a658a8c8d137647c85538b132719d4ee12d9abf2e431cf08ade",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_coordinate_inverse_properties",
+    "ExtensionPrinciple.Proofs.radiusCylinder_coordinate_inverse_continuousOn"
+  ],
+  "source_lines": [
+    "824-850"
+  ],
+  "parent_build": "PASS focused compilation and expanded axiom probe CPU2 wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final hash",
+  "conditional_premises": "Source-facing binders only SourceSolution and actual IsRadiusCylinder. Generic coordinate conditions all internally discharged."
+}

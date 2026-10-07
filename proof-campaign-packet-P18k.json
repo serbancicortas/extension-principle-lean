@@ -1,0 +1,23 @@
+{
+  "packet": "P18k",
+  "scope": [
+    "P18"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_terminal_linear_mass_tendsto_zero",
+    "ExtensionPrinciple.Proofs.source_terminal_mu_tendsto_zero"
+  ],
+  "source_lines": [
+    "1742-1743"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/TerminalConeConsequences.lean": "05c40ffb9a2ed33794d1e677fd22ffbeaf61bdc0a2d1ba5eadd9c21b80287627"
+  },
+  "boundary": "Linear mass and mu decay from internally proved m/r limit and source/P03 geometry; independent whole-node review PASS."
+}

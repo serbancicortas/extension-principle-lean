@@ -1,0 +1,36 @@
+{
+  "packet": "P17b1",
+  "scope": [
+    "P17"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.interval_variation_cell_error"
+  ],
+  "source_lines": [
+    "1628-1651"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/monotonicity_writer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/IntervalVariationCellError.lean": "9aa45a2f33af039a4f9973beb5039f817708299057d0b2b7255078aabc5d0910"
+  },
+  "boundary": "Ordinary continuous-derivative cell defect bound derives FTC and integrability internally. Independent final-byte mathematical review PASS; root inspected actual focused/direct/expanded standard-axiom gates. Hash-stamp files absent and disclosed; no fabricated pre-gate record or repeated passing build. Later partition producer must discharge local oscillation datum; no root premise or P17 closure.",
+  "evidence_details": {
+    "actual_gate_prefixes": [
+      "/scratch/sc8152/extension-principle-lean/proof-campaign/P17b1/build-v4",
+      "/scratch/sc8152/extension-principle-lean/proof-campaign/P17b1/direct",
+      "/scratch/sc8152/extension-principle-lean/proof-campaign/P17b1/probe"
+    ],
+    "actual_exit_codes": [
+      0,
+      0,
+      0
+    ],
+    "pre_post_hash_stamp_files_captured": false,
+    "source_identity": "Final bytes independently reviewed and root-current hash verified; worker reports source unchanged through passed gates. Missing stamp files disclosed; none fabricated. Future gates use automatic evidence runner."
+  }
+}

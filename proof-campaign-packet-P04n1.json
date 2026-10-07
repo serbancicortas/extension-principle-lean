@@ -1,0 +1,23 @@
+{
+  "packet": "P04n1",
+  "scope": [
+    "P04"
+  ],
+  "whole_nodes_closed": [
+    "P04"
+  ],
+  "module": "ExtensionPrinciple/Proofs/ScalarThetaBounds.lean",
+  "module_sha256": "f363df7ecab5bc2277bb477388dd6035c7b41e5ca06c369c3a435ff16bb078e5",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_theta_uniform_bound"
+  ],
+  "source_lines": [
+    "683-699"
+  ],
+  "parent_build": "PASS final target and expanded binder/axiom probe via two-CPU wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS current exact hash",
+  "conditional_premises": "All selected-ray running maximum, rectangle, width and strip witnesses constructed internally. P03 geometry predecessor only."
+}

@@ -1,0 +1,25 @@
+{
+  "packet": "P03e",
+  "scope": [
+    "P03"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/GeometryBoundaryCalculus.lean",
+  "module_sha256": "e2727aa1dae69cb5c0fb986a358106ce6461b5e51f3b3103ad0857b23bf2d242",
+  "exports": [
+    "ExtensionPrinciple.Proofs.originalTriangle_mapsTo_closed_of_interior",
+    "ExtensionPrinciple.Proofs.source_nu_outgoing_antitoneOn",
+    "ExtensionPrinciple.Proofs.source_negNu_ge_axisLambda"
+  ],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_lines": [
+    "464",
+    "478-484"
+  ],
+  "parent_build": "PASS direct two-CPU compilation",
+  "axiom_check": "PASS three exports: propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS",
+  "assigned_writer": "orchestrator",
+  "conditional_premises": "Closed-set transfer is ordinary conditional calculus; all interior bounds must be discharged at consumers. Source nu antitonicity and axis lambda comparison derived internally."
+}

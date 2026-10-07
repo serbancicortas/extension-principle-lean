@@ -1,0 +1,21 @@
+{
+  "packet": "P06j",
+  "scope": [
+    "P06"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/CubicInterpolationMass.lean",
+  "module_sha256": "7d11ab409bff4b2693d1ef504956900d2870ceb941dd645b801cae3975ca1650",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_cubicInterpolation_mass_lower_bound"
+  ],
+  "source_lines": [
+    "775-783"
+  ],
+  "parent_build": "PASS focusedCPU2build and expandedstandardonlyaxiomprobe",
+  "axiom_check": "PASS standardonly",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exactfinalhash",
+  "conditional_premises": "Actual segment endpoints, produced kappa margin and halfheight; fullconsumer discharges internally from P03 and P06h/i. Initial mass nonnegative follows from source signs, radius and mu identity."
+}

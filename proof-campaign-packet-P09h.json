@@ -1,0 +1,21 @@
+{
+  "packet": "P09h",
+  "scope": [
+    "P09"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/CollarMarginComparison.lean",
+  "module_sha256": "c6b8c9088ecb2642dc02fa455c6a4ef4031ad9be008b1e8d62125da37a98ac76",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_normalizedLapse_margin_bound"
+  ],
+  "source_lines": [
+    "994-999"
+  ],
+  "parent_build": "PASS focusedCPU2build and expandedstandardonlyaxiomprobe",
+  "axiom_check": "PASS standardonly",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exactfinalhash",
+  "conditional_premises": "SourceSolution plusactualcylinder/point only; NOcollargap/massestimatehyp. Marginratio monotonicity from acceptedderivedP04law andsource\u03bdantitone, axiscoveredbyC0/interiorderivatives."
+}

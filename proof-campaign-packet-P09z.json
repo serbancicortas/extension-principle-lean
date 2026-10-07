@@ -1,0 +1,22 @@
+{
+  "packet": "P09z",
+  "scope": [
+    "P09"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.collar_forced_gronwall"
+  ],
+  "source_lines": [
+    "1025-1028"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes",
+  "modules": {
+    "ExtensionPrinciple/Proofs/CollarGronwall.lean": "d8afc2740757272de582ad12b2eeba3caee99eeaf03d15c2ad41e0540f0d8a84"
+  },
+  "boundary": "Local source/cylinder or generic analytic conditions only; every estimate and certificate remains a consumer-produced internal proof. No whole P09 closure claimed."
+}

@@ -1,0 +1,24 @@
+{
+  "packet": "P03h1b",
+  "scope": [
+    "P03",
+    "P07 shared infrastructure"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/CylinderTraceContinuity.lean",
+  "module_sha256": "d1f9082c865c600448474eaa41166b18a94c5c020851c102c34c649c94b327c6",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_trace_continuousOn",
+    "ExtensionPrinciple.Proofs.radiusCylinder_lapseRatio_continuousOn"
+  ],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_lines": [
+    "487-492"
+  ],
+  "parent_build": "PASS direct two-CPU compilation",
+  "axiom_check": "PASS both exports: propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS",
+  "assigned_writer": "/root/monotonicity_writer",
+  "conditional_premises": "Generic trace takes ordinary joint continuity; source-facing ratio discharges it from SourceSolution C1 fields and actual boundary lambda positivity."
+}

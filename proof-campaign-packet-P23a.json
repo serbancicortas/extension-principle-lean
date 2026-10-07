@@ -1,0 +1,23 @@
+{
+  "packet": "P23a",
+  "scope": [
+    "P23"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/InitialDataExtension.lean",
+  "module_sha256": "6fe238a126cbe8eef1368cfded25d1cd74ee86dd5e65985774a89040a638adad",
+  "exports": [
+    "ExtensionPrinciple.Proofs.exists_contDiff_extension_of_compact_subset_open",
+    "ExtensionPrinciple.Proofs.translated_initial_alpha_has_C1_datum"
+  ],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_lines": [
+    "1931-1945"
+  ],
+  "parent_build": "PASS direct two-CPU compilation",
+  "axiom_check": "PASS both exports: propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS",
+  "assigned_writer": "/root/monotonicity_writer",
+  "conditional_premises": "Generic ordinary C1-on-open/compact inclusion certificates supplied by original neighborhood datum in source-facing consumer. Cutoff constructed on nested open neighborhoods; alpha agreement only on certified Icc."
+}

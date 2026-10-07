@@ -1,0 +1,22 @@
+{
+  "packet": "P04f",
+  "scope": [
+    "P04"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/ScalarTransverseGeometry.lean",
+  "module_sha256": "1a2cece97a17cef2c65b69db32a1f9dfc1a746a22516322c447782857a58f1ee",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.selectedWedge_radius_difference_bound",
+    "ExtensionPrinciple.Proofs.selectedWedge_nu_ratio_difference_bound"
+  ],
+  "source_lines": [
+    "589-606"
+  ],
+  "parent_build": "PASS direct and target via two-CPU wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS final hash",
+  "conditional_premises": "SourceSolution, proved P03 PointwiseGeometry and source-local width only; no uniform upper bound on -nu."
+}

@@ -1,0 +1,22 @@
+{
+  "packet": "P14l",
+  "scope": [
+    "P14"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.finite_primitive_over_radius_square_bound"
+  ],
+  "source_lines": [
+    "1405-1420"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/HardyPrimitiveFiniteBound.lean": "a9d87114b021ca80b74b8616cf74243388854aece82bacd28f0c81f518b2e6d4"
+  },
+  "boundary": "Independent final-byte source/proof audit PASS; finite Hardy bound derives all II from continuity and uses accepted FTC identity, pointwise Young, full-square observation bound and nonpositive right endpoint. Focused/direct/expanded own-export standard-only axiom checks EXIT0."
+}

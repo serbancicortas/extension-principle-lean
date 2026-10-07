@@ -1,0 +1,22 @@
+{
+  "packet": "P14d",
+  "scope": [
+    "P14"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_annulus_coordinates"
+  ],
+  "source_lines": [
+    "1375-1398"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassAnnulusCoordinates.lean": "ed7f4fd479cea9fc7ef2ed1a717cddefacef86b859696ed60c7cc81257e51761"
+  },
+  "boundary": "Exact closed radial image of late actual S fiber; canonical inverse membership/right identity/S membership, continuity and actual offaxis map derived internally through source annulus coverage. Temporary b0<=L cylinder condition must be discharged by small-mass branch, never added to root. Focusedvariant2/direct/expanded ownexport/body/axioms EXIT0 standard-only; all frozen/source/declaration/graph guards and finalfreshbyte independent source audit PASS. Whole P14 IN_PROGRESS; annular FTC/charge energy pending."
+}

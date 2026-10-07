@@ -1,10 +1,27 @@
 # ExtensionPrinciple
 
-Lean library for a future formalization of the latest paper
-“Uniformly bounded blueshift and continuation at the centre”.
-Mathematical work is paused pending explicit user approval; the current module
-only imports Mathlib as a setup smoke test. See [AGENTS.md](AGENTS.md) for the
-source restrictions and theorem approval requirements.
+Lean formalization of the latest paper “Uniformly bounded blueshift and
+continuation at the centre”. The approved proof campaign is complete: all eight
+frozen keystone propositions and both frozen root propositions have compiled,
+hash-sealed, independently audited proof providers. The four Christodoulou BV
+black boxes remain explicit hypotheses; they are not internally proved or
+introduced as global axioms. See [AGENTS.md](AGENTS.md) for project requirements.
+
+The final root provider is `ExtensionPrinciple.Proofs.Main`; the decay provider
+is `ExtensionPrinciple.Proofs.Decay`. Frozen statement modules and manifests
+remain byte-for-byte unchanged, including their historical freeze-time
+UNPROVED metadata. Current PROVED status is recorded in separate
+`proof-campaign-seal-*.json` certificates, `proof-campaign-status.md`, and
+`proof-campaign-completion.json`. `proof-campaign-provider-hashes.json` records
+all 513 accepted provider modules. Final concise audit certificates are retained;
+raw reviews, logs and temporary probes are excluded.
+
+Verify the durable identities with `python3 scripts/check_campaign_integrity.py`.
+Build the roots with `bash scripts/lake.sh build ExtensionPrinciple.Proofs.Main`.
+The backup verification record lists the exact-type and axiom checks performed
+for all ten frozen targets. Only `propext`, `Classical.choice`, and `Quot.sound`
+are permitted in their axiom closures. No `sorry`, project axiom, or proof
+placeholder is present.
 
 ## Reproducible dependency setup
 
@@ -29,6 +46,8 @@ bash scripts/lake.sh build
 The wrapper is configured for crunchy1 and limits subprocesses to two CPUs.
 It preserves verified TLS for mathlib's static curl using the server CA bundle.
 Setup verification passed for the direct Lean smoke test and Lake library build.
+The completed campaign additionally passed the two-CPU build of all accepted
+provider modules and exact-type/axiom checks for all ten targets.
 Other machines need their own storage paths and certificate configuration.
 
 ## Source integrity

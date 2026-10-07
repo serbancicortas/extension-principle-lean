@@ -1,0 +1,24 @@
+{
+  "packet": "P10z",
+  "scope": [
+    "P10"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_stopped_chart_incomingRate_inv_le"
+  ],
+  "source_lines": [
+    "839",
+    "859-861",
+    "1137-1140"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SidewaysChartRateBound.lean": "d50ff22dde7d56be192022b383ccc97ad350f70242f03194e31c7f8bd5209dd2"
+  },
+  "boundary": "Reciprocal actual chart rate retains exactly K from the proved cylinder-geometry predecessor, using actual boundary entry normalization."
+}

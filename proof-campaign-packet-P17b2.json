@@ -1,0 +1,22 @@
+{
+  "packet": "P17b2",
+  "scope": [
+    "P17"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.interval_variation_partition_error"
+  ],
+  "source_lines": [
+    "1628-1651"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/monotonicity_writer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/IntervalVariationPartitionError.lean": "86ced2897e70b2bf07c65c5075d601d9d907cdc1f87ffa953535cf23c00b11e6"
+  },
+  "boundary": "Finite partition aggregation of accepted cell error; actual derivative restrictions and telescoping lengths; no variation premise; independently reviewed by monotonicity_writer."
+}

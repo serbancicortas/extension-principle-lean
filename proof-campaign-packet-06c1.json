@@ -1,0 +1,37 @@
+{
+  "packet": "06c1",
+  "scope": [
+    "P01"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/DomainTranslation.lean",
+  "module_sha256": "2d41de9138ebdd18fab6e96c10d12790f319b8b23b0d9fe2096437c0585a6ae0",
+  "exports": [
+    "ExtensionPrinciple.Proofs.translatedDomain_points_iff",
+    "ExtensionPrinciple.Proofs.translatedDomain_offAxis_iff",
+    "ExtensionPrinciple.Proofs.translatedDomain_uSlice_iff",
+    "ExtensionPrinciple.Proofs.translatedDomain_vSlice_iff",
+    "ExtensionPrinciple.Proofs.mu_translatedFields",
+    "ExtensionPrinciple.Proofs.alpha_translatedFields",
+    "ExtensionPrinciple.Proofs.translatedDomain_originalTriangle"
+  ],
+  "definitions": [
+    "ExtensionPrinciple.Proofs.translatedDomain",
+    "ExtensionPrinciple.Proofs.shiftPoint",
+    "ExtensionPrinciple.Proofs.translatedField",
+    "ExtensionPrinciple.Proofs.translatedFields"
+  ],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_lines": [
+    "58-117",
+    "1931-1945"
+  ],
+  "parent_build": "PASS direct two-CPU compilation",
+  "axiom_check": "PASS seven exports and four definitions: propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS",
+  "required_corrections": [
+    "Explicit cancellation equivalence in mu translation proof after unused library simp lemma; no statement change."
+  ],
+  "assigned_writer": "/root"
+}

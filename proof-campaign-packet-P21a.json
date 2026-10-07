@@ -1,0 +1,22 @@
+{
+  "packet": "P21a",
+  "scope": [
+    "P21"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_nondecay_arbitrarily_late_bad_points"
+  ],
+  "source_lines": [
+    "1823-1834"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/DecayFailureThreshold.lean": "07dddce99ecccb6f45e73f753c5f621b0c41ca1adb83e79da63ebbf8123988af"
+  },
+  "boundary": "Strict arbitrarily-late bad threshold from frozen full-triangle MuDecay failure; no cone estimate assumed; independent final review PASS."
+}

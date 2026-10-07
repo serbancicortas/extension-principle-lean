@@ -1,0 +1,22 @@
+{
+  "packet": "P13i",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_weak_radius_growth"
+  ],
+  "source_lines": [
+    "1273-1277"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassWeakRadiusGrowth.lean": "fe78d0fa109a601995f11917d79d8d52cb1f0876c6eb8626e8b45da2b25aad9d"
+  },
+  "boundary": "Actual entered-region half-rate incoming radius growth from produced weak chart bound and MVT; all segment membership internally certified."
+}

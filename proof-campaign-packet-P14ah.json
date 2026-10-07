@@ -1,0 +1,23 @@
+{
+  "packet": "P14ah",
+  "scope": [
+    "P14"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_smallMass_nested_boundary_radial_energy"
+  ],
+  "source_lines": [
+    "824-850",
+    "1467-1479"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/monotonicity_writer",
+  "source_and_proof_review": "PASS independent review bound to the recorded final module bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassNestedBoundaryRadialEnergy.lean": "0c63e408a2c87e637becd0790b03866e94b3f7b104732fb0145daf6e29cafb6f"
+  },
+  "boundary": "Actual radial-boundary energy transported through source-derived inner clock derivative rho/d, all beta traces certified in actual observation interval, with d>=1/2 derived internally. Exactly twice source observation; no curve/rate/energy estimate premise. Current-byte gates supersede stale prior logs; hashes before/after all current gates match and independent final-byte review passed."
+}

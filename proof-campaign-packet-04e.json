@@ -1,0 +1,27 @@
+{
+  "packet": "04e",
+  "scope": [
+    "P01"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/AxisLimits.lean",
+  "module_sha256": "c9f95eea4ec9ffd5082c4751478e2ecb33d34f127f40965e8ea6a954c1bd88d5",
+  "exports": [
+    "ExtensionPrinciple.Proofs.outgoingSlice_eventually_closedTriangle",
+    "ExtensionPrinciple.Proofs.source_scalarRatio_tendsto_axis",
+    "ExtensionPrinciple.Proofs.source_radius_tendsto_axis",
+    "ExtensionPrinciple.Proofs.source_weightedAlphaDerivative_tendsto_axis",
+    "ExtensionPrinciple.Proofs.source_massOverRadiusSq_tendsto_axis"
+  ],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_lines": [
+    "332-355",
+    "397-415"
+  ],
+  "parent_build": "PASS direct two-CPU compilation",
+  "axiom_check": "PASS five exports: propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS",
+  "assigned_writer": "/root/monotonicity_writer (GPT-6 Luna high)",
+  "conditional_premises": "Fixed regular-axis point only; all local O(r) and cubic estimates produced internally. No missing-endpoint limit."
+}

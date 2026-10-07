@@ -1,0 +1,22 @@
+{
+  "packet": "P12b",
+  "scope": [
+    "P12"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.interval_energy_integral_abs_le_square_observation"
+  ],
+  "source_lines": [
+    "1190-1197"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SquareObservationEnergyBound.lean": "8c1b4a277791c0bb891d17030282e026ee32e8eb5fec01fb268d03498d18f761"
+  },
+  "boundary": "Absolute partial energy work bounded by full square observation; trace continuity will be produced from actual source solution."
+}

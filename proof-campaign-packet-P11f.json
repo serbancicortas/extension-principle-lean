@@ -1,0 +1,22 @@
+{
+  "packet": "P11f",
+  "scope": [
+    "P11"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_incoming_ray_radius_stop"
+  ],
+  "source_lines": [
+    "1118-1120"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/ThresholdRayRadiusStop.lean": "b0702eb57329b635ab60fe913fb5ef78286ec60a96e049a17bef986c574e3172"
+  },
+  "boundary": "Actual positive-radius incoming stopping point and time bound are produced by IVT, source regular-centre continuity and cylinder geometry arrival; no stopping witness assumed."
+}

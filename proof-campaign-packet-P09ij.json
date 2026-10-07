@@ -1,0 +1,24 @@
+{
+  "packet": "P09i/j",
+  "scope": [
+    "P09"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_collarMass_log_hasDerivWithinAt",
+    "ExtensionPrinciple.Proofs.source_collarMass_log_integral"
+  ],
+  "source_lines": [
+    "989-997"
+  ],
+  "parent_build": "PASS focusedCPU2build and expandedstandardonlyaxiomprobe",
+  "axiom_check": "PASS standardonly",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exactfinalhash",
+  "conditional_premises": "Point/terminal localgap2m<R justifiesmasslogdenom; source massmonotonicity produces allsegmentpositivity, source C0 suppliesintegrability andFTC. Consumer suppliesR actualinnerradius andgap fromproducedcollarbudget.",
+  "modules": {
+    "ExtensionPrinciple/Proofs/CollarMassLogDerivative.lean": "3c200f0e9a27384fef0c8b121e5696733aadf72dc6c4f9afe57d3da2c32ea62a",
+    "ExtensionPrinciple/Proofs/CollarMassLogIntegral.lean": "0bf4558cbe5ca10ec1c8274f4bc568f8bfacbf9994f08039bf5370e202c9bf3b"
+  }
+}

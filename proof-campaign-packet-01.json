@@ -1,0 +1,45 @@
+{
+  "packet": "P01/P02-01",
+  "status": "VERIFIED_PARTIAL_HELPERS",
+  "whole_nodes_closed": [],
+  "source": {
+    "path": "bounded-blueshift-extension.tex",
+    "sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+    "lines": [
+      [
+        58,
+        117
+      ],
+      [
+        379,
+        415
+      ]
+    ]
+  },
+  "modules": [
+    {
+      "path": "ExtensionPrinciple/Proofs/BasicCalculus.lean",
+      "sha256": "6c4c4a2a7572b5801d78f0fefa90af8e8551e1cdd7e5eccc21e9288c4c24ecb9"
+    },
+    {
+      "path": "ExtensionPrinciple/Proofs/ReducedIdentities.lean",
+      "sha256": "73c5b7690aeaced2a371ddead18ab4dce98b9a189352ef378c778e93b12d2522"
+    }
+  ],
+  "exports": [
+    "ExtensionPrinciple.Proofs.originalTriangle_mem_iff",
+    "ExtensionPrinciple.Proofs.originalTriangle_offAxis_mem_iff",
+    "ExtensionPrinciple.Proofs.originalTriangle_vSlice_eq_Icc",
+    "ExtensionPrinciple.Proofs.originalTriangle_uSlice_mem_iff",
+    "ExtensionPrinciple.Proofs.massULaw_rhs_nonpos",
+    "ExtensionPrinciple.Proofs.massVLaw_rhs_nonneg",
+    "ExtensionPrinciple.Proofs.massRadialDerivative_eq"
+  ],
+  "compile_result": "PASS independent sequential two-CPU direct builds",
+  "axiom_result": "PASS standard axioms only; no project axiom or sorryAx",
+  "independent_reviewer": "/root/keystone_a",
+  "statement_fidelity": "PASS",
+  "proof_review": "PASS",
+  "required_corrections": [],
+  "proof_scope": "four domain/slice helpers and three elementary mass helpers only; P01 and P02 remain IN_PROGRESS"
+}

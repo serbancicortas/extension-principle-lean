@@ -1,0 +1,22 @@
+{
+  "packet": "P14p",
+  "scope": [
+    "P14"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_boundary_scalar_bound"
+  ],
+  "source_lines": [
+    "1431-1436"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassBoundaryScalar.lean": "2086c3c819d25faa1425a0826e3a6e56c77cd9ce0f12295fc50b6593281774bc"
+  },
+  "boundary": "Independent final-byte audit PASS; actual boundary coefficient plus primitive identity, accepted source charge and primitive bounds yield exact boundary square estimate, with observation nonnegativity internally proved. Focused/direct/full expanded theorem+axiom probes EXIT0 standard-only axioms. Conditional64M<=L remains internal branch obligation."
+}

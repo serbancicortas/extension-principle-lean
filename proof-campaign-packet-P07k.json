@@ -1,0 +1,21 @@
+{
+  "packet": "P07k",
+  "scope": [
+    "P07"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/IncomingTimeExtension.lean",
+  "module_sha256": "5538f438b5f2a6ce13b9f31718a306020ba1e1c4f58fc9cd7e1805371c4e8b5f",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_incomingTime_extension_properties"
+  ],
+  "source_lines": [
+    "824-850"
+  ],
+  "parent_build": "PASS root target and expanded axiom probe via two-CPU wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS current exact hash",
+  "conditional_premises": "Only actual source+certified cylinder. Positive extension and matching/normalization internally derived. Lapse quotient rates not yet a transformed-solution derivative claim."
+}

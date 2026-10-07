@@ -1,0 +1,28 @@
+import ExtensionPrinciple.Proofs.DomainJointRegularity
+import ExtensionPrinciple.Proofs.AxisCalculus
+import ExtensionPrinciple.Proofs.AxisLimits
+import ExtensionPrinciple.Proofs.BasicCalculus
+import ExtensionPrinciple.Proofs.BlueshiftIntegrals
+import ExtensionPrinciple.Proofs.CharacteristicCalculus
+import ExtensionPrinciple.Proofs.ClippedDomains
+import ExtensionPrinciple.Proofs.DomainCalculus
+import ExtensionPrinciple.Proofs.DomainRestriction
+import ExtensionPrinciple.Proofs.DomainTranslation
+import ExtensionPrinciple.Proofs.GenericReducedIdentities
+import ExtensionPrinciple.Proofs.InitialDataCalculus
+import ExtensionPrinciple.Proofs.JointBoundaryCalculus
+import ExtensionPrinciple.Proofs.JointCalculus
+import ExtensionPrinciple.Proofs.JointMassBoundary
+import ExtensionPrinciple.Proofs.JointMassCalculus
+import ExtensionPrinciple.Proofs.LapseIdentities
+import ExtensionPrinciple.Proofs.LocalAxisBounds
+import ExtensionPrinciple.Proofs.LocalMassBounds
+import ExtensionPrinciple.Proofs.RadialCalculus
+import ExtensionPrinciple.Proofs.ReducedIdentities
+import ExtensionPrinciple.Proofs.ShiftedScalarCalculus
+import ExtensionPrinciple.Proofs.SourceTranslation
+import ExtensionPrinciple.Proofs.TranslationCalculus
+import ExtensionPrinciple.Proofs.TranslationRoundtrip
+
+/-! Verified P01/P02 provider closure. No theorem assumptions or new declarations.
+Terminal-cone Fatou and exhaustion belong to P03, not this closure. -/

@@ -1,0 +1,22 @@
+{
+  "packet": "P04g",
+  "scope": [
+    "P04"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/ScalarTransverseMassScalar.lean",
+  "module_sha256": "a2cb2aadb9752184e1762fdfd437d6380b1b732435229ccbde3b13f081aed222",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.selectedWedge_mass_difference_bound",
+    "ExtensionPrinciple.Proofs.selectedWedge_zeta_difference_bound"
+  ],
+  "source_lines": [
+    "589-606"
+  ],
+  "parent_build": "PASS independent direct compile; worker narrow targetbuildPASS",
+  "axiom_check": "PASS parent probes propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS final hash",
+  "conditional_premises": "Local theta bound on actual vertical slice is conditional internal bootstrap premise; remains to be discharged by P04. No internal estimate/root premise added."
+}

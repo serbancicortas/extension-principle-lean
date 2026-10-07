@@ -1,0 +1,32 @@
+{
+  "packet": "09b",
+  "scope": [
+    "P01"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/ClippedDomains.lean",
+  "module_sha256": "b08bff06b79395f45d2d4dc9e323a2489f270f029a23c59ca2d608e2a310709d",
+  "exports": [
+    "ExtensionPrinciple.Proofs.clippedTriangle_isCompact",
+    "ExtensionPrinciple.Proofs.clippedTriangle_subset_originalTriangle",
+    "ExtensionPrinciple.Proofs.strictClippedTriangle_isOpen",
+    "ExtensionPrinciple.Proofs.strictClippedTriangle_subset_strictTriangleInterior",
+    "ExtensionPrinciple.Proofs.strictClippedTriangle_isConvex",
+    "ExtensionPrinciple.Proofs.strictClippedTriangle_closure_eq_clippedTriangle"
+  ],
+  "definitions": [
+    "ExtensionPrinciple.Proofs.clippedTriangle",
+    "ExtensionPrinciple.Proofs.strictClippedTriangle"
+  ],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_lines": [
+    "58-117",
+    "332-355"
+  ],
+  "parent_build": "PASS direct two-CPU compilation",
+  "axiom_check": "PASS six exports and two definitions: propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS",
+  "required_corrections": [],
+  "assigned_writer": "/root/monotonicity_writer (GPT-6 Luna high)"
+}

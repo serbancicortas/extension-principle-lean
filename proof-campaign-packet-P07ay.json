@@ -1,0 +1,21 @@
+{
+  "packet": "P07ay",
+  "scope": [
+    "P07"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/NestedBoundaryMeasureTransport.lean",
+  "module_sha256": "55accae4e8c62050cb735033cdc1615388ea98b2ee2431acad0cfbcc7addff16",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_nested_boundaryMeasure_chart"
+  ],
+  "source_lines": [
+    "840-850"
+  ],
+  "parent_build": "PASS focusedcompilation/expanded standard-onlyaxioms CPU2wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exactfinalhash",
+  "conditional_premises": "Source and actual outer/inner cylinders with label containment only; every coordinate hypothesis discharged internally. No integrability/estimate premise."
+}

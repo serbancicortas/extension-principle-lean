@@ -1,0 +1,22 @@
+{
+  "packet": "P11o",
+  "scope": [
+    "P11"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.interval_total_flux_square_bound"
+  ],
+  "source_lines": [
+    "1095-1103"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/ThresholdFluxSquare.lean": "b8f1351dd7010a7b1e7fab9bffd30fee658987fa3ad10550beab8d77c2e33214"
+  },
+  "boundary": "Internal pointwise and integrated flux square bound on a certified interval; actual margin and traces must be supplied by source consumer."
+}

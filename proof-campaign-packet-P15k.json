@@ -1,0 +1,22 @@
+{
+  "packet": "P15k",
+  "scope": [
+    "P15"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_large_mass_ratio_observation"
+  ],
+  "source_lines": [
+    "1539-1543"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/LargeMassRatioObservation.lean": "f040357563bae90f9c6bc6311207e76f9b6e2086e274dc6de442ce8536960cb9"
+  },
+  "boundary": "Large mass-ratio branch consumes actual threshold prefix and observation monotonicity; source mass/radius bound and geometry upper threshold proved internally."
+}

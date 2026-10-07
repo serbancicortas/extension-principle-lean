@@ -1,0 +1,22 @@
+{
+  "packet": "P14x",
+  "scope": [
+    "P14"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_outer_mass_increment"
+  ],
+  "source_lines": [
+    "1421-1430"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS independent review bound to the recorded final module bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassOuterMassIncrement.lean": "2d4811e54e7e95b9f83430be48855600ed2578cee74b9fab978b1e6a03f7045d"
+  },
+  "boundary": "Actual outer mass increment derived by source radial FTC, inverse endpoints and four internally proved energy bounds; all continuity/integrability and mu sign conditions produced, no estimate premise."
+}

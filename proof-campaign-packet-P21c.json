@@ -1,0 +1,22 @@
+{
+  "packet": "P21c",
+  "scope": [
+    "P21"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.terminal_decay_late_cone_smallness"
+  ],
+  "source_lines": [
+    "1827-1834"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/LateConeSmallness.lean": "10db1f209609d7c39037b2c4a227bcd8629857c6924d89fb4f76d8fc42b64aec"
+  },
+  "boundary": "Late cone smallness from proved P18 convergence, including closed initial late slice; independent unchanged-byte source review PASS."
+}

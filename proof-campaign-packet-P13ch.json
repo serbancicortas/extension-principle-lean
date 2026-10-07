@@ -1,0 +1,22 @@
+{
+  "packet": "P13ch",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_incoming_weighted_domination"
+  ],
+  "source_lines": [
+    "1352-1366"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingDomination.lean": "c556ebc1330fc153a2f01b9a4430f48bb3118a02e4da194ffea0da0a227b1208"
+  },
+  "boundary": "Conditional incoming test-function comparison. Actual source-column regularity and kernel bound internally derived; concrete consumers must discharge C0 and weighted test bound. Same public signature, source-backed private composition normalization fixes WHNF. Focused/profile/expanded exact-export checks EXIT0, standard axioms only, independent currentbyte audit PASS. Whole P13 open."
+}

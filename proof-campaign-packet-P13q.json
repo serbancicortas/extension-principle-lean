@@ -1,0 +1,22 @@
+{
+  "packet": "P13q",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.weightedVolterra_radius_age_comparison"
+  ],
+  "source_lines": [
+    "1278-1288"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/WeightedVolterraAgeComparison.lean": "799a12378be20195a0f1e80786e270e4fb7d6872e20ee202b8810efb4abdd406"
+  },
+  "boundary": "Finite age comparison proved by decreasing real powers and actual age substitution; actual source growth and continuity remain producer outputs."
+}

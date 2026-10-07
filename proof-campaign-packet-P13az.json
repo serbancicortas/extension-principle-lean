@@ -1,0 +1,22 @@
+{
+  "packet": "P13az",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_smallMassVolterraUnitResolvent_radial_derivative"
+  ],
+  "source_lines": [
+    "1313-1319"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassVolterraRadialDerivative.lean": "45e84bc808269f6e6d5ff1415832164674e5752ce64f4ef8d5ff3f878eedf5bc"
+  },
+  "boundary": "Actual W radial derivative on exact radius image of certified S fiber. Source row calculus and incoming derivative discharge all inverse-chain premises; no off-domain derivative or new root assumption."
+}

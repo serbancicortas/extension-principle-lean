@@ -1,0 +1,23 @@
+{
+  "packet": "P07as",
+  "scope": [
+    "P07"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/CylinderLateAxis.lean",
+  "module_sha256": "e0fbf5b3b902d209942f79e2ac626c516e650b5f842a8ea20d64f42d9e92e385",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_late_axis_nonnegative"
+  ],
+  "source_lines": [
+    "437-505",
+    "859-891",
+    "1197-1201"
+  ],
+  "parent_build": "PASS focusedcompilation/expanded standard-onlyaxioms CPU2wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exactfinalhash",
+  "conditional_premises": "Actual source/cylinder/containment typing; late-axis helper consumes already-proved P03 CylinderGeometry and local slice threshold. No new root premise."
+}

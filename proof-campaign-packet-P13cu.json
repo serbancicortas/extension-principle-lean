@@ -1,0 +1,22 @@
+{
+  "packet": "P13cu",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_outgoing_error_bound"
+  ],
+  "source_lines": [
+    "1367-1373"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingErrorBound.lean": "39ee11ca5313866c1670e7acafa67f0924b7d25b034c4a132834febb03f272cb"
+  },
+  "boundary": "Actual outgoing scalar error from original exact integral identity. Accepted resolvent0<=integral<=4M/r\u00b2, primitive and absorbedRem bounds consumed by triangle inequality. No estimatespremises or inequality differentiation. Focusedvariant2/direct/expanded correct-export checks EXIT0, standard-only axioms, finalfreshbyte independent audit PASS. Whole P13 still open for K-only outgoing constant and actual derivative closure."
+}

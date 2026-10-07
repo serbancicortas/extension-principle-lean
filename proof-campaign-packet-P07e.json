@@ -1,0 +1,22 @@
+{
+  "packet": "P07e",
+  "scope": [
+    "P07"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/BoundaryInverseContinuity.lean",
+  "module_sha256": "5cba09250a711daae5859651aad322ec63102478ab8f5b16a69205b0c455a41b",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_boundaryInverse_continuousOn",
+    "ExtensionPrinciple.Proofs.radiusCylinder_incomingTime_continuousOn"
+  ],
+  "source_lines": [
+    "824-850"
+  ],
+  "parent_build": "PASS root target and expanded axiom probe via two-CPU wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS current exact hash",
+  "conditional_premises": "Source and certified actual closed cylinder only; entry inverse/image and C2time regularity internally produced. No exterior traces."
+}

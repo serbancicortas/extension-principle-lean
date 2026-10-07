@@ -1,0 +1,23 @@
+{
+  "packet": "P10ah",
+  "scope": [
+    "P10"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_stopped_chart_radius_integral"
+  ],
+  "source_lines": [
+    "831-844",
+    "1143-1148"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SidewaysChartRadiusIntegral.lean": "aa92d8b340289de9b70fa599e448f8de54b79b67820fd1d2b9745a38547a89c9"
+  },
+  "boundary": "Actual chart reciprocal-radius integral internally discharges all generic radius FTC premises on the certified stopped source slice."
+}

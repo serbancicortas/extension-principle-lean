@@ -1,0 +1,22 @@
+{
+  "packet": "P19a",
+  "scope": [
+    "P19"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_boundaryAlphaRatio_hasDerivWithinAt"
+  ],
+  "source_lines": [
+    "1745-1793"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/BoundaryAlphaRatioDerivative.lean": "81fc7ce871dbc4ebe4eff8b6da6458e662af2606218484a3086e59502f3bd58c"
+  },
+  "boundary": "Actual closed-cylinder alpha trace derivative from explicit BV410 input and source C1 v-partial; imported law not proved. Four variants used; two benign dead-ring warnings retained at cap."
+}

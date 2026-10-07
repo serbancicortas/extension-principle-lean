@@ -1,0 +1,22 @@
+{
+  "packet": "P13cp",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_outgoing_primitive_bound"
+  ],
+  "source_lines": [
+    "1367-1373"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingPrimitiveBound.lean": "9c2323df67ead94c33ee3d909a0435ff37a2931adbf38d73035ad2a5feead521"
+  },
+  "boundary": "Actual outgoing primitive integral. Source D continuity, late primitive bound, observation nonnegativity discharge all outgoing comparison premises on certified row. Focused/direct/expanded own-export probe EXIT0, standard-only axioms, final freshbyte independent source/proof audit PASS. Whole P13 open."
+}

@@ -1,0 +1,22 @@
+{
+  "packet": "P07av",
+  "scope": [
+    "P07"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/CylinderChartRadialRatios.lean",
+  "module_sha256": "810c677672f64a5c9406dd0632845ba3a98c6bb443342d884d04ca2bb0cbf7b7",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_chart_radial_ratios"
+  ],
+  "source_lines": [
+    "58-117",
+    "840-844"
+  ],
+  "parent_build": "PASS focusedcompilation/expanded standard-onlyaxioms CPU2wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exactfinalhash",
+  "conditional_premises": "Source/cylinder/actual chart point/off-axis typing only. Nondegenerate incoming slice and derivative uniqueness proved internally."
+}

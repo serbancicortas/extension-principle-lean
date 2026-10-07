@@ -1,0 +1,22 @@
+{
+  "packet": "P10o",
+  "scope": [
+    "P10"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_stopped_chart_S_integral"
+  ],
+  "source_lines": [
+    "1110-1119"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SidewaysChartWaveIntegral.lean": "b8f609c4c53eb5de999ab9165941b61e2b07a989dfe2bab1fa51fef3d55c2bf0"
+  },
+  "boundary": "Once-integrated normalized mixed-wave equation proved on every actual closed stopped-chart slice, integrability internal."
+}

@@ -1,0 +1,25 @@
+{
+  "packet": "04a",
+  "scope": [
+    "P01"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/AxisCalculus.lean",
+  "module_sha256": "61d424696d30e6c80ebecb7cfbad174ca1ec5a7d08a2c5a3ce6978fcddf35db5",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_axis_radius_integral_balance",
+    "ExtensionPrinciple.Proofs.source_axis_nu_add_lambda"
+  ],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_lines": [
+    "58-117",
+    "332-355",
+    "397-415",
+    "460-484"
+  ],
+  "parent_build": "PASS direct two-CPU compilation",
+  "axiom_check": "PASS both exports: propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS",
+  "required_corrections": []
+}

@@ -1,0 +1,24 @@
+{
+  "packet": "P13bv",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.smallMassVolterraRemainderConstant",
+    "ExtensionPrinciple.Proofs.smallMassVolterraRemainderConstant_pos",
+    "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_remainder_source_scale"
+  ],
+  "source_lines": [
+    "1337-1340"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassVolterraRemainderScale.lean": "576d0d475c9aa49b5d3628ce4545b752c22e543480bab3267ecfbd351da1699a"
+  },
+  "boundary": "Literal positive K-only constant and actual source-scale remainder bound, no extra estimates assumed. Focused build and expanded definition/three axiom checks EXIT0; independent final-byte audit PASS. Whole P13 remains open."
+}

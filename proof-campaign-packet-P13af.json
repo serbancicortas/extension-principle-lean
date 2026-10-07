@@ -1,0 +1,24 @@
+{
+  "packet": "P13af",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.smallMassWeightedVolterraLinearOperator",
+    "ExtensionPrinciple.Proofs.smallMassWeightedVolterraLinearOperator_apply",
+    "ExtensionPrinciple.Proofs.smallMassWeightedVolterraLinearOperator_norm_le"
+  ],
+  "source_lines": [
+    "1284-1305"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassWeightedVolterraLinearOperator.lean": "71d6a69245b63cae44c4a08fde97d0a55049409e5f0ca247d818ecf0f55cdf11"
+  },
+  "boundary": "Concrete continuous linear weighted source operator built from proved actual linearity and norm bound; exact action and opNorm\u22641/3 proved, no abstract operator properties assumed."
+}

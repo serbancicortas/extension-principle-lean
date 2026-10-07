@@ -1,0 +1,22 @@
+{
+  "packet": "P13m",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.intervalIntegral_weighted_radius_rpow"
+  ],
+  "source_lines": [
+    "1278-1283"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/WeightedRadiusPrimitive.lean": "e63e91817f1d5d0af16c039d8ecf9d2f5a06319feb7001bb0cb2ba64ff56a805"
+  },
+  "boundary": "Generic weighted radial FTC proved with internally derived integrability; actual chart consumers must discharge ordinary interval regularity and radius derivative data."
+}

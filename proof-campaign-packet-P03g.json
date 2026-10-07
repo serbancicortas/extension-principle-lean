@@ -1,0 +1,27 @@
+{
+  "packet": "P03g",
+  "scope": [
+    "P03"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/CylinderExistence.lean",
+  "module_sha256": "b289266973281bba1c21622fc06915d6d9807537e3bec1e3b941f13cad2361bd",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radius_level_existsUnique",
+    "ExtensionPrinciple.Proofs.source_radius_cylinder_exists"
+  ],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_lines": [
+    "433-438",
+    "487-488"
+  ],
+  "parent_build": "PASS direct two-CPU compilation",
+  "axiom_check": "PASS both exports: propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS",
+  "assigned_writer": "/root/monotonicity_writer (GPT-6 Luna high)",
+  "required_corrections": [
+    "Repaired incoming radius support/comparison and witness elaboration; statements unchanged."
+  ],
+  "conditional_premises": "Conditional positive radius available below terminal radius, as frozen GeometryWitness cylinder clause. Source IVT/monotonicity gives unique interval root; no boundary regularity premise. Global boundary values outside certified interval unused per approved carrier."
+}

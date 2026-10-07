@@ -1,0 +1,23 @@
+{
+  "packet": "P13l",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.weightedVolterra_radial_power_integral",
+    "ExtensionPrinciple.Proofs.weightedVolterra_age_power_integral"
+  ],
+  "source_lines": [
+    "1278-1288"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/WeightedVolterraPowerIntegrals.lean": "517fbd469e01786832cd51da3c9005b0a47639164fa28235fad5bdc8fbe02c9c"
+  },
+  "boundary": "Elementary power integrals proved internally; actual radius and rates remain separate proved producers; no resolvent assumed."
+}

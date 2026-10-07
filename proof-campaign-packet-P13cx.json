@@ -1,0 +1,23 @@
+{
+  "packet": "P13cx",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_outgoing_decomposition"
+  ],
+  "source_lines": [
+    "1342-1348",
+    "1367-1373"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingDecomposition.lean": "9f64236170c1ce488d22ef9723d5d5c76fe1b36aa19c3f5a41ddd9a6294018c1"
+  },
+  "boundary": "Joint actual outgoing scalar and W within-derivatives on the same certified column, nonnegative Ws bound, actual boundary derivative and K-only outgoing error. Source offaxis and column subset are produced internally. Focused/direct/full expanded ownexport axiom checks EXIT0 standard3only; freshbyte independent audit PASS. Whole P13 awaits integrated closure gate."
+}

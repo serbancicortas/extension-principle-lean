@@ -1,0 +1,22 @@
+{
+  "packet": "P07aj",
+  "scope": [
+    "P07"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/BoundaryVariationChart.lean",
+  "module_sha256": "14f05bce3e3d65c9ed21734a683032d4ed237d756b32d51caaa225fd6018a19e",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_boundaryVariation_chart_restriction"
+  ],
+  "source_lines": [
+    "801-850",
+    "1199-1211"
+  ],
+  "parent_build": "PASS focusedcompilation/expanded standard-onlyaxioms CPU2wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exactfinalhash",
+  "conditional_premises": "Actualsource/cylinders/orderednestedintervaltyping only. Singleouterchart used; boundaryderivative producedfromsource andcurve laws, notassumed."
+}

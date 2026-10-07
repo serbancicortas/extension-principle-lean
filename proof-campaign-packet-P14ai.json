@@ -1,0 +1,22 @@
+{
+  "packet": "P14ai",
+  "scope": [
+    "P14"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_smallMass_nested_boundary_flux_bound"
+  ],
+  "source_lines": [
+    "1460-1489"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassNestedBoundaryFluxBound.lean": "d9abc1ea2f95b388facfc9119477335972491d43fb49ac2c1cbbab43756262fa"
+  },
+  "boundary": "Actual two-lapse nested flux bounded pointwise using source-produced derivative errors on the certified current annular row. Coefficient chi depends only on kappa,K; all rate, curve, inverse and error properties discharged internally. Conditional chosen radius64M<=b is not a root estimate premise; integrated bound remains pending."
+}

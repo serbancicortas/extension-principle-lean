@@ -1,0 +1,21 @@
+{
+  "packet": "P06f",
+  "scope": [
+    "P06"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/RadialSubsegment.lean",
+  "module_sha256": "ecf9cf8bf5a5e8071f230882bfdf9623f7c13d22abb8c17c709204b155f847e0",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_positive_radial_subsegment"
+  ],
+  "source_lines": [
+    "765-780"
+  ],
+  "parent_build": "PASS focusedCPU2build and expandedstandardonlyaxiomprobe",
+  "axiom_check": "PASS standardonly",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exactfinalhash",
+  "conditional_premises": "Uniformbound consumes originaldata,BV52,and producedP03/P05 outputs internally; no initial/forcing estimatepremise. Radialsubsegment has only source/actualpoint/chosensmallerpositiveradius."
+}

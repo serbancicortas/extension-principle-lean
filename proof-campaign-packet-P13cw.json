@@ -1,0 +1,24 @@
+{
+  "packet": "P13cw",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.smallMassVolterraOutgoingErrorConstant",
+    "ExtensionPrinciple.Proofs.smallMassVolterraOutgoingErrorConstant_pos",
+    "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_outgoing_derivative_error"
+  ],
+  "source_lines": [
+    "1367-1373"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingDerivativeError.lean": "81d949f18638928ce23750e61a371975397114808b1e32ea7fb9d55ac2358a33"
+  },
+  "boundary": "Literal positive K-only outgoing constant and joint actual boundary within-derivative/error inequality. Accepted CU bound, source observation positivity/radius cutoff, and actual sideways-boundary law consumed internally. Focusedvariant2/direct/fullconstantDEF plus3publicexpanded axioms EXIT0, standard-only axioms, independent freshbyte finalaudit PASS. Whole P13 remains open until actual outgoing derivative assembly and whole-node gate."
+}

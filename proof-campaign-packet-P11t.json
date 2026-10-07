@@ -1,0 +1,22 @@
+{
+  "packet": "P11t",
+  "scope": [
+    "P11"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.threshold_collar_exponential_scale"
+  ],
+  "source_lines": [
+    "1053-1071"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/ThresholdExponentScale.lean": "17b26fd26663ae47c56203d40af7713d37b06b748ffa0de5ce6efcc103e63771"
+  },
+  "boundary": "Explicit positive delta-only constant and epsilon inverse-square exponential scaling from the internal logarithmic producer; not a root premise."
+}

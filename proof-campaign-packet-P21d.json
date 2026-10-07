@@ -1,0 +1,22 @@
+{
+  "packet": "P21d",
+  "scope": [
+    "P21"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusEnvelope_linear_decay"
+  ],
+  "source_lines": [
+    "1834-1840"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/RadiusEnvelopeDecay.lean": "e70f132b09f4b807473a9e3042676c31b786522f6e14e1cfa427fa54cba3a74a"
+  },
+  "boundary": "Envelope is o(-u) from certified mass bound and proved P18 linear mass decay; unchanged-byte independent source review PASS."
+}

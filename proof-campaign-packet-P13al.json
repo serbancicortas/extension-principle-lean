@@ -1,0 +1,23 @@
+{
+  "packet": "P13al",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.smallMassVolterraUnitResolvent",
+    "ExtensionPrinciple.Proofs.smallMassVolterraUnitResolvent_spec"
+  ],
+  "source_lines": [
+    "1299-1306"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassVolterraUnitResolvent.lean": "995b7d5fbaea36c30b0a388cda6d1a7b2808bb56832bb6d4832272f64829ef30"
+  },
+  "boundary": "Concrete source unit resolvent chosen from proved existence and uniqueness with complete fixedpoint bounds and uniqueness characterization; no off-domain source values or assumed W properties. Derivatives remain internal unfinished obligations."
+}

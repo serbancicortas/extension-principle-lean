@@ -1,0 +1,22 @@
+{
+  "packet": "P07m",
+  "scope": [
+    "P07"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/CylinderChartMonotonicity.lean",
+  "module_sha256": "544675dc9d10bf985885448177f1259f65901760ea846800f924673517422a65",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_incomingTimeExtension_strictMono",
+    "ExtensionPrinciple.Proofs.radiusCylinder_chart_time_ranges"
+  ],
+  "source_lines": [
+    "824-850"
+  ],
+  "parent_build": "PASS fresh direct check, focused target and expanded axiom probe via two-CPU wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final hash",
+  "conditional_premises": "P07m actual source and cylinder only; P07n generic nonzero density algebra internally discharged by source-facing positive extension. No transformed solution claim."
+}

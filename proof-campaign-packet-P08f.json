@@ -1,0 +1,22 @@
+{
+  "packet": "P08f",
+  "scope": [
+    "P08"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/NormalizedBoundaryEnergyDerivative.lean",
+  "module_sha256": "52d74a60dabbde4f47b54522575bffbf0d522d729a5cb8a6c4e123aa6d626e8e",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_chartShiftedEnergy_hasDerivWithinAt"
+  ],
+  "source_lines": [
+    "803-818",
+    "920-931"
+  ],
+  "parent_build": "PASS focused CPU2 build and expanded probes",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final hash",
+  "conditional_premises": "Only source solution, certified actual cylinder and interval membership; no new root premise."
+}

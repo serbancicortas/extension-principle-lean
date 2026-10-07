@@ -1,0 +1,23 @@
+{
+  "packet": "04d",
+  "scope": [
+    "P01"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/LocalMassBounds.lean",
+  "module_sha256": "f4631b49cf1d972d0241b96686c4f1a49cfe58d22a4b470c913111f2b04d336f",
+  "exports": [
+    "ExtensionPrinciple.Proofs.mass_sub_radiusCube_antitoneOn_segment",
+    "ExtensionPrinciple.Proofs.source_closedTriangle_mass_O_radius_cube"
+  ],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_lines": [
+    "58-117",
+    "332-355"
+  ],
+  "parent_build": "PASS direct two-CPU compilation",
+  "axiom_check": "PASS two exports: propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS",
+  "required_corrections": []
+}

@@ -1,0 +1,22 @@
+{
+  "packet": "P05a",
+  "scope": [
+    "P05"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/ScalarAlphaFTC.lean",
+  "module_sha256": "f601011931befb9f2e4f68f65e2d27da5cf6e6727aaf2e5a9b32ea58cde7c670",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_initial_alphaRatio_uniform_bound",
+    "ExtensionPrinciple.Proofs.source_alphaRatio_ray_integral_closed"
+  ],
+  "source_lines": [
+    "700-709"
+  ],
+  "parent_build": "PASS parent fresh direct and expanded binder/standard-only axiom probe; worker target PASS via two-CPU wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS current exact hash",
+  "conditional_premises": "BV410 explicit imported input; closed actual source offaxis segment inclv0. Initial bound from compactness."
+}

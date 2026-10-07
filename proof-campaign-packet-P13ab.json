@@ -1,0 +1,22 @@
+{
+  "packet": "P13ab",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_weighted_volterra_domination"
+  ],
+  "source_lines": [
+    "1278-1305"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassWeightedVolterraDomination.lean": "6739b9f1eed8aa03185812e375e40160a1e8cbd437548c43f815e2f3e7ee1094"
+  },
+  "boundary": "Actual positive source kernel domination proved for ordinary continuous test functions; test-size condition is input norm data and must be discharged from concrete Cmap norm, never used as a source estimate or root premise."
+}

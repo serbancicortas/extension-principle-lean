@@ -1,0 +1,22 @@
+{
+  "packet": "P17l",
+  "scope": [
+    "P17"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_intrinsic_stabilization"
+  ],
+  "source_lines": [
+    "1589-1661"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/IntrinsicStabilizationOriginal.lean": "75ae45aad5ffe7a4badd6004fa7ad5306d8d32eefe4e7596c08d206ce2a4a7ee"
+  },
+  "boundary": "Joint original-domain stabilization assembly: shared constants and actual V, internally certified strict subinterval, exact source observation/work/flux and Young recurrence; singleton conditional duration excluded internally."
+}

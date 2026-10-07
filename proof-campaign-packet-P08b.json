@@ -1,0 +1,24 @@
+{
+  "packet": "P08b",
+  "scope": [
+    "P08"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/BoundaryEnergyPositivity.lean",
+  "module_sha256": "165fa3514070d28cf64a0a00079316e8a8a1806c4927709ae003023110104254",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.neg_log_one_sub_ge",
+    "ExtensionPrinciple.Proofs.radiusCylinder_boundaryEnergy_lower_bounds"
+  ],
+  "source_lines": [
+    "223-235",
+    "278-285",
+    "920-922"
+  ],
+  "parent_build": "PASS focused CPU2 build and expanded probes",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final hash",
+  "conditional_premises": "Only source solution, certified actual cylinder and interval membership; no new root premise."
+}

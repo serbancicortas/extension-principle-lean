@@ -1,0 +1,22 @@
+{
+  "packet": "P13cy",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_smallMassVolterra_actual_data"
+  ],
+  "source_lines": [
+    "1241-1374"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassVolterra.lean": "f286b3c1bd02df66bfc9fa12412cb1fb7ca9abed6884406b28594ecf7a65507a"
+  },
+  "boundary": "Integrated actual W bounds, literal scalar/remainder decomposition, K-only remainder estimate and radial sign, with separate actual CV/CX derivative exports and weighted unique-resolvent/age/collar closure. Focused/direct EXIT0; corrected full12-export expansion/axiom and W/R body checks EXIT0 standard-only; freshbyte whole-source independent audit PASS. P13 ready for parent nonfrozen-node closure seal."
+}

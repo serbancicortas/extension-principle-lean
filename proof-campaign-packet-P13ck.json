@@ -1,0 +1,22 @@
+{
+  "packet": "P13ck",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_incoming_charge_bound"
+  ],
+  "source_lines": [
+    "1352-1366"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingChargeBound.lean": "0eb9af6d44ed589a81ab938cd972b1f8d380b6a56c2f0570067df6a3a72c1f2c"
+  },
+  "boundary": "Actual incoming charge error integral. Charge increment only on certified Icc t s, constructed W bounds and extension agreement proved internally; source all generic comparison premises. Focused variant2/direct/exact expansion and axiom checks EXIT0, standard axioms only, final freshbyte independent source/proof audit PASS. Whole P13 remains open."
+}

@@ -1,0 +1,23 @@
+{
+  "packet": "P12c",
+  "scope": [
+    "P12"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.neg_log_one_sub_le_ratio",
+    "ExtensionPrinciple.Proofs.small_mass_initial_energy_upper"
+  ],
+  "source_lines": [
+    "1184-1189"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassInitialEnergyBound.lean": "3c6de4c30120ea06a9a0f89697ba6d009b5bde94689210b9d3dd10f685c57645"
+  },
+  "boundary": "Literal logarithmic comparison and initial energy scalar algebra; geometry and scalar-square premises discharged by actual source producers, no root hypothesis."
+}

@@ -1,0 +1,21 @@
+{
+  "packet": "P04k1",
+  "scope": [
+    "P04"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/ScalarPhiTransverseComparison.lean",
+  "module_sha256": "e74cac503747c4d34cc90560f4aa18d0d539a457919d4c185a41f6f83e663975",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.selectedWedge_scalarU_difference_bound"
+  ],
+  "source_lines": [
+    "632-641"
+  ],
+  "parent_build": "PASS first-try direct and final target via two-CPU wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS current exact hash",
+  "conditional_premises": "Local row theta bootstrap bound stays internal. Radius loss and zeta comparison supplied by proved providers; no -nu uniform upper bound or new root premise."
+}

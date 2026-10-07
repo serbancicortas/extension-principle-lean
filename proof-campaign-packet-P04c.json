@@ -1,0 +1,20 @@
+{
+  "packet": "P04c",
+  "scope": [
+    "P04"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/ScalarLapseComparison.lean",
+  "module_sha256": "b24cfbf72ee09c72659b19ff1d23e436e46e6f8a86da7370c39002295d7d142b",
+  "exports": [
+    "ExtensionPrinciple.Proofs.selectedWedge_nu_ratio_bounds"
+  ],
+  "source_lines": [
+    "535-552"
+  ],
+  "parent_build": "PASS direct and target via two-CPU wrapper",
+  "axiom_check": "PASS standard-only propext Classical.choice Quot.sound",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS final hash",
+  "conditional_premises": "PointwiseGeometry from proved P03; source-local selected wedge width. No added root premise."
+}

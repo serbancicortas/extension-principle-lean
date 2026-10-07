@@ -1,0 +1,22 @@
+{
+  "packet": "P11y",
+  "scope": [
+    "P11"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.thresholdObservationConstants_properties"
+  ],
+  "source_lines": [
+    "1085-1090"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/ThresholdObservationConstants.lean": "5f1e98d9bcf0c986fd6888d57171474d5083d891f2c7d2af35b27f5ae510d8ff"
+  },
+  "boundary": "Literal scalar-only max/sqrt/min constants, positivity, amplitude-square identity and componentwise threshold bounds, chosen before any fields/cylinder."
+}

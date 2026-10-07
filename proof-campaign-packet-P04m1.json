@@ -1,0 +1,21 @@
+{
+  "packet": "P04m1",
+  "scope": [
+    "P04"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/ScalarStripMass.lean",
+  "module_sha256": "19ea2bcaeeaf32cc01b2df2dad7df18e014176a576051cb0f963b4d1287049b2",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.selectedStrip_mass_lower_bound"
+  ],
+  "source_lines": [
+    "683-692"
+  ],
+  "parent_build": "PASS parent target (13s), standard-only axiom probe via two-CPU wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS current exact hash",
+  "conditional_premises": "Final-strip theta witness is conditional and must be produced internally by width/bootstrap/maximizer arguments. Mass nonnegativity is proved from source mu positivity and actual ratio identity."
+}

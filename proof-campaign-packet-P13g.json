@@ -1,0 +1,22 @@
+{
+  "packet": "P13g",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_coordinate_inverse_strictMonoOn"
+  ],
+  "source_lines": [
+    "1261-1277"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/CylinderCoordinateInverseMonotonicity.lean": "1ef416f5514c07823593bf67a56736ab5825fc0dfd335bc67cd9695dbf4b2fac"
+  },
+  "boundary": "Both actual coordinate inverses strictly increasing on certified closed ranges, from source signs and constructed entry density."
+}

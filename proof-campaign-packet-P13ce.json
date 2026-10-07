@@ -1,0 +1,22 @@
+{
+  "packet": "P13ce",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.closedInterval_positiveKernel_abs_integral_bound"
+  ],
+  "source_lines": [
+    "1352-1373"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/ClosedIntervalPositiveKernelDomination.lean": "22a01875a46f74653c37dca6d277814ea104837033bf0ab93756652e0c0b1e09"
+  },
+  "boundary": "Generic positive-kernel absolute integral comparison; source consumers must prove all continuity, positivity and pointwise bounds. No new root premise. Focusedvariant2/probe EXIT0; standard-only axioms; final independent byte audit PASS. Whole P13 open."
+}

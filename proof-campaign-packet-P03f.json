@@ -1,0 +1,26 @@
+{
+  "packet": "P03f",
+  "scope": [
+    "P03"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/PointwiseGeometry.lean",
+  "module_sha256": "3f334210ca60afe549a58fcc8310bedc9ad92323c0a71b9688a50780c3d24bbe",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_pointwiseGeometry"
+  ],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_lines": [
+    "422-432",
+    "455-484"
+  ],
+  "parent_build": "PASS direct two-CPU compilation",
+  "axiom_check": "PASS export: propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS",
+  "assigned_writer": "orchestrator",
+  "required_corrections": [
+    "Explicit Icc constant unfolding, rewrite layout and volume integrability annotation; statement unchanged."
+  ],
+  "conditional_premises": "OriginalData/B>=0/CompleteBlueshiftBound only; shared positive constants produced before all points, interior transfer premise discharged by ray estimates, nu and terminalradius bounds proved internally."
+}

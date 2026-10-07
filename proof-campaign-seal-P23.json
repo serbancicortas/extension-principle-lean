@@ -1,0 +1,28 @@
+{
+  "node": "P23",
+  "state": "PROVED",
+  "scope": "Nonfrozen source-level graph infrastructure; no new frozen statement",
+  "provider": "ExtensionPrinciple.Proofs.initialDataExtension_proved",
+  "direct_dependencies": [
+    "S",
+    "P01"
+  ],
+  "source_lines": "1931-1945",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "graph_sha256": "30e38f8a0af52114d81ec01412fe18612ae065e0d0dc3783526c4d52e8988f2c",
+  "provider_hashes": {
+    "ExtensionPrinciple/Proofs/InitialDataExtension.lean": "6fe238a126cbe8eef1368cfded25d1cd74ee86dd5e65985774a89040a638adad",
+    "ExtensionPrinciple/Proofs/InitialDataTranslation.lean": "0e659ed7135a749e049baafe1741d203c13f28eaf8b36f335f2071ed846b84bb"
+  },
+  "build": "PASS parent direct/target two-CPU build InitialDataTranslation (8968 jobs)",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "independent_audit": {
+    "reviewer": "/root/packet_reviewer",
+    "verdict": "PASS whole-node source/binder/dependency/consumption at exact provider hashes"
+  },
+  "frozen_changes": []
+}

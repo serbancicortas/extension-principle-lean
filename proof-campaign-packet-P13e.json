@@ -1,0 +1,22 @@
+{
+  "packet": "P13e",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_weak_chart_rates"
+  ],
+  "source_lines": [
+    "1241-1258"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassWeakChartRates.lean": "b82b8def0c69dabb0bb69e31b5cc82bdde982e29d911b49387415d296027f086"
+  },
+  "boundary": "All three actual-chart weak collar bounds derived from P12 mass envelope and source ray comparisons, including entry-density certification."
+}

@@ -1,0 +1,23 @@
+{
+  "packet": "P15a",
+  "scope": [
+    "P15"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.one_add_log_cube_div_scale_tendsto_zero",
+    "ExtensionPrinciple.Proofs.exists_large_logarithmic_scale"
+  ],
+  "source_lines": [
+    "1505-1519"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/LogarithmicScaleComparison.lean": "eb07735dd06396560a8ad95a9807e043dd26afaf797a3f8534e97e429ba8e8ea"
+  },
+  "boundary": "Cubic logarithmic profile tends to zero and admits arbitrarily large prescribed-cutoff scales below any positive target; ordinary scalar proof, no cylinder estimate assumed."
+}

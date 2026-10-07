@@ -1,0 +1,22 @@
+{
+  "packet": "P10w",
+  "scope": [
+    "P10"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_stopped_chart_radial_positive_part"
+  ],
+  "source_lines": [
+    "1134-1140"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SidewaysChartRadialComparison.lean": "691e9e6e29335d077982300518ff1a73ae9205c39b9c322a0044f9667240ce52"
+  },
+  "boundary": "Actual radial positive-part comparison internally derived from conditional source positivity, the outgoing wave integral and positive chart rate; local forcing still requires P11 discharge."
+}

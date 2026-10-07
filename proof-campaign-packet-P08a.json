@@ -1,0 +1,22 @@
+{
+  "packet": "P08a",
+  "scope": [
+    "P08"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/BoundaryMassDerivative.lean",
+  "module_sha256": "2b3dcf6e11694a405c7d7e540da7d7c66009a39dc157d4edbc6513b633549faf",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_boundaryMass_hasDerivWithinAt"
+  ],
+  "source_lines": [
+    "241-272",
+    "897-929"
+  ],
+  "parent_build": "PASS focused CPU2 build and expanded probes",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final hash",
+  "conditional_premises": "Only source solution, certified actual cylinder and interval membership; no new root premise."
+}

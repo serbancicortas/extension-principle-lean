@@ -1,0 +1,22 @@
+{
+  "packet": "P07o",
+  "scope": [
+    "P07"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/ClosedCoordinateInverse.lean",
+  "module_sha256": "65d70469c9c126d5b2a7a269c6e932d07bab50325dfa74d3a194bef565518290",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.closedIntervalCoordinateInverse_properties",
+    "ExtensionPrinciple.Proofs.closedIntervalCoordinateInverse_continuousOn"
+  ],
+  "source_lines": [
+    "824-850"
+  ],
+  "parent_build": "PASS fresh focused compilation and expanded axiom probe via two-CPU wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final hash",
+  "conditional_premises": "Generic coordinate calculus conditions must be produced internally; cylinder containment requires only actual source+certified cylinder. No root premise or full-node closure."
+}

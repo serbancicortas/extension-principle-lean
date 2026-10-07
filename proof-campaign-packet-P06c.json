@@ -1,0 +1,21 @@
+{
+  "packet": "P06c",
+  "scope": [
+    "P06"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/WeightedAlphaRayIntegral.lean",
+  "module_sha256": "42c0f7239bd397a40fa60f1f787a541072d72964a00dff4cd4f85c15b9c9a3fe",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_lapseWeightedAlpha_ray_integral"
+  ],
+  "source_lines": [
+    "729-759"
+  ],
+  "parent_build": "PASS focusedtwoCPUbuild and expandedprobe",
+  "axiom_check": "PASS standardonly",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exactfinalhash",
+  "conditional_premises": "BV52 explicit in rayintegral. Forcing conditional on producedP03/P05 bounds; uniformconsumer will discharge them."
+}

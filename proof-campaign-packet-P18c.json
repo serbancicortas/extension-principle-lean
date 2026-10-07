@@ -1,0 +1,22 @@
+{
+  "packet": "P18c",
+  "scope": [
+    "P18"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_terminal_blueshift_integrable"
+  ],
+  "source_lines": [
+    "1722-1727"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/TerminalConeIntegrability.lean": "b35a12e70b2fed88f8da6fb4f6abf568a4fa892c9ba1c3e2ac7533edddf54e83"
+  },
+  "boundary": "Finite terminal blueshift integral from proved P03 bound and source regularity; independent final-byte review PASS."
+}

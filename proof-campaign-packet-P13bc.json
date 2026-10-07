@@ -1,0 +1,22 @@
+{
+  "packet": "P13bc",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_boundaryCoefficient_increment"
+  ],
+  "source_lines": [
+    "1335-1336"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallObservationChargeIncrement.lean": "eaef813454ff7359aecc6f60afe85b9d0990c8c6597db3d5b51f0d8f2ea5f1c5"
+  },
+  "boundary": "Actual charge increment from internally produced continuous derivative and P12 square budget; FTC CS sqrt estimate with exact source constant order. No new root estimate premise."
+}

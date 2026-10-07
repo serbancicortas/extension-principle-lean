@@ -1,0 +1,22 @@
+{
+  "packet": "P18i",
+  "scope": [
+    "P18"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_terminal_annular_integral_lower"
+  ],
+  "source_lines": [
+    "1728-1741"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/TerminalAnnulusLower.lean": "4b5e4d0f3cd690c4204e9704cd33b0f1a1d6f340a5b3bdd599e8d9a241027e54"
+  },
+  "boundary": "Actual source annular integral bounds terminal mass/radius, all density and FTC estimates discharged; independent final review PASS."
+}

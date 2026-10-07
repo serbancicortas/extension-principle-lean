@@ -1,0 +1,22 @@
+{
+  "packet": "P12j",
+  "scope": [
+    "P12"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.continuousOn_closed_interval_primitive_hasDerivWithinAt"
+  ],
+  "source_lines": [
+    "1214-1233"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/ClosedIntervalPrimitiveDerivative.lean": "ad30d83f0b2a6a8af717e5f607338cae327ae30915c58ffb0d45e201c351c595"
+  },
+  "boundary": "Endpoint-safe literal interval primitive derivative using concrete internally constructed clamped continuous extension, no extension assumption."
+}

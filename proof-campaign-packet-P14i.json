@@ -1,0 +1,26 @@
+{
+  "packet": "P14i",
+  "scope": [
+    "P14"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.smallMassAnnulusNoiseConstant",
+    "ExtensionPrinciple.Proofs.smallMassAnnulusChargeConstant",
+    "ExtensionPrinciple.Proofs.smallMassAnnulusNoiseConstant_pos",
+    "ExtensionPrinciple.Proofs.smallMassAnnulusChargeConstant_pos",
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_annulus_charge_bound"
+  ],
+  "source_lines": [
+    "1388-1400"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassChargeBound.lean": "67371702bf4f344ba819bc710e17c579e311e2f8d2eb7b706bc87bdebd00c32f"
+  },
+  "boundary": "Jointsourceannularmasscoercivityanduniformchargeprovedinternally. Exactactualnoiseintegrals preserved;3acceptedenergyboundsyieldCnoiseonlybyinequality. Constants\u03baKonly, E>=0 andE<=M producedinside; temporary64M<=Llatebranchmustlaterdischarge. Luna4variantcap; Solonlysqrtannotationrepairfirstfocused/direct/full5exportand2definitionbody/5axiomqueriesEXIT0. Frozen+acceptedguards and finalfreshbyteindependentsourceauditPASS; wholeP14open."
+}

@@ -1,0 +1,22 @@
+{
+  "packet": "P21i",
+  "scope": [
+    "P21"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusEnvelope_exterior_smallness"
+  ],
+  "source_lines": [
+    "1854-1858"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/RadiusEnvelopeExterior.lean": "8cfb889f0385f986f058f64aa4e4aab6b46de8ea9eee8aecea607d8a6b59530e"
+  },
+  "boundary": "Exterior mu\u2264epsilon includes equality radius; late-cone bound internally excludes terminal bad point and radial persistence contradicts certified supremum; independent final review PASS."
+}

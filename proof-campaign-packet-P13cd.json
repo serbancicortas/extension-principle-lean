@@ -1,0 +1,22 @@
+{
+  "packet": "P13cd",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_incoming_weighted_kernel_bound"
+  ],
+  "source_lines": [
+    "1352-1366"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingWeightedKernel.lean": "d77fadbc0455c35e3126b7b57186d82e9e6634f1e2fe3c82e01708f0654d423f"
+  },
+  "boundary": "Exact actual source weighted incoming kernel tails. Split private source and clean-context helpers discharge every premise internally, public statement unchanged. Failed root attempts preserved; successful stronger split focused/profile/probe EXIT0, tactic53.3s to0.350s. Final independent freshbyteaudit PASS, standard axioms only. Whole P13 open."
+}

@@ -1,0 +1,22 @@
+{
+  "packet": "P10e",
+  "scope": [
+    "P10"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_sideways_region_geometry"
+  ],
+  "source_lines": [
+    "1119-1129"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SidewaysSourceRegion.lean": "02a920307615fba1acbec4dfed9e77f7fbae676d49f0b6a1bef6188e601733f5"
+  },
+  "boundary": "Actual stopped sideways region off-axis/source/cylinder containment and radius bounds derived from proved incoming/outgoing monotonicity and actual boundary level."
+}

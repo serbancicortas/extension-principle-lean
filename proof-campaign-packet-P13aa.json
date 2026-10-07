@@ -1,0 +1,22 @@
+{
+  "packet": "P13aa",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.closedRegion_sidewaysVolterraOperator_congr"
+  ],
+  "source_lines": [
+    "1261-1305"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/ClosedRegionVolterraCongruence.lean": "38a87130c45d3e66042b4a66fb6f71bf755d2a26b4a81e10c96e571ed66bc1e7"
+  },
+  "boundary": "Literal integrand agreement on certified nested source points transports exactly through both integrals; no off-region equality or integrability assumption."
+}

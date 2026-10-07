@@ -1,0 +1,22 @@
+{
+  "packet": "P14h",
+  "scope": [
+    "P14"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_annulus_boundary_energy"
+  ],
+  "source_lines": [
+    "1388-1392"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassAnnulusBoundaryEnergy.lean": "0908e8414d4bc1911a3270d862d55c3af95e6112645c7290372f0d6a053cbce0"
+  },
+  "boundary": "Actual boundary derivative radial noise energy<=2E; exactsameglobalinverse transported viaacceptedsubintervalcalculus. Entireclosedrowderivative/nonzero supplied; beta certifiedtimeinterval andactualratehalf bound derivedinside. Focusedvariant2/direct/fullactualownexportaxiomsEXIT0, frozen+acceptedguards and independentfinalfreshbyte sourceauditPASS. Temporarysize/late cylinderbranch only; wholeP14 open."
+}

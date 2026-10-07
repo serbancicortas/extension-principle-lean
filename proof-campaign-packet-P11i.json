@@ -1,0 +1,25 @@
+{
+  "packet": "P11i",
+  "scope": [
+    "P11"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.translatedCylinder_roundtrip",
+    "ExtensionPrinciple.Proofs.rayGeometry_translatedCylinder",
+    "ExtensionPrinciple.Proofs.radiusCylinder_from_original_normalization"
+  ],
+  "source_lines": [
+    "801-850",
+    "859-891"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/CylinderGeometryTranslation.lean": "cd1b2c60c4c5bf657ec247f628d1b7425f7fcf8e09f4e71c80120200649fd5c3"
+  },
+  "boundary": "Complete incoming ray comparison and arrival duration budget transport with the same constants, plus inverse cylinder validity. No new source estimate or weakened ray geometry."
+}

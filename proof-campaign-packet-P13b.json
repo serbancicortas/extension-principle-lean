@@ -1,0 +1,22 @@
+{
+  "packet": "P13b",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_normalizedLapse_bound"
+  ],
+  "source_lines": [
+    "1241-1258"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassOutgoingLapse.lean": "0ebca4dfb2d8c088ea638cc5cc5b1be6ca262d21568f5b2c39589a9854b1eda4"
+  },
+  "boundary": "Actual outgoing weak-collar lapse comparison from P12 mass envelope and explicit source focusing/radius laws on internally certified full radial segment."
+}

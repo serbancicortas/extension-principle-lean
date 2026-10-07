@@ -1,0 +1,21 @@
+{
+  "packet": "P04d",
+  "scope": [
+    "P04"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/RayLapseVCalculus.lean",
+  "module_sha256": "e2dd2ebebbf873ad08e136f3a90c3195c810ec88f8329e8444fa02ef8781cbb5",
+  "exports": [
+    "ExtensionPrinciple.Proofs.log_negNu_vLaw_on_domain",
+    "ExtensionPrinciple.Proofs.log_radius_vLaw_on_domain"
+  ],
+  "source_lines": [
+    "535-552"
+  ],
+  "parent_build": "PASS direct and target via two-CPU wrapper",
+  "axiom_check": "PASS propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS final hash",
+  "conditional_premises": "Only explicit SourceSolution primitive equations and actual off-axis membership."
+}

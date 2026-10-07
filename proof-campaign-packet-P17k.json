@@ -1,0 +1,23 @@
+{
+  "packet": "P17k",
+  "scope": [
+    "P17"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.intrinsic_work_weighted_young",
+    "ExtensionPrinciple.Proofs.intrinsic_energy_recurrence_arithmetic"
+  ],
+  "source_lines": [
+    "1645-1661"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/IntrinsicRecurrenceArithmetic.lean": "dee6e941156b92e0312be0796fd55b2fe630d3b2edf864915ad39c40c60b6014"
+  },
+  "boundary": "Exact weighted Young and recurrence arithmetic; numerical balance/observation/work conditions discharged by accepted source producers, not root hypotheses; q and C paper coefficients preserved."
+}

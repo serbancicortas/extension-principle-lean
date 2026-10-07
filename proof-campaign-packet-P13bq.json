@@ -1,0 +1,25 @@
+{
+  "packet": "P13bq",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.smallMassVolterraWeight",
+    "ExtensionPrinciple.Proofs.smallMassVolterraWeight_apply",
+    "ExtensionPrinciple.Proofs.smallMassWeightedVolterraContinuousMap_weight_conjugacy"
+  ],
+  "source_lines": [
+    "1284-1305",
+    "1337-1340"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassVolterraWeightConjugacy.lean": "a0facd4dccf341e0fc7fc1b1c3310e7f74e4ea6684bb4cef6a9d18963b0af507"
+  },
+  "boundary": "Literal source-region continuous test weight and exact weighted operator conjugacy. Power cancellation and extension agreement proved only at actual positive-radius integration points; no weighted estimate assumed."
+}

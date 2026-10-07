@@ -1,0 +1,22 @@
+{
+  "packet": "P07f",
+  "scope": [
+    "P07"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/BoundaryInverseDerivative.lean",
+  "module_sha256": "ecdb543539e45f8a399681112e3621f936580a19979dcd9652003c6ebf59cc8e",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_boundaryInverse_hasDerivAt_interior",
+    "ExtensionPrinciple.Proofs.radiusCylinder_incomingTime_hasDerivAt_interior"
+  ],
+  "source_lines": [
+    "824-850"
+  ],
+  "parent_build": "PASS parent fresh direct/target and expanded standard-only axiom probe via two-CPU wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS current exact hash",
+  "conditional_premises": "Only source and certified cylinder. Actual inverse derivative/endpoint bridge internal; incoming time C2 from source lambda C1."
+}

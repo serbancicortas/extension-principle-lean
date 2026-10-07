@@ -1,0 +1,22 @@
+{
+  "packet": "P08c",
+  "scope": [
+    "P08"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/BoundaryLogEnergyDerivative.lean",
+  "module_sha256": "621364f946ccba5da2981a3bdd4555fdd7c56f4976dd514873b3069ee6971e48",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_boundaryLogEnergy_hasDerivWithinAt"
+  ],
+  "source_lines": [
+    "250-262",
+    "925-931"
+  ],
+  "parent_build": "PASS focused CPU2 build and expanded probes",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final hash",
+  "conditional_premises": "Only source solution, certified actual cylinder and interval membership; no new root premise."
+}

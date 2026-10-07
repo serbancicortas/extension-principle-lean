@@ -1,0 +1,21 @@
+{
+  "packet": "P07s",
+  "scope": [
+    "P07"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/CoordinateDerivativeTransport.lean",
+  "module_sha256": "80951ebeb893a82eb2db81198c3a021e27693745822e6c68acf764ab10cb84e6",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.coordinate_inverse_derivative_transport"
+  ],
+  "source_lines": [
+    "831-844"
+  ],
+  "parent_build": "PASS focused target + expanded axiom probe, CPU2 wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final hash",
+  "conditional_premises": "Generic calculus premises for internal discharge; no new root premise or source solution claim."
+}

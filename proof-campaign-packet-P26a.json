@@ -1,0 +1,22 @@
+{
+  "packet": "P26a",
+  "scope": [
+    "P26"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.normalized_closedTriangle_restrict"
+  ],
+  "source_lines": [
+    "1946-1963"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/monotonicity_writer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/NormalizedSolutionRestriction.lean": "53831847c17508a602bc1625a015e962e028cacc1ddab315722b6a28a451c38d"
+  },
+  "boundary": "Generic normalized closed-triangle restriction and same initial alpha trace; actual source carriers, finite BV bound witnesses, gauge and conformal compatibility retained, including zero width; no new estimate premise."
+}

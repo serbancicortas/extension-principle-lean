@@ -1,0 +1,23 @@
+{
+  "packet": "08a",
+  "scope": [
+    "P01"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/InitialDataCalculus.lean",
+  "module_sha256": "77ea13d6ebc96485536377ff719df141c9251e2b57c4a0e780cac6c1105868b8",
+  "exports": [
+    "ExtensionPrinciple.Proofs.initial_weightedAlphaDerivative_formula",
+    "ExtensionPrinciple.Proofs.initial_weightedAlphaDerivative_bound"
+  ],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_lines": [
+    "58-117",
+    "332-365"
+  ],
+  "parent_build": "PASS direct two-CPU compilation",
+  "axiom_check": "PASS two exports: propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS",
+  "required_corrections": []
+}

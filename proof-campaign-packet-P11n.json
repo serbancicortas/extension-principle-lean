@@ -1,0 +1,23 @@
+{
+  "packet": "P11n",
+  "scope": [
+    "P11"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_boundaryFlux_chart"
+  ],
+  "source_lines": [
+    "897-929",
+    "1086-1103"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/ThresholdBoundaryFluxChart.lean": "b92caa630ccf312dbedb5551cfb5f9599156df12dfdbac2c00dbdcd4c4285558"
+  },
+  "boundary": "Actual source incoming/outgoing chart flux continuity and full integral identities proved by positive-speed coordinate substitution, with no assumed energy estimate."
+}

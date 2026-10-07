@@ -1,0 +1,22 @@
+{
+  "packet": "P21aa",
+  "scope": [
+    "P21"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_longCylinder_conclusion"
+  ],
+  "source_lines": [
+    "1888-1915"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/LongCylinder.lean": "6ca876bd6919780014d7a8705f01543e53fdca9db17883a7072d563c0440bd80"
+  },
+  "boundary": "Exact joint LongCylinderConclusion: ONE n/vb/times/C supplies exterior bound, actual duration budget and actual late high-mass witness; conditional producers discharged internally."
+}

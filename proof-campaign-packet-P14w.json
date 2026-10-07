@@ -1,0 +1,22 @@
+{
+  "packet": "P14w",
+  "scope": [
+    "P14"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.intervalIntegral_outer_leading_profile_sq_le"
+  ],
+  "source_lines": [
+    "1421-1430"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS independent review bound to the recorded final module bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/OuterLeadingProfileEnergy.lean": "4cd095977960fd0fa358007374402e3cf31b50ed843b6efdbdfd026e4dd00b66"
+  },
+  "boundary": "Ordinary actual inverse-radius profile integration for any real coefficient; positive annulus supplies the primitive and nonnegative discarded outer tail. No source estimate assumed."
+}

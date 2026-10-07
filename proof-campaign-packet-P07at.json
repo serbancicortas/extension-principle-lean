@@ -1,0 +1,23 @@
+{
+  "packet": "P07at",
+  "scope": [
+    "P07"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/CylinderChartDomain.lean",
+  "module_sha256": "3ac030981edc4bed3408bc3f19e40d779c93a930913d4a8f1808aa0681619190",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_chartPoints_iff_axis_le_incoming_le_boundary",
+    "ExtensionPrinciple.Proofs.radiusCylinder_chartAxis_timeSlice"
+  ],
+  "source_lines": [
+    "824-850",
+    "1199-1211"
+  ],
+  "parent_build": "PASS focusedcompilation/expanded standard-onlyaxioms CPU2wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exactfinalhash",
+  "conditional_premises": "Source and cylinder typing only. Actual inverse carriers, positive-width slice and domain reconstruction are proved internally."
+}

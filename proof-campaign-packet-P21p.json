@@ -1,0 +1,22 @@
+{
+  "packet": "P21p",
+  "scope": [
+    "P21"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_dyadicCrossing_tendsto_zero"
+  ],
+  "source_lines": [
+    "1863-1870"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/DyadicCrossingLimit.lean": "51dc0d39fed8cb63bec1ec2d8ee6a2231a746934ede8c53e5eb9fbaafca24cb9"
+  },
+  "boundary": "Actual literal dyadic crossings approach zero from below; positivity and attained bounds supplied by accepted source producers."
+}

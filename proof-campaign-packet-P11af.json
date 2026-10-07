@@ -1,0 +1,22 @@
+{
+  "packet": "P11af",
+  "scope": [
+    "P11"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.thresholdBoundaryObservation_proved"
+  ],
+  "source_lines": [
+    "1030-1150"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/ThresholdObservation.lean": "67ab85fe6e108e296b4c9e1e1ff5d9a2e118057bfb7434af01fee7254fd9367e"
+  },
+  "boundary": "Exact frozen P11 closure; all local estimates internally discharged. Independent whole-node final-byte audit PASS."
+}

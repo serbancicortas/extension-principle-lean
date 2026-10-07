@@ -1,0 +1,23 @@
+{
+  "packet": "P04a2",
+  "scope": [
+    "P04"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/SelectedRayEnergy.lean",
+  "module_sha256": "c5b3a4828bbee6009164406e8a643ec5f1ec0c7950911894516c82d72790c905",
+  "exports": [
+    "ExtensionPrinciple.Proofs.selectedRay_energy_integral_identity",
+    "ExtensionPrinciple.Proofs.selectedRay_energy_integral_bound"
+  ],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_lines": [
+    "555-565"
+  ],
+  "parent_build": "PASS direct two-CPU compilation",
+  "axiom_check": "PASS both exports: propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS",
+  "assigned_writer": "orchestrator",
+  "conditional_premises": "Integrated identity takes source and actual segment geometry only. Quantitative bound consumes produced GeometryWitness, discharging terminal integral certificate. No energy estimate is a source/root premise."
+}

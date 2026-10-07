@@ -1,0 +1,26 @@
+{
+  "packet": "P03c",
+  "scope": [
+    "P03"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/GeometryRayBounds.lean",
+  "module_sha256": "c9553c69975bfc0467a9eab93f9d2baf08410752a88763fbeacec3a2694512a1",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_ray_lapse_exponential_bounds",
+    "ExtensionPrinciple.Proofs.source_ray_oneMinusMu_exponential_lower_bound"
+  ],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_lines": [
+    "456-463"
+  ],
+  "parent_build": "PASS direct two-CPU compilation",
+  "axiom_check": "PASS both exports including private proof closure: propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS final hash",
+  "assigned_writer": "/root/monotonicity_writer (GPT-6 Luna high)",
+  "required_corrections": [
+    "Corrected draft log continuity to 1-mu, denominator indentation and RHS equality scope; then algebra/FTC elaboration repairs. Final binders/conclusions unchanged."
+  ],
+  "conditional_premises": "Source/CompleteBlueshiftBound only; logarithmic integration and nonnegative zeta term discharged internally; same B."
+}

@@ -1,0 +1,24 @@
+{
+  "packet": "P03a",
+  "scope": [
+    "P03"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/GeometryRayCalculus.lean",
+  "module_sha256": "ea192de80d6c1c8d64d5b106ecf243a347b91c1c675089326fb7c98cc12b3233",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_logLambda_uLaw_on_domain",
+    "ExtensionPrinciple.Proofs.source_logLambda_ray_integral",
+    "ExtensionPrinciple.Proofs.source_blueshift_subsegment_integral_bound"
+  ],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_lines": [
+    "397-463"
+  ],
+  "parent_build": "PASS direct two-CPU compilation",
+  "axiom_check": "PASS three exports: propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS",
+  "assigned_writer": "/root/monotonicity_writer (GPT-6 Luna high)",
+  "conditional_premises": "Explicit Source/CompleteBlueshiftBound; segment support, continuity, integrability and sign produced internally."
+}

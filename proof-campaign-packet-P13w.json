@@ -1,0 +1,23 @@
+{
+  "packet": "P13w",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.closedRegionContinuousExtension_restrict_eq",
+    "ExtensionPrinciple.Proofs.closedRegionContinuousExtension_apply_eq"
+  ],
+  "source_lines": [
+    "1284-1305"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/ClosedRegionContinuousExtension.lean": "7fabbdb0ccdbac91f822a0fc58193656c386c1f56a1614d9fa625421e6f5f4a2"
+  },
+  "boundary": "Concrete chosen extension from proved Tietze existence with restriction and point agreement proved; ordinary continuous test functions only, no extension of source fields."
+}

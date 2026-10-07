@@ -1,0 +1,9 @@
+# P25 source / BV input audit
+
+PASS, independent reviewer `/root/packet_reviewer`, final provider `Proofs/BVContinuationInput.lean` SHA-256 `f0fd18f73dd4c8b57ac3318b6def1fd310c3ae7ad638a9734b85b0c60ad22e01`. Sole source: latest TeX1924–1957. Dependencies S, E51, R-decay, P23, P24.
+
+The scalar bridge has typing ui,F, standing ui<0, and the proved MuDecay predecessor. It chooses a normalized midpoint strictly between a-ui>=0 and vstar=-ui, so even the original cutoff a=ui gives a positive translated cutoff. Every queried normalized point maps into the actual original punctured triangle and the accepted mu translation identity transports the exact epsilon bound.
+
+The BV application has standing OriginalData, proved MuDecay predecessor, and explicit imported BVContinuation51. P23/P24 produce the complete half-line C1 alpha datum, its original punctured trace, and every smaller normalized closed solution with that same datum. The bridge supplies precisely PastTriangleSmallness. The supplied BV51 is applied, never proved, to return G on closedTriangle0w1 with vstar<w1 and the same datum. The output also retains the original smaller-solution / alpha pair, so later uniqueness cannot silently rechoose a different cutoff datum. EXCESS0; no original uniform bound, source estimate or imported result is assumed beyond these exact input boundaries.
+
+Both exports compiled focused/direct and in explicit annotated pp.all probes with proof bodies and axiom checks, actual exits0, stable final bytes, standard propext/Classical.choice/Quot.sound only. Root inspected actual evidence. No frozen edit, global axiom, placeholder or external operation. Independent final-byte source and consumption audit found no defect. P26 still must apply BV31, prove regular-boundary continuity, restrict strictly inside the larger extension and translate back.

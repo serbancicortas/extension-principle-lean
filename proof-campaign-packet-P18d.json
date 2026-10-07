@@ -1,0 +1,22 @@
+{
+  "packet": "P18d",
+  "scope": [
+    "P18"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.integrable_restrict_shrinking_interval_tendsto_zero"
+  ],
+  "source_lines": [
+    "1727-1741"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/ShrinkingIntervalIntegral.lean": "45464ef13be6a0faeb431eccdbf60069758df6cfe761383700bb908f2309e9a2"
+  },
+  "boundary": "Absolute continuity of finite integral on shrinking restricted intervals; source/producer boundary independently audited."
+}

@@ -1,0 +1,23 @@
+{
+  "packet": "P07al",
+  "scope": [
+    "P07"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/BoundaryObservationDerivatives.lean",
+  "module_sha256": "e90b251d87409f35788b336d5b143f30561b1c25eba4c9f839eb853e230757bc",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radial_shiftedScalar_identity",
+    "ExtensionPrinciple.Proofs.radiusCylinder_chartShiftedBoundary_hasDerivWithinAt"
+  ],
+  "source_lines": [
+    "58-117",
+    "801-850"
+  ],
+  "parent_build": "PASS focusedcompilation/expanded standard-onlyaxioms CPU2wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exactfinalhash",
+  "conditional_premises": "Actual source and cylinder typing only; all derivatives and domain restriction/translation produced internally."
+}

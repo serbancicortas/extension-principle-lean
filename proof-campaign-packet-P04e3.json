@@ -1,0 +1,21 @@
+{
+  "packet": "P04e3",
+  "scope": [
+    "P04"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/WeightedScalarIntegral.lean",
+  "module_sha256": "d9ce40db0c77efbc55ac8a09c2c9a6a3633e35334c74ecdb0838cc2e8d36f9c4",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.selectedRay_weighted_scalar_integral_bound"
+  ],
+  "source_lines": [
+    "638-649"
+  ],
+  "parent_build": "PASS independent direct compile; worker narrow target build PASS",
+  "axiom_check": "PASS parent probe: propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS final hash",
+  "conditional_premises": "Source/CompleteBlueshiftBound/GeometryWitness supplied by proved P03 and actual segment labels; weighted estimate proved internally via elementary CS/Young square."
+}

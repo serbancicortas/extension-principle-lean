@@ -1,0 +1,22 @@
+{
+  "packet": "P18e",
+  "scope": [
+    "P18"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.interval_annular_density_lower_bound"
+  ],
+  "source_lines": [
+    "1728-1741"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/TerminalAnnulusAlgebra.lean": "f39763a095699859a1bf9c3239beb7f1711de2a902ade36aed392cc75d619804"
+  },
+  "boundary": "Generic reciprocal-radius annulus lower bound, supplied by internal source producers; independent final-byte review PASS."
+}

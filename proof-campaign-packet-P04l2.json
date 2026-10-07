@@ -1,0 +1,22 @@
+{
+  "packet": "P04l2",
+  "scope": [
+    "P04"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/ScalarRectangleGeometry.lean",
+  "module_sha256": "3b540cf6f212346b72771af932dbda9772523120a6df756384766de03f6dafce",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.selectedRectangle_offAxis_geometry"
+  ],
+  "source_lines": [
+    "575-588",
+    "665-677"
+  ],
+  "parent_build": "PASS parent target (12s) and standard-only axiom probe via two-CPU wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS current exact hash",
+  "conditional_premises": "Width condition chosen internally; entire actual off-axis rectangle and half-radius geometry are proved without assuming initial label admissibility."
+}

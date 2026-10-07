@@ -1,0 +1,22 @@
+{
+  "packet": "P12a",
+  "scope": [
+    "P12"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_initial_scalar"
+  ],
+  "source_lines": [
+    "1165-1189"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallObservationInitialScalar.lean": "648c1811113fad051a2d49097a806a1fa5096efde868f460ba1f1328c3bd4fb1"
+  },
+  "boundary": "Small observation yields the strict initial scalar square bound by the internally proved positive-kernel contradiction; no extra estimate premise or BV proof."
+}

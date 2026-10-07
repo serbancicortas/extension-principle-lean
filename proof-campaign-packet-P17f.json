@@ -1,0 +1,23 @@
+{
+  "packet": "P17f",
+  "scope": [
+    "P17"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_subinterval"
+  ],
+  "source_lines": [
+    "801-818",
+    "1589-1661"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/monotonicity_writer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/CylinderSubinterval.lean": "4b224c4697b5c1eaaf95b3e06953707d04bb9d8707c8d3e616b02f38759a472d"
+  },
+  "boundary": "Concrete strict subinterval cylinder with inherited certification/geometry and literal trace, duration, observation, energy and actual variation identities; no analytic premise."
+}

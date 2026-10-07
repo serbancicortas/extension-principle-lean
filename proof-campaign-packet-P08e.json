@@ -1,0 +1,21 @@
+{
+  "packet": "P08e",
+  "scope": [
+    "P08"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/IntrinsicBoundaryEnergyDerivative.lean",
+  "module_sha256": "0c03600c63bf56a96779f69e419d59f2f612683621599fe972b9ada0cf1b70d0",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_intrinsicBoundaryEnergy_hasDerivWithinAt"
+  ],
+  "source_lines": [
+    "223-272"
+  ],
+  "parent_build": "PASS integrated BoundaryEnergy build and expanded10exportprobe CPU2",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exactfinalhashwholecoverage",
+  "conditional_premises": "Only actual source/cylinder/subinterval data. All trace regularity, derivative, continuity and integrability premises are internally produced."
+}

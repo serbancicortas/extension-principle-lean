@@ -1,0 +1,82 @@
+{
+  "backup_status": "PREPARED_AND_VERIFIED",
+  "verified_at_utc": "2026-10-07T11:45:55.194165+00:00",
+  "repository": "https://github.com/serbancicortas/extension-principle-lean",
+  "repository_private": true,
+  "branch": "main",
+  "remote_base_commit": "78c4566a2aae7bbe8eb2ae5514df51a64bceccfb",
+  "completion_record_sha256": "214d7d54a3be34f93c7383f6bf76713f21c80a29786e33c4c34c1022037ea5d7",
+  "source_tex_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_pdf_sha256": "a4851446e976379a3fbbe12695836872225263b83120e571c23e349feb1081da",
+  "root_manifest_sha256": "f7bbe9ed4a39787acedfcdfeb6975019cf52fe1a9506397ef61d7fbb95700d9f",
+  "keystone_manifest_sha256": "7f2afeedd1f5b2fc0a4d75919079a6a66864bb38130fd2e1b7d512f8d84d347a",
+  "provider_hash_ledger_sha256": "56cedd01c1e2c29c3d59155a802435a9cb24e72fdc4aaf41ab0f5548dadf1d17",
+  "integrity_script_sha256": "f3646ccb288b22166d92f9b7bc3c1f1eb385e4d229d22ce4bfd6c3dcfbc899d8",
+  "verification_script_sha256": "0405d8440814eaf71d9c761d2c6919bcc348a0eb44ec4ef66141404e0e03b1c6",
+  "verification": {
+    "status": "PASS",
+    "built_provider_modules": 513,
+    "exact_frozen_targets": 10,
+    "axiom_closures": {
+      "ExtensionPrinciple.Proofs.uniformGeometry_proved": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ExtensionPrinciple.Proofs.uniformScalarBounds_proved": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ExtensionPrinciple.Proofs.radialDerivativeAndInterpolation_proved": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ExtensionPrinciple.Proofs.thresholdBoundaryObservation_proved": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ExtensionPrinciple.Proofs.uniformMassObservation_proved": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ExtensionPrinciple.Proofs.intrinsicStabilization_proved": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ExtensionPrinciple.Proofs.terminalConeMassDecay_proved": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ExtensionPrinciple.Proofs.longCylinderSelection_proved": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ExtensionPrinciple.Proofs.uniformly_bounded_blueshift_implies_mu_decay_proved": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ExtensionPrinciple.Proofs.uniformly_bounded_blueshift_and_continuation_proved": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "build_exit": 0,
+    "lean_exit": 0,
+    "parallelism": 2,
+    "probe_sha256": "76d262b91cd5045ed7e9c16baad6901a2e8950f8d0c13b8d6e96e1233f85d4e6",
+    "axiom_output_sha256": "b675be8272c2e8287c087725bd4862b2a5acdffb7cb131f77701f2ced7d5c60b"
+  },
+  "bv_boundary": "BV(4.10a), BV(5.2), BV5.1 and BV3.1 are explicit theorem hypotheses; no proof of these results or global project axioms. Primitive imported laws also remain explicit.",
+  "excluded": "Build outputs, caches, scratch data, credentials, temporary probes, transient logs, raw review artifacts and review archives. Concise final hash-bound audit certificates are retained.",
+  "verification_command": "python3 scripts/verify_campaign.py",
+  "two_cpu_build_command": "bash scripts/lake.sh build ExtensionPrinciple <all 513 accepted provider module targets>"
+}

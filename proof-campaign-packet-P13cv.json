@@ -1,0 +1,22 @@
+{
+  "packet": "P13cv",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_incoming_radial_decomposition"
+  ],
+  "source_lines": [
+    "1342-1366"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingRadialDecomposition.lean": "0b1506c810897d5d48cc7ca9db45b58f2af7f6951ee90fad2409c1496bba5e11"
+  },
+  "boundary": "Joint actual scalar/W radial within-derivatives on same certified radius-image, physical alphaRatio-c and theta/lambda identities, and K-only incoming radial error bound. Original T integral plus diagonal law identifies scalar numerator internally; all accepted derivative/physical/error producers consumed. Focused/expanded own-export checks EXIT0, standard axioms only, independent finalfreshbyte source/proof audit PASS. Whole P13 pending outgoing constant/derivative assembly."
+}

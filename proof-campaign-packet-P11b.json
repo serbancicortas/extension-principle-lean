@@ -1,0 +1,22 @@
+{
+  "packet": "P11b",
+  "scope": [
+    "P11"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.interval_observation_component_budget"
+  ],
+  "source_lines": [
+    "1120-1123"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/ThresholdObservationEnergyBudget.lean": "e896bde246f56e64c69cd1b4eaff75e385b74a84c0dc1cb91a8c40e8ecbad551"
+  },
+  "boundary": "Joint component budget is proved by interval additivity and nonnegative unused square integrals; source observation equality is to be supplied by the actual consumer."
+}

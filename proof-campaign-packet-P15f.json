@@ -1,0 +1,24 @@
+{
+  "packet": "P15f",
+  "scope": [
+    "P15"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_smallMass_nested_boundary_duration_bounds"
+  ],
+  "source_lines": [
+    "1376-1380",
+    "1460-1475",
+    "1497-1503"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/monotonicity_writer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassNestedDurationBounds.lean": "fea52bf37e7794640881ec7d861bbf695b811ef53b0e3380495a02e6a20984c3"
+  },
+  "boundary": "Actual late small-observation nested duration lies between half and full outer-clock span; source weak lapse and C0 density produced internally and exact accepted duration transport consumed."
+}

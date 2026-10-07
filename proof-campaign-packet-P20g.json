@@ -1,0 +1,23 @@
+{
+  "packet": "P20g",
+  "scope": [
+    "P20"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_endpoint_energy_decay"
+  ],
+  "source_lines": [
+    "1716-1718",
+    "1795-1819"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/monotonicity_writer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/CylinderDecay.lean": "b17501498fa2923220e219290997595daac2971f64d10fcdc61a42fd6f28ea52"
+  },
+  "boundary": "Whole P20 independently audited: uniform initial energy, finite recurrence and same-constant partial estimate, actual floor partition, epsilon-before-index selection, final zero/short remainder; exterior and Fits budget are selector-produced conditional inputs, never root premises."
+}

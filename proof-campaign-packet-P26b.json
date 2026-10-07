@@ -1,0 +1,23 @@
+{
+  "packet": "P26b",
+  "scope": [
+    "P26"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.normalizedC1Solution_translated"
+  ],
+  "source_lines": [
+    "1941-1945",
+    "1962-1963"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/NormalizedSolutionTranslation.lean": "ce9793b1cac1c3f6174fade8ccf3b1c48605923d3a28988ec2c512f402c62b7c"
+  },
+  "boundary": "Generic normalized solution translation carries finite BV bounds, actual source laws and shifted initial gauge without field rescaling; canonical conformal compatibility follows from translated signs, no new estimate."
+}

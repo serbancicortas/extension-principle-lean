@@ -1,0 +1,22 @@
+{
+  "packet": "P07x",
+  "scope": [
+    "P07"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/BoundaryTimeDuration.lean",
+  "module_sha256": "a03f1a759068595145b901e68cd28966a17dd13f973272cd3b4776176a75183f",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_boundaryDuration_eq_time_difference"
+  ],
+  "source_lines": [
+    "801-850",
+    "1199-1211"
+  ],
+  "parent_build": "PASS focusedbuild/expanded standard-onlyaxioms CPU2wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exactfinalhash",
+  "conditional_premises": "Generic variationcoordinate inputs internallydischarged; source-facingduration onlySourceSolution/IsRadiusCylinder/ordered subinterval."
+}

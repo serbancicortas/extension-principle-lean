@@ -1,0 +1,22 @@
+{
+  "packet": "P11c",
+  "scope": [
+    "P11"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_chart_shifted_boundary_integral"
+  ],
+  "source_lines": [
+    "1120-1123"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/ThresholdBoundaryIntegral.lean": "0bf076874fc59636ef06bf25e4f8acb3f8448f9c77f9d1e0fde1026a0d51a41e"
+  },
+  "boundary": "Actual source shifted-boundary FTC uses the proved tangential derivative, continuity and interior within-to-ordinary derivative bridge. No boundary regularity assumption added."
+}

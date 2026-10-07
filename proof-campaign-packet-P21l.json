@@ -1,0 +1,22 @@
+{
+  "packet": "P21l",
+  "scope": [
+    "P21"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_firstCrossing_properties"
+  ],
+  "source_lines": [
+    "1859-1874"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/EnvelopeFirstCrossing.lean": "81bb05d82c518438fd0207fc0055aa6aa91a98683e93e0d4714bff0ea32c85ea"
+  },
+  "boundary": "Actual certified envelope crossing strictly interior and attained, with every earlier time above threshold; all generic helper premises internally supplied; final independent review PASS."
+}

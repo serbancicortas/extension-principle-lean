@@ -1,0 +1,31 @@
+{
+  "packet": "09d1",
+  "scope": [
+    "P01"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/JointMassCalculus.lean",
+  "module_sha256": "0c7106d257b75c5a19f51ed61a4428a30d5c8083eb1c64c0755f85ca43f98455",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_massGradientU_continuousOn",
+    "ExtensionPrinciple.Proofs.source_massGradientV_continuousOn",
+    "ExtensionPrinciple.Proofs.source_massGradient_continuousOn",
+    "ExtensionPrinciple.Proofs.source_mass_hasStrictFDerivAt_interior"
+  ],
+  "definitions": [
+    "ExtensionPrinciple.Proofs.massGradientU",
+    "ExtensionPrinciple.Proofs.massGradientV",
+    "ExtensionPrinciple.Proofs.massGradient"
+  ],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_lines": [
+    "58-117",
+    "379-415"
+  ],
+  "parent_build": "PASS direct two-CPU compilation",
+  "axiom_check": "PASS four exports and three definitions: propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS",
+  "required_corrections": [],
+  "assigned_writer": "/root/monotonicity_writer (GPT-6 Luna high)"
+}

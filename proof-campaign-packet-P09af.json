@@ -1,0 +1,23 @@
+{
+  "packet": "P09af",
+  "scope": [
+    "P09"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_incomingRay_forcing_budget"
+  ],
+  "source_lines": [
+    "949-979",
+    "1025-1028"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/CollarForcingBudget.lean": "00e8f43fc4b231e2077400f3c0725b08e42254a15c1f7cca5e92eac70f1eef92"
+  },
+  "boundary": "Concrete forcing continuity/nonnegativity and integral bound derived internally; source gap produces lapse weight order, flux positivity bounds partial totals."
+}

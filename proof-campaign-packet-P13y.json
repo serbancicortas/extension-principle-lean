@@ -1,0 +1,22 @@
+{
+  "packet": "P13y",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.smallMassWeightedVolterraContinuousMap_apply"
+  ],
+  "source_lines": [
+    "1284-1305"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassWeightedVolterraMap.lean": "38fa68081ac1a96de120146d8cade3ed84c77aff3cfe4dde6060a79beff3b43b"
+  },
+  "boundary": "Concrete weighted continuous-map action with exact formula; source radius/kernel continuity and certified-domain closure produce continuity, test-function extension only at actual points. No norm/resolvent/W assumed."
+}

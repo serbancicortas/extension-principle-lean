@@ -1,0 +1,22 @@
+{
+  "packet": "P09r",
+  "scope": [
+    "P09"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.collar_weighted_integral_mul_sq_le"
+  ],
+  "source_lines": [
+    "1006-1012"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes",
+  "modules": {
+    "ExtensionPrinciple/Proofs/CollarWeightedCauchySchwarz.lean": "1e0fdad02f2f072cf7dbb9ace62cbffcc9c80b4694653f7b632904604abf9ebe"
+  },
+  "boundary": "Only source/local analytic conditions; all estimates remain internal. No whole P09 closure claimed."
+}

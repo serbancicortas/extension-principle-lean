@@ -1,0 +1,100 @@
+{
+  "state": "COMPLETE",
+  "proof_graph_nodes_proved": 27,
+  "frozen_targets_proved": 10,
+  "accepted_public_exports": 727,
+  "accepted_providers": 513,
+  "source_tex_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_pdf_sha256": "a4851446e976379a3fbbe12695836872225263b83120e571c23e349feb1081da",
+  "reviewed_graph_sha256": "30e38f8a0af52114d81ec01412fe18612ae065e0d0dc3783526c4d52e8988f2c",
+  "immutable_root_manifest_sha256": "f7bbe9ed4a39787acedfcdfeb6975019cf52fe1a9506397ef61d7fbb95700d9f",
+  "immutable_keystone_manifest_sha256": "7f2afeedd1f5b2fc0a4d75919079a6a66864bb38130fd2e1b7d512f8d84d347a",
+  "frozen_manifest_status": "Historical freeze metadata preserved unchanged; separate proof seals record PROVED.",
+  "target_seals": {
+    "P03": {
+      "path": "proof-campaign-seal-P03.json",
+      "sha256": "e26f20b160d26a1c23ac2558eb11d5e4a8ad9de00bfecde974cfb18ca4b96831"
+    },
+    "P05": {
+      "path": "proof-campaign-seal-P05.json",
+      "sha256": "899c2740f272b471dac68bb72c9a8f25352f89b2dd7c775df6cf04699ef1e84d"
+    },
+    "P06": {
+      "path": "proof-campaign-seal-P06.json",
+      "sha256": "eca3524aee2047bdd3d33b85e78f883cc85128a1430cf29b5707bc1fc6312c3c"
+    },
+    "P11": {
+      "path": "proof-campaign-seal-P11.json",
+      "sha256": "dfdcfa19a19c8e50d52a34a756736f6d65af99c3df922688ecb8c7f23a065c96"
+    },
+    "P15": {
+      "path": "proof-campaign-seal-P15.json",
+      "sha256": "bb8b14af3c08a4aabac93a022b98aed1d65164bf3091c2e6636da5184e18699e"
+    },
+    "P17": {
+      "path": "proof-campaign-seal-P17.json",
+      "sha256": "7d93ca9dcc7f29d47cdd864e1ee82562981496c8335dcdcd77499e7988323376"
+    },
+    "P18": {
+      "path": "proof-campaign-seal-P18.json",
+      "sha256": "644a95a1af7820b10c17f20823d7212a9efc9ba0c5c3510016098cb7eecb6fd8"
+    },
+    "P21": {
+      "path": "proof-campaign-seal-P21.json",
+      "sha256": "14d943a36f921c9b4db35549383440ba44ed4501ba9daf889c2d74a728764aec"
+    },
+    "R-decay": {
+      "path": "proof-campaign-seal-R-decay.json",
+      "sha256": "12ddb49878ec574205beffed93e8f5979b60177dde759f1c26f17ec631b78048"
+    },
+    "R-joint": {
+      "path": "proof-campaign-seal-R-joint.json",
+      "sha256": "f21b434e98f42cec1917afa593e4c1917fca1284d90c9c4c52761547372fed25"
+    }
+  },
+  "final_project_build": {
+    "command": [
+      "bash",
+      "scripts/lake.sh",
+      "build"
+    ],
+    "source": "/home/sc8152/extension-principle-lean/ExtensionPrinciple/Proofs/Main.lean",
+    "before": "62b3ff7e417a268ab06d55ad96a9b4b2b3a9819d5a7ee3c5803f63bd90a3516f",
+    "after": "62b3ff7e417a268ab06d55ad96a9b4b2b3a9819d5a7ee3c5803f63bd90a3516f",
+    "actual_process_exit": 0,
+    "source_unchanged": true
+  },
+  "combined_exact_type_and_axiom_check": {
+    "command": [
+      "bash",
+      "scripts/lake.sh",
+      "env",
+      "lean",
+      "-j2",
+      "/scratch/sc8152/extension-principle-lean/proof-campaign/final-ten-target-closure-v2.lean"
+    ],
+    "source": "/home/sc8152/extension-principle-lean/ExtensionPrinciple/Proofs/Main.lean",
+    "before": "62b3ff7e417a268ab06d55ad96a9b4b2b3a9819d5a7ee3c5803f63bd90a3516f",
+    "after": "62b3ff7e417a268ab06d55ad96a9b4b2b3a9819d5a7ee3c5803f63bd90a3516f",
+    "actual_process_exit": 0,
+    "source_unchanged": true
+  },
+  "combined_probe_output_sha256": "b675be8272c2e8287c087725bd4862b2a5acdffb7cb131f77701f2ced7d5c60b",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "integrity": "PASS 13 frozen modules,45 support declarations,10 targets,513 accepted providers,source/manifests/graph/scratch-link and forbidden placeholder scan",
+  "black_box_inputs": [
+    "BV (4.10a)",
+    "BV (5.2)",
+    "BV Theorem 5.1",
+    "BV Theorem 3.1"
+  ],
+  "active_tasks": [],
+  "blocked_tasks": [],
+  "external_operations": [],
+  "committed": false,
+  "pushed": false
+}

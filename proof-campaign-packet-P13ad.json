@@ -1,0 +1,22 @@
+{
+  "packet": "P13ad",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_smallMassWeightedVolterraContinuousMap_pointwise_bound"
+  ],
+  "source_lines": [
+    "1284-1288"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassWeightedVolterraPointwiseNorm.lean": "b8e502ca4166f9d3406ed47d31de89b29ee04e6f04104d4de51cce07c05cbdcc"
+  },
+  "boundary": "Actual weighted map pointwise contraction for all three source q values; compactness and input domination derived from source region and concrete Cmap norm, not extra source estimates or root hypotheses."
+}

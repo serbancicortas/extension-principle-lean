@@ -1,0 +1,23 @@
+{
+  "packet": "P20f",
+  "scope": [
+    "P20"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.fitsDurationBudget_clock_levels"
+  ],
+  "source_lines": [
+    "1795-1801",
+    "1893-1901"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/DurationBudgetClockLevels.lean": "d3d5fc3af7895df8fe65edb95bd33d92bcfb7b1b7da13dc3d000baf98970a975"
+  },
+  "boundary": "Exact clock levels and ordering internally derived from the actual certified equal-duration budget; zero steps included."
+}

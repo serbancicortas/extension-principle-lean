@@ -1,0 +1,22 @@
+{
+  "packet": "P13k",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_weak_potential_bound"
+  ],
+  "source_lines": [
+    "1273-1283"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassWeakPotential.lean": "aee1c8dfa669ef41046550475cf9a3fadc38cd94381aaa911edff494f0e76584"
+  },
+  "boundary": "Literal source wave potential nonnegative and bounded by 4 M* incomingRate/r^3, retaining the actual radial Jacobian from produced mass/margin/rate bounds."
+}

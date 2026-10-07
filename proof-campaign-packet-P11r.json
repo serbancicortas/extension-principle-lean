@@ -1,0 +1,22 @@
+{
+  "packet": "P11r",
+  "scope": [
+    "P11"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_small_scalar_flux_bound"
+  ],
+  "source_lines": [
+    "1086-1103"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/ThresholdSmallScalarFlux.lean": "c88e974d7ca04b450954b243ab872b52e5eb0e513331f2d2a91d5714311de05a"
+  },
+  "boundary": "Actual source small-initial-trace flux bound derives chart identities, primitive and margins internally; only local branch initial bound remains, not a root premise."
+}

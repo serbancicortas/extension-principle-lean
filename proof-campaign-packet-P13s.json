@@ -1,0 +1,22 @@
+{
+  "packet": "P13s",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_smallMassVolterraOperator_continuousOn"
+  ],
+  "source_lines": [
+    "1261-1288"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassVolterraOperatorContinuity.lean": "0bde2387961f3145fc015701be01a5e916ec7e64240a4be4f8407499e32b3503"
+  },
+  "boundary": "Source closedness, order, kernel continuity and integration invariance discharged by accepted actual-region producers; only ordinary continuous test function remains input."
+}

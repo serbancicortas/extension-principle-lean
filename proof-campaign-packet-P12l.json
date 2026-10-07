@@ -1,0 +1,22 @@
+{
+  "packet": "P12l",
+  "scope": [
+    "P12"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_late_axis_slope_calculus"
+  ],
+  "source_lines": [
+    "1199-1233"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallObservationAxisSlope.lean": "7c6cdcaa33b3f23ca41282ba0d057f9d30829903673b3c8cda175f3d3858740e"
+  },
+  "boundary": "Actual late axis slope continuity from C1 axis and unique full-interval derivative, with produced positivity/bounds/maps; no slope regularity premise."
+}

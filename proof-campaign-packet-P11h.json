@@ -1,0 +1,24 @@
+{
+  "packet": "P11h",
+  "scope": [
+    "P11"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.thresholdStoppingRatio_bounds",
+    "ExtensionPrinciple.Proofs.threshold_large_scalar_mass_contradiction"
+  ],
+  "source_lines": [
+    "1118",
+    "1143-1148"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/ThresholdLargeScalarAlgebra.lean": "2eab39f57fce0895c300975ab4f36d22bb0fe50b91dcb8413087f25a52d5d8a4"
+  },
+  "boundary": "Literal stopping ratio and mass contradiction with achieved half-amplitude. All generic amplitude/energy/mass/untrapped data must be discharged by the actual source comparison; no frozen premise added."
+}

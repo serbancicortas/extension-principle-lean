@@ -1,0 +1,21 @@
+{
+  "packet": "P04k2",
+  "scope": [
+    "P04"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/ScalarThetaTransport.lean",
+  "module_sha256": "315bcc4a4b8708e2feae81409bac26dab13f614d27fe87d4e8e713c600a5e1cd",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.selectedWedge_thetaU_difference_bound"
+  ],
+  "source_lines": [
+    "632-659"
+  ],
+  "parent_build": "PASS parent target via two-CPU wrapper and final three-export axiom probe",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS current exact hash",
+  "conditional_premises": "Actual off-axis compact segments; primitive theta law consumed explicitly. Any rectangular theta bound remains an internal bootstrap premise. No new root hypothesis."
+}

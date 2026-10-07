@@ -1,0 +1,21 @@
+{
+  "packet": "P04h1",
+  "scope": [
+    "P04"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/ScalarCoefficientCalculus.lean",
+  "module_sha256": "d9b61ca92f3c532b8fd5cdb262c9c04220636bcfef38d6205001596dea98983e",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.logLambdaUCoefficient_vLaw_on_domain"
+  ],
+  "source_lines": [
+    "606-630"
+  ],
+  "parent_build": "PASS direct and target via two-CPU wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS final hash; independently derived coefficient algebra",
+  "conditional_premises": "Only SourceSolution and actual off-axis membership. Identity derived internally; no new imported equation or lambdaV bound."
+}

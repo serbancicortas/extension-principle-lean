@@ -15,3 +15,16 @@ audits/
 audit/
 auxiliary-papers/
 research-bundles/
+
+# Local review material and diagnostics; durable final proof seals are retained.
+*.tar.gz
+ExtensionPrinciple/Proofs/*Probe*.lean
+ExtensionPrinciple/Proofs/*probe*.lean
+dependency-graph-review-*.md
+keystone-statement-*.md
+statement-review*.md
+statement-interface-audit.md
+statement-interface-report.md
+proof-campaign-obstructions.md
+proof-campaign-packets.md
+proof-campaign-P13-coverage-review.md

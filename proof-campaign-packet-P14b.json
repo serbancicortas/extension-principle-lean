@@ -1,0 +1,22 @@
+{
+  "packet": "P14b",
+  "scope": [
+    "P14"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_smallMassVolterra_charge_coercivity"
+  ],
+  "source_lines": [
+    "1376-1398"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassChargeCoercivity.lean": "758ba4c5efcaf8cf1d6f87ce04da1edd03013454eef07f5cfb3d39a64fc48753"
+  },
+  "boundary": "Actual resolvent leading term W/r-Wr >=1/r and physical scalar ratio square coercivity with exact three error penalties, all actual source inputs and accepted P13/P14a consumed. Focusedfirst/direct/fullactualexport expansion+proof+axioms EXIT0 standard-only; independent finalfreshbyte source/proof audit PASS. No uniform charge or mass-integral claim; whole P14 IN_PROGRESS."
+}

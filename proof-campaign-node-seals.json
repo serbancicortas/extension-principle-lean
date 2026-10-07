@@ -1,0 +1,53 @@
+{
+  "nodes": {
+    "P01": {
+      "status": "PROVED",
+      "source_dependency_audit": "PASS /root/packet_reviewer",
+      "scope": "Calulus/restriction/translation/joint derivative/regular-axis/incoming finite-integral infrastructure; terminal Fatou and exhaustion deferred to its graph owner P03."
+    },
+    "P02": {
+      "status": "PROVED",
+      "source_dependency_audit": "PASS /root/packet_reviewer",
+      "dependencies": [
+        "S",
+        "P01"
+      ],
+      "scope": "Derived mass, logarithmic/radial lapse/focusing, quotient and shifted-scalar identities."
+    }
+  },
+  "frozen_targets_proved": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "graph_sha256": "30e38f8a0af52114d81ec01412fe18612ae065e0d0dc3783526c4d52e8988f2c",
+  "provider_byte_hashes": {
+    "ExtensionPrinciple/Proofs/BasicCalculus.lean": "a4b39457e746a1a16a76dd3a59d9360b616f457b69094aef72d86314e3930591",
+    "ExtensionPrinciple/Proofs/ReducedIdentities.lean": "f1ac58878b495d90db7b01467f0b62ea327d176d3aa0fee237ad124ef1e00429",
+    "ExtensionPrinciple/Proofs/AxisCalculus.lean": "61d424696d30e6c80ebecb7cfbad174ca1ec5a7d08a2c5a3ce6978fcddf35db5",
+    "ExtensionPrinciple/Proofs/DomainCalculus.lean": "535fbda56de2247dcaf96c517756fdf1f8ef78ca356c3039fc2cfd3c1617edb4",
+    "ExtensionPrinciple/Proofs/RadialCalculus.lean": "b643091f1b20bf4b8c95383628a999a8ecf6e637d97824c1cefcf147e9daa870",
+    "ExtensionPrinciple/Proofs/LocalAxisBounds.lean": "dadb7da2b230d6d8deb6be7bb5ad399ecd83e199ed0e0d67f0dbc71207d8c6a3",
+    "ExtensionPrinciple/Proofs/LocalMassBounds.lean": "f4631b49cf1d972d0241b96686c4f1a49cfe58d22a4b470c913111f2b04d336f",
+    "ExtensionPrinciple/Proofs/GenericReducedIdentities.lean": "ce5400c77022a045de7b3cb50051f7a84dc67cff28c990858f9316d41cf6f9e9",
+    "ExtensionPrinciple/Proofs/LapseIdentities.lean": "c48bd65f0ac1caa59c224cebaf555f6839bff9addef0d2a3fde526f39ef8903f",
+    "ExtensionPrinciple/Proofs/ShiftedScalarCalculus.lean": "fa774746236f69ddbea4e81896a81421d328fb0d73b6eecc61ff354e0cce8d7c",
+    "ExtensionPrinciple/Proofs/InitialDataCalculus.lean": "77ea13d6ebc96485536377ff719df141c9251e2b57c4a0e780cac6c1105868b8",
+    "ExtensionPrinciple/Proofs/JointCalculus.lean": "216601404fa2ce92c6f1b9d95e1ee1a3bff8e0a86388f0f18212e06604052b6b",
+    "ExtensionPrinciple/Proofs/BlueshiftIntegrals.lean": "f64bd2f2687df141f60b40a2ea4bad1ecf985c60637fa1fcfb1fc41fcd475100",
+    "ExtensionPrinciple/Proofs/ClippedDomains.lean": "b08bff06b79395f45d2d4dc9e323a2489f270f029a23c59ca2d608e2a310709d",
+    "ExtensionPrinciple/Proofs/JointBoundaryCalculus.lean": "c41849cb22c65920a687458fd125c1696405a7339a3486376e287960ceb5125c",
+    "ExtensionPrinciple/Proofs/DomainRestriction.lean": "1aae4632bc4196bbdbe9ecb161256a5f78aaed54f67bfd120d2b64230f8c0547",
+    "ExtensionPrinciple/Proofs/JointMassCalculus.lean": "0c7106d257b75c5a19f51ed61a4428a30d5c8083eb1c64c0755f85ca43f98455",
+    "ExtensionPrinciple/Proofs/DomainTranslation.lean": "2d41de9138ebdd18fab6e96c10d12790f319b8b23b0d9fe2096437c0585a6ae0",
+    "ExtensionPrinciple/Proofs/JointMassBoundary.lean": "dea149d496f59041011f5d4de333f723b54be6442de300d260399a3257cc572d",
+    "ExtensionPrinciple/Proofs/TranslationCalculus.lean": "1c2abdbf22c7a37391c47c9ff17d5435865f869bb63cb5abe9e1ed2d13b41dbe",
+    "ExtensionPrinciple/Proofs/CharacteristicCalculus.lean": "f7bf6aa16abd871031cadb4dc3db0252dbc79db33d35923ba3d87fb7afc9b594",
+    "ExtensionPrinciple/Proofs/AxisLimits.lean": "c9f95eea4ec9ffd5082c4751478e2ecb33d34f127f40965e8ea6a954c1bd88d5",
+    "ExtensionPrinciple/Proofs/SourceTranslation.lean": "d1e744593f0f0890f926ce451cd6b06c3c815d38131bba1da216462d6ac21dec",
+    "ExtensionPrinciple/Proofs/TranslationRoundtrip.lean": "c11f5da8e90d26263be03b004b38b6823316a90cbbcb24df3113106ffacb32c0",
+    "ExtensionPrinciple/Proofs/DomainJointRegularity.lean": "d9941cd8db6353f710a1a0ac971fe40f21fdd50b5cc435759b3ef458c53af73e",
+    "ExtensionPrinciple/Proofs/Infrastructure.lean": "3e4a9ddf0690961a68cface1eeb4a2d86bd74244b2803437ed22e72854a66b19"
+  },
+  "aggregate_module": "ExtensionPrinciple/Proofs/Infrastructure.lean",
+  "build": "PASS bash scripts/lake.sh build ExtensionPrinciple.Proofs.Infrastructure",
+  "axioms": "PASS all 124 theorem exports: propext/Classical.choice/Quot.sound only",
+  "sealing": "Nonfrozen infrastructure closure bound to verified provider bytes; frozen roots and keystones remain UNPROVED."
+}

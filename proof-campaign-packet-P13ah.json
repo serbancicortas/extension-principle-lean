@@ -1,0 +1,22 @@
+{
+  "packet": "P13ah",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_smallMassWeightedVolterraContinuousMap_nonneg"
+  ],
+  "source_lines": [
+    "1284-1306"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassWeightedVolterraPositivity.lean": "50b46c5339f90e9986de112abf0a3f07cf2460f1452a38490f062211f1f8d665"
+  },
+  "boundary": "Actual weighted source operator positivity for any real exponent derives all kernel and radius signs and extension agreement internally. Nonnegative test input is ordinary operator data, not a source estimate."
+}

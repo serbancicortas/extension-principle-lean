@@ -1,0 +1,1491 @@
+{
+  "node": "P13",
+  "status": "PROVED",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "graph_sha256": "30e38f8a0af52114d81ec01412fe18612ae065e0d0dc3783526c4d52e8988f2c",
+  "source_lines": [
+    "1241-1374"
+  ],
+  "direct_dependencies": [
+    "S",
+    "P01",
+    "P02",
+    "P07",
+    "P10",
+    "P12"
+  ],
+  "integrated_provider": "ExtensionPrinciple/Proofs/SmallMassVolterra.lean",
+  "integrated_provider_sha256": "f286b3c1bd02df66bfc9fa12412cb1fb7ca9abed6884406b28594ecf7a65507a",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_smallMassVolterra_actual_data"
+  ],
+  "provider_hashes": {
+    "ExtensionPrinciple/Proofs/BasicCalculus.lean": "a4b39457e746a1a16a76dd3a59d9360b616f457b69094aef72d86314e3930591",
+    "ExtensionPrinciple/Proofs/ReducedIdentities.lean": "f1ac58878b495d90db7b01467f0b62ea327d176d3aa0fee237ad124ef1e00429",
+    "ExtensionPrinciple/Proofs/AxisCalculus.lean": "61d424696d30e6c80ebecb7cfbad174ca1ec5a7d08a2c5a3ce6978fcddf35db5",
+    "ExtensionPrinciple/Proofs/DomainCalculus.lean": "535fbda56de2247dcaf96c517756fdf1f8ef78ca356c3039fc2cfd3c1617edb4",
+    "ExtensionPrinciple/Proofs/RadialCalculus.lean": "b643091f1b20bf4b8c95383628a999a8ecf6e637d97824c1cefcf147e9daa870",
+    "ExtensionPrinciple/Proofs/LocalAxisBounds.lean": "dadb7da2b230d6d8deb6be7bb5ad399ecd83e199ed0e0d67f0dbc71207d8c6a3",
+    "ExtensionPrinciple/Proofs/LocalMassBounds.lean": "f4631b49cf1d972d0241b96686c4f1a49cfe58d22a4b470c913111f2b04d336f",
+    "ExtensionPrinciple/Proofs/GenericReducedIdentities.lean": "ce5400c77022a045de7b3cb50051f7a84dc67cff28c990858f9316d41cf6f9e9",
+    "ExtensionPrinciple/Proofs/LapseIdentities.lean": "c48bd65f0ac1caa59c224cebaf555f6839bff9addef0d2a3fde526f39ef8903f",
+    "ExtensionPrinciple/Proofs/ShiftedScalarCalculus.lean": "fa774746236f69ddbea4e81896a81421d328fb0d73b6eecc61ff354e0cce8d7c",
+    "ExtensionPrinciple/Proofs/InitialDataCalculus.lean": "77ea13d6ebc96485536377ff719df141c9251e2b57c4a0e780cac6c1105868b8",
+    "ExtensionPrinciple/Proofs/JointCalculus.lean": "216601404fa2ce92c6f1b9d95e1ee1a3bff8e0a86388f0f18212e06604052b6b",
+    "ExtensionPrinciple/Proofs/BlueshiftIntegrals.lean": "f64bd2f2687df141f60b40a2ea4bad1ecf985c60637fa1fcfb1fc41fcd475100",
+    "ExtensionPrinciple/Proofs/ClippedDomains.lean": "b08bff06b79395f45d2d4dc9e323a2489f270f029a23c59ca2d608e2a310709d",
+    "ExtensionPrinciple/Proofs/JointBoundaryCalculus.lean": "c41849cb22c65920a687458fd125c1696405a7339a3486376e287960ceb5125c",
+    "ExtensionPrinciple/Proofs/DomainRestriction.lean": "1aae4632bc4196bbdbe9ecb161256a5f78aaed54f67bfd120d2b64230f8c0547",
+    "ExtensionPrinciple/Proofs/JointMassCalculus.lean": "0c7106d257b75c5a19f51ed61a4428a30d5c8083eb1c64c0755f85ca43f98455",
+    "ExtensionPrinciple/Proofs/DomainTranslation.lean": "2d41de9138ebdd18fab6e96c10d12790f319b8b23b0d9fe2096437c0585a6ae0",
+    "ExtensionPrinciple/Proofs/JointMassBoundary.lean": "dea149d496f59041011f5d4de333f723b54be6442de300d260399a3257cc572d",
+    "ExtensionPrinciple/Proofs/TranslationCalculus.lean": "1c2abdbf22c7a37391c47c9ff17d5435865f869bb63cb5abe9e1ed2d13b41dbe",
+    "ExtensionPrinciple/Proofs/CharacteristicCalculus.lean": "f7bf6aa16abd871031cadb4dc3db0252dbc79db33d35923ba3d87fb7afc9b594",
+    "ExtensionPrinciple/Proofs/AxisLimits.lean": "c9f95eea4ec9ffd5082c4751478e2ecb33d34f127f40965e8ea6a954c1bd88d5",
+    "ExtensionPrinciple/Proofs/SourceTranslation.lean": "d1e744593f0f0890f926ce451cd6b06c3c815d38131bba1da216462d6ac21dec",
+    "ExtensionPrinciple/Proofs/TranslationRoundtrip.lean": "c11f5da8e90d26263be03b004b38b6823316a90cbbcb24df3113106ffacb32c0",
+    "ExtensionPrinciple/Proofs/DomainJointRegularity.lean": "d9941cd8db6353f710a1a0ac971fe40f21fdd50b5cc435759b3ef458c53af73e",
+    "ExtensionPrinciple/Proofs/Infrastructure.lean": "3e4a9ddf0690961a68cface1eeb4a2d86bd74244b2803437ed22e72854a66b19",
+    "ExtensionPrinciple/Proofs/GeometryRayCalculus.lean": "ea192de80d6c1c8d64d5b106ecf243a347b91c1c675089326fb7c98cc12b3233",
+    "ExtensionPrinciple/Proofs/TerminalBlueshift.lean": "87b9b4d285f93d1429f89f0256bef684743e5c0d50f3a1d4792e25548329c515",
+    "ExtensionPrinciple/Proofs/GeometryRayBounds.lean": "c9553c69975bfc0467a9eab93f9d2baf08410752a88763fbeacec3a2694512a1",
+    "ExtensionPrinciple/Proofs/InitialGeometry.lean": "b68a9cc88b2725af5363be42eee7fd5887160d0517a874df215909ddcea4ee60",
+    "ExtensionPrinciple/Proofs/GeometryBoundaryCalculus.lean": "e2727aa1dae69cb5c0fb986a358106ce6461b5e51f3b3103ad0857b23bf2d242",
+    "ExtensionPrinciple/Proofs/CylinderExistence.lean": "b289266973281bba1c21622fc06915d6d9807537e3bec1e3b941f13cad2361bd",
+    "ExtensionPrinciple/Proofs/PointwiseGeometry.lean": "3f334210ca60afe549a58fcc8310bedc9ad92323c0a71b9688a50780c3d24bbe",
+    "ExtensionPrinciple/Proofs/GenericJointCalculus.lean": "c87cf723213c5070de0a9e7001b696d346aa1a987826f32495fed619671635cf",
+    "ExtensionPrinciple/Proofs/GenericRadiusMonotonicity.lean": "6a50199796291e5a25fc384559e76d0c22730525598095ff2b093326b18e5dce",
+    "ExtensionPrinciple/Proofs/CylinderBoundaryContinuity.lean": "64726db5ea028d2d0b1ddc8d63987572b7711435478d983c479edec7abcedf32",
+    "ExtensionPrinciple/Proofs/CylinderBoundaryInterior.lean": "59ae0baa2acc1a35215f6373036713123b1d21bc5620b1c657c19c7b18dde960",
+    "ExtensionPrinciple/Proofs/CylinderTraceContinuity.lean": "d1f9082c865c600448474eaa41166b18a94c5c020851c102c34c649c94b327c6",
+    "ExtensionPrinciple/Proofs/CylinderBoundaryRegularity.lean": "9fd8a905e8e5798def52e9230b6d5558551449faf92667f70748a24860491dd9",
+    "ExtensionPrinciple/Proofs/CylinderRayComparison.lean": "491fb7865328a83a99875db49dd2545b78c47dd3f186f18d563d4c7e338ad4c0",
+    "ExtensionPrinciple/Proofs/CylinderDuration.lean": "010424c8df9469ac2906fe96c14837f2450a31aa5556f496d53becfa6c61955e",
+    "ExtensionPrinciple/Proofs/CylinderArrival.lean": "45543eaaf34c003abedb37631bcdbb3f3963629be6b4d914c84a6493136dc16f",
+    "ExtensionPrinciple/Proofs/Geometry.lean": "40de8bf8be2b3b3aff5960d1bd66effac34503df3c4a11e385535ea8e5e53823",
+    "ExtensionPrinciple/Proofs/InitialDataExtension.lean": "6fe238a126cbe8eef1368cfded25d1cd74ee86dd5e65985774a89040a638adad",
+    "ExtensionPrinciple/Proofs/InitialDataTranslation.lean": "0e659ed7135a749e049baafe1741d203c13f28eaf8b36f335f2071ed846b84bb",
+    "ExtensionPrinciple/Proofs/SelectedRayBlueshift.lean": "be8a39bd6f457503e51bf2004c79b3898e1c9b58d5443c919087bed8c1b4f26f",
+    "ExtensionPrinciple/Proofs/SelectedRayEnergy.lean": "c5b3a4828bbee6009164406e8a643ec5f1ec0c7950911894516c82d72790c905",
+    "ExtensionPrinciple/Proofs/ScalarWedgeGeometry.lean": "86fbea080408f9101d8289f8c472ae0281ec9e66f596a6f82ad2eea1ecbcc779",
+    "ExtensionPrinciple/Proofs/RayLapseVCalculus.lean": "e2dd2ebebbf873ad08e136f3a90c3195c810ec88f8329e8444fa02ef8781cbb5",
+    "ExtensionPrinciple/Proofs/ScalarLapseComparison.lean": "b24cfbf72ee09c72659b19ff1d23e436e46e6f8a86da7370c39002295d7d142b",
+    "ExtensionPrinciple/Proofs/IncomingRadiusWeights.lean": "de604adce9e44177b78be0668e34fc0e079822c787f533f92330280459a171fb",
+    "ExtensionPrinciple/Proofs/InitialTransverseBounds.lean": "b0dbf2fffb03efa9c1e9587d477c9aa0c06bd60f915285f78753628143b49868",
+    "ExtensionPrinciple/Proofs/WeightedScalarIntegral.lean": "d9ce40db0c77efbc55ac8a09c2c9a6a3633e35334c74ecdb0838cc2e8d36f9c4",
+    "ExtensionPrinciple/Proofs/ScalarTransverseGeometry.lean": "1a2cece97a17cef2c65b69db32a1f9dfc1a746a22516322c447782857a58f1ee",
+    "ExtensionPrinciple/Proofs/ScalarCoefficientCalculus.lean": "d9b61ca92f3c532b8fd5cdb262c9c04220636bcfef38d6205001596dea98983e",
+    "ExtensionPrinciple/Proofs/ScalarNormalizedLapseCalculus.lean": "32291aa45005aa5d32928e7931594369b1628f33e981e964056e31897794563c",
+    "ExtensionPrinciple/Proofs/ScalarTransverseMassScalar.lean": "a2cb2aadb9752184e1762fdfd437d6380b1b732435229ccbde3b13f081aed222",
+    "ExtensionPrinciple/Proofs/ScalarCoefficientComparison.lean": "556a5c5b178a4fa33ec28b9d63f7b3e7d879e55957edc4657260dc97097e71f2",
+    "ExtensionPrinciple/Proofs/BoundedExponentialCalculus.lean": "56627f103044989c157ea960aea6eab9fe1e68d650282afa1b7a52528d44c23a",
+    "ExtensionPrinciple/Proofs/ScalarPhiTransverseComparison.lean": "e74cac503747c4d34cc90560f4aa18d0d539a457919d4c185a41f6f83e663975",
+    "ExtensionPrinciple/Proofs/ScalarLambdaComparison.lean": "7baefbbe00348efb0fa230605d8c58db69eb32629507d7929d9806385ab179e4",
+    "ExtensionPrinciple/Proofs/ScalarLambdaFiniteComparison.lean": "484818142a1183914772d552a6adeffd0b38d2cbdb834c255e9618f82be60d0b",
+    "ExtensionPrinciple/Proofs/ScalarThetaTransport.lean": "315bcc4a4b8708e2feae81409bac26dab13f614d27fe87d4e8e713c600a5e1cd",
+    "ExtensionPrinciple/Proofs/SelectedThetaFTC.lean": "b88148d05efecd0caeacba4f923ba755cd0cb993f1804e4de83f8611337fbcdd",
+    "ExtensionPrinciple/Proofs/CompactWidthBootstrap.lean": "2ed41ccddbdbdfd57ed1e6b82a07813721373970d3f3dd0fc0b15b13c4c779c7",
+    "ExtensionPrinciple/Proofs/ScalarStripMass.lean": "19ea2bcaeeaf32cc01b2df2dad7df18e014176a576051cb0f963b4d1287049b2",
+    "ExtensionPrinciple/Proofs/ScalarRectangleGeometry.lean": "3b540cf6f212346b72771af932dbda9772523120a6df756384766de03f6dafce",
+    "ExtensionPrinciple/Proofs/ScalarRectangleMaximum.lean": "20911b4e92970a50f6fd79cff2c61ade1640bc374abdbbf7142ac7b2e8195d2e",
+    "ExtensionPrinciple/Proofs/IncomingThetaComparison.lean": "0503661ae3a516adb0670fe1912aab9eea3a3ad081dfc0b418b9bcae19ceb703",
+    "ExtensionPrinciple/Proofs/ScalarWidthClosure.lean": "13a6fde690978530789c46956d250a42021bd1d5214a4edeb2c6668cf3d6846e",
+    "ExtensionPrinciple/Proofs/ScalarConcentration.lean": "dc00a125d3ea0e2f9b7fbc766bb40a4f1f975b9a1dd5125bcfd2932f0e650fe0",
+    "ExtensionPrinciple/Proofs/ScalarThetaBounds.lean": "f363df7ecab5bc2277bb477388dd6035c7b41e5ca06c369c3a435ff16bb078e5",
+    "ExtensionPrinciple/Proofs/ScalarAlphaFTC.lean": "f601011931befb9f2e4f68f65e2d27da5cf6e6727aaf2e5a9b32ea58cde7c670",
+    "ExtensionPrinciple/Proofs/ScalarBounds.lean": "cf4ce53d25a04477a0d630c70debb666bc9ad2301b25decc3498fc6ec44b3d51",
+    "ExtensionPrinciple/Proofs/BoundaryTime.lean": "a8dded92233a04676dd67554e843ae0b655d5dc6661a92e448b33ebd33280510",
+    "ExtensionPrinciple/Proofs/BoundaryTraceRegularity.lean": "55f56df06560fcf77e9b452dcb126f8d3d7ce42b2b6f148cae075c24fd98f99b",
+    "ExtensionPrinciple/Proofs/BoundaryLabelInverse.lean": "f21a3dac62fa616ede02413dd580c51952f1d49bff830afc8424b84f008f4f5d",
+    "ExtensionPrinciple/Proofs/BoundaryTimeC2.lean": "e42d91e6dba56d76e1ab4efc7f8436ee455de21bdd32cc062c26fcc0c926c4f8",
+    "ExtensionPrinciple/Proofs/BoundaryInverseContinuity.lean": "5cba09250a711daae5859651aad322ec63102478ab8f5b16a69205b0c455a41b",
+    "ExtensionPrinciple/Proofs/BoundaryInverseDerivative.lean": "ecdb543539e45f8a399681112e3621f936580a19979dcd9652003c6ebf59cc8e",
+    "ExtensionPrinciple/Proofs/BoundaryInverseRegularity.lean": "0fee30f79e53ac1ce352be8403355848c574f6258baa0fcccca40ab4ed902dcd",
+    "ExtensionPrinciple/Proofs/PositiveTimePrimitive.lean": "624458489baf8df58cf5f596ce275c243c2973a8d9f9c33dc9f7ac4dfe6d56d9",
+    "ExtensionPrinciple/Proofs/PositiveDensityExtension.lean": "39e3d912e69127a9148d62b3f10b18d67137da0c59098e22f207eb1cfbc62aeb",
+    "ExtensionPrinciple/Proofs/PositiveTimeAgreement.lean": "9e4ef8c7b886395593b2875b9828987b5cfce88b9584a95d15deed392123eda4",
+    "ExtensionPrinciple/Proofs/IncomingTimeExtension.lean": "5538f438b5f2a6ce13b9f31718a306020ba1e1c4f58fc9cd7e1805371c4e8b5f",
+    "ExtensionPrinciple/Proofs/CylinderChartNormalization.lean": "bd01f9bc05e2e54ea6cfe8b83db4a3c3d76976f80af378f7576b92c88c58d04e",
+    "ExtensionPrinciple/Proofs/CylinderChartMonotonicity.lean": "544675dc9d10bf985885448177f1259f65901760ea846800f924673517422a65",
+    "ExtensionPrinciple/Proofs/NullRateRescaling.lean": "b64cb56df654e662678af9865fce4b3851eb6090252186f78c1a4ad5e74f478e",
+    "ExtensionPrinciple/Proofs/ClosedCoordinateInverse.lean": "65d70469c9c126d5b2a7a269c6e932d07bab50325dfa74d3a194bef565518290",
+    "ExtensionPrinciple/Proofs/ClosedCoordinateInverseDerivative.lean": "1acaefb1cafbe463d4fc7d0cf05007c6659c9d3b944d9b28f3dea5d3f89ba483",
+    "ExtensionPrinciple/Proofs/ClosedCoordinateInverseRegularity.lean": "a16180a4a3f68850d6ede138c6226bb7ddc3bc15bd12b0d5faea533df1535e00",
+    "ExtensionPrinciple/Proofs/CylinderChartContainment.lean": "e5db1948052c1d56f3724a9835f84b8da1b38c5a5385183f3673146145b0b973",
+    "ExtensionPrinciple/Proofs/CoordinateDerivativeTransport.lean": "80951ebeb893a82eb2db81198c3a021e27693745822e6c68acf764ab10cb84e6",
+    "ExtensionPrinciple/Proofs/CylinderCoordinateInverse.lean": "5134a2da8da86a658a8c8d137647c85538b132719d4ee12d9abf2e431cf08ade",
+    "ExtensionPrinciple/Proofs/CylinderCoordinateInverseCalculus.lean": "627a476b5984cc386bbdf3904b0d6c4c576feab99a103c5e226d36f36a192ad5",
+    "ExtensionPrinciple/Proofs/CoordinateIntegralTransport.lean": "aae6048786b7d72754f5a98e292b194d5fe04e96237bc7f338e93c36dc9e6469",
+    "ExtensionPrinciple/Proofs/CoordinateVariationTransport.lean": "1031122f8571fc9acc7aa46ab50eabf39725c201cb6f28c32949915b04083eec",
+    "ExtensionPrinciple/Proofs/BoundaryTimeDuration.lean": "a03f1a759068595145b901e68cd28966a17dd13f973272cd3b4776176a75183f",
+    "ExtensionPrinciple/Proofs/CylinderChartRadiusTransport.lean": "1e819ff6d12e6136b53a8cc5436249eb58f58ad262c9b886933fadff80728dd0",
+    "ExtensionPrinciple/Proofs/CylinderChartBijection.lean": "8e16df4eda3925559f4b618fc1e101b39be9c0e6f6f6925c730b02baf55e6944",
+    "ExtensionPrinciple/Proofs/CoordinateInverseIntegralTransport.lean": "dd38acd30e8cd195db9e4f2e44facc6ace887f48e6a7105e1398bd257b98eb62",
+    "ExtensionPrinciple/Proofs/CylinderChartOuterBoundary.lean": "13452fe300214ee2e395488b401d0e2418a3968581448c81ea38dca7103b51b3",
+    "ExtensionPrinciple/Proofs/CylinderChartScalarTransport.lean": "f330d5f56e647ca2fbe494fe1c793583b9d1c4bb84302c088337e40fe7040a25",
+    "ExtensionPrinciple/Proofs/BoundaryObservationContinuity.lean": "242da016540ab69afec86dd9276bcd70cc37df67f9c45bc3ec26540efb925ac1",
+    "ExtensionPrinciple/Proofs/CylinderBoundaryObservationTransport.lean": "aeee22a8bd6d83b4aeebae0dd28a3b3c407e8819a4e8298da049163c356fdd3f",
+    "ExtensionPrinciple/Proofs/GenericLambdaMonotonicity.lean": "10f3b3305a1aad09065e0fe84da60eb592a2ae3675b72f8e3dd4571643b07419",
+    "ExtensionPrinciple/Proofs/CoordinateSubintervalTransport.lean": "7c55d621d4b6fcc143e38e416b60165b22303c4e8d2a94a18c0625a1d69f2fcb",
+    "ExtensionPrinciple/Proofs/CharacteristicDerivativeUniqueness.lean": "c877d346eacb3ff7b421094d18ccd8274f7398f18de2a518c9e162bb64636b56",
+    "ExtensionPrinciple/Proofs/CharacteristicJointDerivative.lean": "cf8723d82b66db5a811af3ac636026181f4f10cdfba75b430dc92bad31d093a0",
+    "ExtensionPrinciple/Proofs/BoundaryVariationChart.lean": "14f05bce3e3d65c9ed21734a683032d4ed237d756b32d51caaa225fd6018a19e",
+    "ExtensionPrinciple/Proofs/BoundaryScalarDerivative.lean": "f7ae011644708ab27dbb0c1db416f9907e2dd563668430e27a56faa8dd1e4c50",
+    "ExtensionPrinciple/Proofs/BoundaryObservationDerivatives.lean": "e90b251d87409f35788b336d5b143f30561b1c25eba4c9f839eb853e230757bc",
+    "ExtensionPrinciple/Proofs/GenericAxisLapseRelation.lean": "cc8705e3f939033d5761a8346aef920c8d1510b71b4bdf65901f1dca34e135e3",
+    "ExtensionPrinciple/Proofs/CylinderChartAxis.lean": "bdb0272cb7bab9cca556a29021552027ed9fcf8fbd7165bfe388c22b5a249304",
+    "ExtensionPrinciple/Proofs/NestedBoundaryIntegralTransport.lean": "f4e9bfcbd9868cd4fa8f7b2c2d65db18d70577a61763d55bf97ffe84dd7a75ea",
+    "ExtensionPrinciple/Proofs/CylinderEnteredRayBounds.lean": "1f763c40d63d0fa7d86c8bc06d1d88d2cdbf5aa3648f62bcc7646b957d632c81",
+    "ExtensionPrinciple/Proofs/CoordinateMeasureTransport.lean": "81620a697828e7e1fe6c4758359c8f4b816e9831f4f31aa228a644982d326fce",
+    "ExtensionPrinciple/Proofs/NestedBoundaryChart.lean": "e2181b50645c38fcef0cf0a736a646682d5fb0b55eb330bfc8528cb23745f51a",
+    "ExtensionPrinciple/Proofs/CylinderLateAxis.lean": "e0fbf5b3b902d209942f79e2ac626c516e650b5f842a8ea20d64f42d9e92e385",
+    "ExtensionPrinciple/Proofs/CylinderChartDomain.lean": "3ac030981edc4bed3408bc3f19e40d779c93a930913d4a8f1808aa0681619190",
+    "ExtensionPrinciple/Proofs/CylinderAxisRateBounds.lean": "33d8c144f2de681a0b6f27660dc41bb9c86466c663be5d942f9d14a15891bda6",
+    "ExtensionPrinciple/Proofs/CylinderChartRadialRatios.lean": "810c677672f64a5c9406dd0632845ba3a98c6bb443342d884d04ca2bb0cbf7b7",
+    "ExtensionPrinciple/Proofs/CylinderLateIncomingBounds.lean": "417d1cfda6906f744ab8c1cb0c156eb7359f7482d12d527a276cb6ef8237233a",
+    "ExtensionPrinciple/Proofs/CoordinateWeightedMeasureTransport.lean": "8bc302bb71d65ad49cc7db2f318e54b17fdf865e702a58db21c59d2153b3ff47",
+    "ExtensionPrinciple/Proofs/NestedBoundaryMeasureTransport.lean": "55accae4e8c62050cb735033cdc1615388ea98b2ee2431acad0cfbcc7addff16",
+    "ExtensionPrinciple/Proofs/CylinderLateRadiusComparison.lean": "d933707b470a33f4ea0807ab061c5156a976a5af88678ca4d38e61e68437574f",
+    "ExtensionPrinciple/Proofs/CylinderChartGeometryTransport.lean": "65d14d2c2afd19b0441e8f4f28604db298abe1bee20b3f3178b39237a11475d0",
+    "ExtensionPrinciple/Proofs/CylinderChartArrivalTransport.lean": "4d3c6c93bc9fd9cbd65289b1914678ab21b533f0c9d7478ce71b5faafca32b01",
+    "ExtensionPrinciple/Proofs/CylinderChartAxisIdentity.lean": "55740a1e92287dadcf4388b2d99db2e9bdcf2ec279e6455122f1637ba7fb7ea3",
+    "ExtensionPrinciple/Proofs/CylinderChart.lean": "7c244b63aeea0800785e80e6794a40b05f6a7ebd8f2066883bae482ed90d912c",
+    "ExtensionPrinciple/Proofs/BoundaryMassDerivative.lean": "2b3dcf6e11694a405c7d7e540da7d7c66009a39dc157d4edbc6513b633549faf",
+    "ExtensionPrinciple/Proofs/BoundaryEnergyPositivity.lean": "165fa3514070d28cf64a0a00079316e8a8a1806c4927709ae003023110104254",
+    "ExtensionPrinciple/Proofs/BoundaryLogEnergyDerivative.lean": "621364f946ccba5da2981a3bdd4555fdd7c56f4976dd514873b3069ee6971e48",
+    "ExtensionPrinciple/Proofs/ShiftedBoundaryEnergyDerivative.lean": "30c231f371c03f15c00ebd8cf30b556a9daad2c3f402e36956d20c39d2028b3b",
+    "ExtensionPrinciple/Proofs/NormalizedBoundaryEnergyDerivative.lean": "52d74a60dabbde4f47b54522575bffbf0d522d729a5cb8a6c4e123aa6d626e8e",
+    "ExtensionPrinciple/Proofs/IntrinsicBoundaryEnergyDerivative.lean": "0c03600c63bf56a96779f69e419d59f2f612683621599fe972b9ada0cf1b70d0",
+    "ExtensionPrinciple/Proofs/BoundaryEnergyIntegrals.lean": "7fe10f8d8a2d96c86f7e33db87fa56710781ec6b31d812588ce88c6122c9ef63",
+    "ExtensionPrinciple/Proofs/BoundaryEnergy.lean": "90c3374eaa9930c5d1c107db86a68869aac3ee1b33049575756dbfa660d10e42",
+    "ExtensionPrinciple/Proofs/WeightedAlphaNormalization.lean": "632c03ece59f7ebc50d1055410e3eea1deefa7f07594b9dff5081ca78e7c20df",
+    "ExtensionPrinciple/Proofs/WeightedAlphaLapseTransport.lean": "dfdae757e0cd6604c0d29e35f1b986ba72d5e5ed035d02c263fe4eb102279d5d",
+    "ExtensionPrinciple/Proofs/WeightedAlphaRayIntegral.lean": "42c0f7239bd397a40fa60f1f787a541072d72964a00dff4cd4f85c15b9c9a3fe",
+    "ExtensionPrinciple/Proofs/WeightedAlphaForcingBounds.lean": "2c594a1d64c37c0093abe2201c99db4e567eaa5abbc2b468763b0a0ce932d96c",
+    "ExtensionPrinciple/Proofs/WeightedAlphaBound.lean": "0a09b045f966b7ae9df62ddc20f6ca775055ad43087dc2643213224a80a6e3a7",
+    "ExtensionPrinciple/Proofs/RadialSubsegment.lean": "ecf9cf8bf5a5e8071f230882bfdf9623f7c13d22abb8c17c709204b155f847e0",
+    "ExtensionPrinciple/Proofs/WeightedScalarRatioBounds.lean": "a7b4892a1c3f9e13eb196a0fa8a64827bb126a2b24d07e7af362d8be2c52be30",
+    "ExtensionPrinciple/Proofs/ScalarRatioLogVariation.lean": "b954fe80e9d0fe8daf2456c614f0317c5e3f25d948e6716519a617f1c429f405",
+    "ExtensionPrinciple/Proofs/CubicInterpolationWindow.lean": "11fda872e85fd1367fc6224dd7b92e27924180d2935e7c91d1182c2a4372ea44",
+    "ExtensionPrinciple/Proofs/CubicInterpolationSegment.lean": "1c7cc96a357f868ec80649ae3876acac7a74113976246c1ef2cfeab011b2b9c8",
+    "ExtensionPrinciple/Proofs/CubicInterpolationMass.lean": "7d11ab409bff4b2693d1ef504956900d2870ceb941dd645b801cae3975ca1650",
+    "ExtensionPrinciple/Proofs/RadialInterpolation.lean": "3e3a61a48698f97d61ed329f599e84ed1352d84e9934b4b50382d2ed38dd8390",
+    "ExtensionPrinciple/Proofs/CollarFluxBounds.lean": "f024a5b2330b54df66d9fc76c6c7789c6e94892157edd0b83599b355d421b3f4",
+    "ExtensionPrinciple/Proofs/CollarMassBounds.lean": "768730d495e8292027dde8b673c36db6c3822f22a3fe1a05037491bb0fbbf8b0",
+    "ExtensionPrinciple/Proofs/CollarInteriorMassBounds.lean": "02a40016e40b56b1a52b4adca37046ed8f794d5c94e8a8d9c70241bc75eec718",
+    "ExtensionPrinciple/Proofs/CollarLapseDerivative.lean": "d258aa435c96253e5b1b275563512334401cdf9e3c00b75c85d1f827d94ff2cf",
+    "ExtensionPrinciple/Proofs/CollarLogLapseDerivative.lean": "6104fb60fdd07c6fc7977ba55dabac7e07231937504920e1c56fc5d43ae9ebeb",
+    "ExtensionPrinciple/Proofs/CollarLapseComparison.lean": "97ed557501eea895bc6d0c744738126332a14908dbefff5d2ee75d84ba8b0bb4",
+    "ExtensionPrinciple/Proofs/CollarLogLapseIntegral.lean": "ec9a9d1c97a69227e80b1387d1214cb641dc02b2af45edf1339659bc37ea4df3",
+    "ExtensionPrinciple/Proofs/CollarMarginComparison.lean": "c6b8c9088ecb2642dc02fa455c6a4ef4031ad9be008b1e8d62125da37a98ac76",
+    "ExtensionPrinciple/Proofs/CollarMassLogDerivative.lean": "3c200f0e9a27384fef0c8b121e5696733aadf72dc6c4f9afe57d3da2c32ea62a",
+    "ExtensionPrinciple/Proofs/CollarMassLogIntegral.lean": "0bf4558cbe5ca10ec1c8274f4bc568f8bfacbf9994f08039bf5370e202c9bf3b",
+    "ExtensionPrinciple/Proofs/CollarTimePrimitive.lean": "8020ee2b4c7353d2ea894617b75b43ba8dc7bafd4fc59cb0b51acf2816f6963f",
+    "ExtensionPrinciple/Proofs/CollarAnnularLogComparison.lean": "cc1860607cbcdb7a6c70ff647395189a655a03b639fc6ce7421e0835c3ec89fd",
+    "ExtensionPrinciple/Proofs/CollarScalarTransport.lean": "00e10b38ddc02ab0269cdf22299472c72a8d3f536fc6b94a0a43a338830f8331",
+    "ExtensionPrinciple/Proofs/CollarWeightedCauchySchwarz.lean": "1e0fdad02f2f072cf7dbb9ace62cbffcc9c80b4694653f7b632904604abf9ebe",
+    "ExtensionPrinciple/Proofs/CollarRadialIntegrals.lean": "c1909cd7ef568c202148ea978ab9ff764abebda34470a809e55b9c2c9c62da37",
+    "ExtensionPrinciple/Proofs/CollarInverseLapseComparison.lean": "4cff7a0f66ee9ab4577b00f65b4dabad7b5421bd85232b3e7667dd5f2347fee4",
+    "ExtensionPrinciple/Proofs/CollarScalarEnergy.lean": "cc531d44733e9b8dc15e6a38f0680d875cd3fcd16b4384ad7af1b11a4cc134b6",
+    "ExtensionPrinciple/Proofs/CollarFluxComparison.lean": "cb8a4c9403bac93e3e5a1ecbb7769513e52ab687fb0a707c3448de0769d79ae4",
+    "ExtensionPrinciple/Proofs/CollarDeficitDerivative.lean": "d398be87f254189a39b9d3eb8a7d8eff3adfcd8a5c86cd8a509b213e68cae036",
+    "ExtensionPrinciple/Proofs/CollarRayTimeComparison.lean": "51207d50184bb6a9fbd7474c55c3234a6b3bcf2a11a990805fc34441c03b067a",
+    "ExtensionPrinciple/Proofs/CollarGronwall.lean": "d8afc2740757272de582ad12b2eeba3caee99eeaf03d15c2ad41e0540f0d8a84",
+    "ExtensionPrinciple/Proofs/CollarTimeMonotonicity.lean": "bd59486d018c3c098cfe210e4d68411b22b3cb241dd8f750d7b4c8df8431e3b7",
+    "ExtensionPrinciple/Proofs/CollarRayGeometry.lean": "2fb642084f533efdf06be10a43914d9e6b4060f270d518859016b7aa410ba726",
+    "ExtensionPrinciple/Proofs/CollarSharpArrival.lean": "c2318067da1fb55f5d157c5a5331c83a91ae383ece0606960b3a9736b591293a",
+    "ExtensionPrinciple/Proofs/CollarCoefficientKernel.lean": "578ac4c8561ca25fed819a2de0b0af0d06ed98947e081ee50e0cdc1dfdf7683c",
+    "ExtensionPrinciple/Proofs/CollarCoefficientBudget.lean": "50fc478dd8a2fcf6e83c9d4e2b8dc66dbe0ab20061ccefdaa2c5fcb0f739affa",
+    "ExtensionPrinciple/Proofs/CollarDeficitRegularity.lean": "21bb28cd55f97341f81062048356d2cb6fc213b24c60c5480d002919661f8bf9",
+    "ExtensionPrinciple/Proofs/CollarForcingBudget.lean": "00e8f43fc4b231e2077400f3c0725b08e42254a15c1f7cca5e92eac70f1eef92",
+    "ExtensionPrinciple/Proofs/CollarDeficitBound.lean": "5db6cf4541ca7ae54061d31cf733ffdcc5d5f651233d43fdf671907e4bc8a15b",
+    "ExtensionPrinciple/Proofs/Collar.lean": "d6b10980585f11fb550bcf3fc034e7753a019d733580dc43f27ec1cbd313b015",
+    "ExtensionPrinciple/Proofs/SidewaysWavePotential.lean": "6bd0695a868b9eca283f39ae148bf6761affbcc1f60b641559366f01a1602e61",
+    "ExtensionPrinciple/Proofs/SidewaysIncomingWave.lean": "7248893fb044270184dcbd1ca25e4670a802809e20e69707d99b0eab6e1aea4a",
+    "ExtensionPrinciple/Proofs/SidewaysWaveIntegral.lean": "4dc96416dd069a32a05dcac331e9d8862de0bda96519df4db98f57cd8f58f30d",
+    "ExtensionPrinciple/Proofs/SidewaysTimeTriangle.lean": "fcde469074680746c887915ff052357b0577bc74c1540bf77241fc88247acea8",
+    "ExtensionPrinciple/Proofs/SidewaysSourceRegion.lean": "02a920307615fba1acbec4dfed9e77f7fbae676d49f0b6a1bef6188e601733f5",
+    "ExtensionPrinciple/Proofs/SidewaysVolterraOperator.lean": "393dc7b53323c7203a33e13fa06247f779623956d9a19ea7aa6bed42b0a47983",
+    "ExtensionPrinciple/Proofs/SidewaysSourceCompactness.lean": "b5325f6a8544749703d2061c6a89d4098cf094cbb1e7e24b3682b3c99a8d1c70",
+    "ExtensionPrinciple/Proofs/SidewaysStoppedChart.lean": "f11af83fd226c8811d601a1821402c2e2311cdf36fe385c5e455137d1f107446",
+    "ExtensionPrinciple/Proofs/SidewaysNormalizedFields.lean": "058c13be903c2a4c4d780ebe4bcd61b5c302673bbc2fb674076a55b2ff7ac2d8",
+    "ExtensionPrinciple/Proofs/SidewaysVolterraBudget.lean": "a0281ec3402d109409bca86aae3f13aa6a2f158e59ceb455e80ef47ab1568765",
+    "ExtensionPrinciple/Proofs/SidewaysChartFirstDerivatives.lean": "d2ab5cc6206b24a94bd74efdcc6e496f1c114670ca68258ab3743ce19651d1a3",
+    "ExtensionPrinciple/Proofs/SidewaysChartWaveLaws.lean": "06c8721cf03ff43ae68be8e2a024ca1fe75ade8e5b01676a58f412db9f19e3e2",
+    "ExtensionPrinciple/Proofs/SidewaysChartDerivativeContinuity.lean": "320f3c5313431774429d9f233674a905e6223a997d53376b201586002cabeffb",
+    "ExtensionPrinciple/Proofs/SidewaysVolterraIterates.lean": "7656f18c2739f95f34dd6a4f6f1dc8d582fb48bcb73eb96dbe5b3c229a40a711",
+    "ExtensionPrinciple/Proofs/SidewaysChartWaveIntegral.lean": "b8f609c4c53eb5de999ab9165941b61e2b07a989dfe2bab1fa51fef3d55c2bf0",
+    "ExtensionPrinciple/Proofs/SidewaysChartBoundary.lean": "029a7c997d10a7f71f219e518ebe9114cabe918981e4f73365a84b7cdf04fa7c",
+    "ExtensionPrinciple/Proofs/SidewaysChartVolterraIdentity.lean": "76e531959c0bfcc9127643431866337b7dc483ce2bac56bd8f0d5f7d1214be51",
+    "ExtensionPrinciple/Proofs/SidewaysVolterraOrder.lean": "fc275542dc4ee313790cecb227f22e41d4dce5b16f7cf2f90b66919cc9c230d7",
+    "ExtensionPrinciple/Proofs/SidewaysVolterraDecay.lean": "ac582710170dec473050d0e7588c9947f344ef8751724f7f9e853e0ee8e54f49",
+    "ExtensionPrinciple/Proofs/SidewaysVolterraComparison.lean": "88e1f50547d8333e628d9fdbdeed5b47c54faac6adf36096d1a9a10dc2afbc0e",
+    "ExtensionPrinciple/Proofs/SidewaysChartRatesContinuity.lean": "ef8544718ae642d75e80602034fe451640d4b061d57dbe6fc11871f884aefd8c",
+    "ExtensionPrinciple/Proofs/SidewaysChartComparison.lean": "a4eb8c22e68dc92dc7d2aec82d7497c249e57a752a1589fade6dfac9040e2434",
+    "ExtensionPrinciple/Proofs/SidewaysChartOutgoingIntegral.lean": "26a5acdf918ba5ddae71a1aa6ee485006050a2e2b0f8b472b644129aca694d9d",
+    "ExtensionPrinciple/Proofs/SidewaysChartRadialComparison.lean": "691e9e6e29335d077982300518ff1a73ae9205c39b9c322a0044f9667240ce52",
+    "ExtensionPrinciple/Proofs/SidewaysChartRateBound.lean": "d50ff22dde7d56be192022b383ccc97ad350f70242f03194e31c7f8bd5209dd2",
+    "ExtensionPrinciple/Proofs/SidewaysWeightedEnergy.lean": "36585dcaa2799820c18fd8861fce7059743f7a03caee4c6a727a4de0b224a210",
+    "ExtensionPrinciple/Proofs/SidewaysBoundaryObservation.lean": "25e8942fb55cb7b79e4b534f80b3c01450094f48c8f11fb03924dc5e2e033f57",
+    "ExtensionPrinciple/Proofs/SidewaysChartMass.lean": "49840b56864eab74c377d25a812ef14fe8013ca7acdebd0c9616ef9cae6708c9",
+    "ExtensionPrinciple/Proofs/SidewaysChartEnergy.lean": "f78e6c186be46f0b621f56f2b17bc9e6355964e2d3b54eb63d7faa7b8592ff54",
+    "ExtensionPrinciple/Proofs/SidewaysRadiusIntegral.lean": "3e04e0828703924e6eb7bac04cc6cdf2ce05b75beb2fd6cf85cd45ceff8b1207",
+    "ExtensionPrinciple/Proofs/SidewaysChartMassIntegral.lean": "0e01cd8235eb8ddb56824ec54be5635d3be20ce6df7a22873a7ca337d2eaf5b5",
+    "ExtensionPrinciple/Proofs/SidewaysChartRadiusIntegral.lean": "aa92d8b340289de9b70fa599e448f8de54b79b67820fd1d2b9745a38547a89c9",
+    "ExtensionPrinciple/Proofs/SidewaysMassPointwise.lean": "19b13f74bb1afb32c463d1d303d6e65b77dbe4b03d4cb21da2752162c5c77164",
+    "ExtensionPrinciple/Proofs/SidewaysChartMassDensity.lean": "ffbd2c622334f34d927fd47937aa89c88267bbe3ba6c276d7919c48fea22d55a",
+    "ExtensionPrinciple/Proofs/SidewaysChartEndpoints.lean": "4db0a555bc8b4f34bf18019364f0020f93463dc087846fffffe2fc0e2e4bca11",
+    "ExtensionPrinciple/Proofs/SidewaysChartSliceContinuity.lean": "dcedfa137a11952269e2091c0b79581e8e714e7008230b2cfbf2ecc7f6d8fc67",
+    "ExtensionPrinciple/Proofs/SidewaysMassIntegration.lean": "4e5d6ecc52db2f51f2b4b2700d24696d17ba893c8b7e1d30b7347a6f62d7c462",
+    "ExtensionPrinciple/Proofs/SidewaysChartDensitySliceContinuity.lean": "88c7cbfd43d122a9c8e10b08ea7fd8d143e57a6d687c2ca763786ac3816f9c1f",
+    "ExtensionPrinciple/Proofs/SidewaysChartMassBound.lean": "45cdb4b8ca83fc4790216fa3542ff0bf1fc36edeae691a4b4f782907baef0eb6",
+    "ExtensionPrinciple/Proofs/SidewaysComparison.lean": "0f642ad4d0830baa620ac9f4bd02b0c9e7f2806d71a6dfc657dd8bcb45f2d885",
+    "ExtensionPrinciple/Proofs/ThresholdIntegralCauchySchwarz.lean": "785f2b38d6cf717684ba87719d3ea7980ad0c8759d7145296d3c2cb40d43425c",
+    "ExtensionPrinciple/Proofs/ThresholdObservationEnergyBudget.lean": "e896bde246f56e64c69cd1b4eaff75e385b74a84c0dc1cb91a8c40e8ecbad551",
+    "ExtensionPrinciple/Proofs/ThresholdBoundaryIntegral.lean": "0bf076874fc59636ef06bf25e4f8acb3f8448f9c77f9d1e0fde1026a0d51a41e",
+    "ExtensionPrinciple/Proofs/ThresholdBoundaryForcing.lean": "745e2e8c2c791fa889426cf0ee626b97bf35b4e7b5ef21bab454d29949cea09b",
+    "ExtensionPrinciple/Proofs/CylinderSourceNormalization.lean": "7558fedc1a2a994ad8e112288c249b4b54eafa8370a83fecd385aee08f9c7c08",
+    "ExtensionPrinciple/Proofs/ThresholdRayRadiusStop.lean": "b0702eb57329b635ab60fe913fb5ef78286ec60a96e049a17bef986c574e3172",
+    "ExtensionPrinciple/Proofs/CylinderIntegralTranslation.lean": "1e72614f4acd875ce58e8ef313275806e2418f33b739670d01464a14c29ca27c",
+    "ExtensionPrinciple/Proofs/ThresholdLargeScalarAlgebra.lean": "2eab39f57fce0895c300975ab4f36d22bb0fe50b91dcb8413087f25a52d5d8a4",
+    "ExtensionPrinciple/Proofs/CylinderGeometryTranslation.lean": "cd1b2c60c4c5bf657ec247f628d1b7425f7fcf8e09f4e71c80120200649fd5c3",
+    "ExtensionPrinciple/Proofs/ThresholdLargeScalarComparison.lean": "7793ccc406381fef81d5d83b63c73ea21cb89a7afb73ed88d710534ae0d7cb09",
+    "ExtensionPrinciple/Proofs/CylinderGeometryNormalization.lean": "6103ee01d177f36e4a0c4f59709804e41fe2e73f2f708d48c86959dd2cf03421",
+    "ExtensionPrinciple/Proofs/ScalarSignReversal.lean": "f5a95bc00b224be6c8439090af35a43e5e39e18118d02dd36391e4c1a0b35db5",
+    "ExtensionPrinciple/Proofs/ThresholdSmallScalarIntegral.lean": "bd141ffc087d5902a75a1a9ed0d86c7e74fee6f629924fa8997f5a09a1b3e0a6",
+    "ExtensionPrinciple/Proofs/ThresholdFluxSquare.lean": "b8f1351dd7010a7b1e7fab9bffd30fee658987fa3ad10550beab8d77c2e33214",
+    "ExtensionPrinciple/Proofs/ThresholdAbsoluteScalarComparison.lean": "bc4786d6a3c78c41fb7559016358bf7b63f563c9f0491c47999ea6d145236383",
+    "ExtensionPrinciple/Proofs/ThresholdBoundaryFluxChart.lean": "b92caa630ccf312dbedb5551cfb5f9599156df12dfdbac2c00dbdcd4c4285558",
+    "ExtensionPrinciple/Proofs/ThresholdCollarKernelBound.lean": "43fccb90ae68af5e8d96f5936ca80794af2f22e0d6cb0c6c954dbd90e2cd5894",
+    "ExtensionPrinciple/Proofs/ThresholdCollarGap.lean": "97bfde6d93a5f5e53403d27a8454ad8b6e08872fb064d11e8317f5b6201e4811",
+    "ExtensionPrinciple/Proofs/ThresholdSmallScalarFlux.lean": "c88e974d7ca04b450954b243ab872b52e5eb0e513331f2d2a91d5714311de05a",
+    "ExtensionPrinciple/Proofs/ThresholdExponentScale.lean": "17b26fd26663ae47c56203d40af7713d37b06b748ffa0de5ce6efcc103e63771",
+    "ExtensionPrinciple/Proofs/ThresholdCollarLogBudget.lean": "17e452849f7086e3087958f1093482d9c761459138aa535d709aaade59b1bdd4",
+    "ExtensionPrinciple/Proofs/ThresholdSmallScalarObservation.lean": "cc1b684060ea087637cf714046b63a6bfb73a1f091b76feb2870da84b17c14ef",
+    "ExtensionPrinciple/Proofs/ThresholdDeficitScale.lean": "31fad9acbbad8a4484e43873568e9a6dd556280d3075682aa6a15eac6e7bbe6f",
+    "ExtensionPrinciple/Proofs/ThresholdCollarArrivalBudget.lean": "2032b5b7f41996193362d16dfeff3805e314708c89a24e5f2a4745f9b3ceb48d",
+    "ExtensionPrinciple/Proofs/ThresholdObservationConstants.lean": "5f1e98d9bcf0c986fd6888d57171474d5083d891f2c7d2af35b27f5ae510d8ff",
+    "ExtensionPrinciple/Proofs/ThresholdPreliminaryFlux.lean": "79b28d217ed991ebc171423741ff8dc8f4889a4cee9c40aec5a626aa690c1bb1",
+    "ExtensionPrinciple/Proofs/ThresholdDurationOrder.lean": "a665f8a9a21e0ea6140507783ca0a435a64550b191f10b246ec05be52c8c6002",
+    "ExtensionPrinciple/Proofs/ThresholdOriginalObservation.lean": "e30dcfffbc29a9cf4ebad7971c9180b7f30762e24834a1435a4ec24c028946c6",
+    "ExtensionPrinciple/Proofs/ThresholdDomainObservation.lean": "2eccafe97726fd8783237e82d7d4b56736f5ce0069f61bb7ec95430a9bf19374",
+    "ExtensionPrinciple/Proofs/ThresholdScaleOrderCore.lean": "c448154175c71e33e9e18a5b9494bd6e7b7224935e9f824ce8bdd6dd78f81e85",
+    "ExtensionPrinciple/Proofs/ThresholdQuantitativeOrders.lean": "c3fb19ce7fa839454854573a50434c9bdb068588ca32127d9ad2b99f965b1d7d",
+    "ExtensionPrinciple/Proofs/ThresholdObservation.lean": "67ab85fe6e108e296b4c9e1e1ff5d9a2e118057bfb7434af01fee7254fd9367e",
+    "ExtensionPrinciple/Proofs/TerminalConeMonotonicity.lean": "957b3bf15dee0339fa8f23b94d1377e25f2388512a0c6e8b33940f8fa5eeb2aa",
+    "ExtensionPrinciple/Proofs/TerminalRadiusLimit.lean": "bb130f4b1d14e4fbe6930f371fcc2591e443afdbf2267b0fac117e3dc2e37092",
+    "ExtensionPrinciple/Proofs/TerminalConeIntegrability.lean": "b35a12e70b2fed88f8da6fb4f6abf568a4fa892c9ba1c3e2ac7533edddf54e83",
+    "ExtensionPrinciple/Proofs/ShrinkingIntervalIntegral.lean": "45464ef13be6a0faeb431eccdbf60069758df6cfe761383700bb908f2309e9a2",
+    "ExtensionPrinciple/Proofs/TerminalAnnulusAlgebra.lean": "f39763a095699859a1bf9c3239beb7f1711de2a902ade36aed392cc75d619804",
+    "ExtensionPrinciple/Proofs/TerminalDensityLower.lean": "477ccacced422bac58af3af9b0c8dbbca78f552f2bf9426129d19ace1e6e974a",
+    "ExtensionPrinciple/Proofs/TerminalConeReciprocalRadius.lean": "ae696e8824dbdc3859df16a6392793bd8d60aa9cda2e636e538553af3a25caa7",
+    "ExtensionPrinciple/Proofs/TerminalAnnulusGeometry.lean": "91682b1c90532756437550fb1936b4de3873c296e8569346e5218494470cf596",
+    "ExtensionPrinciple/Proofs/TerminalAnnulusLower.lean": "4b5e4d0f3cd690c4204e9704cd33b0f1a1d6f340a5b3bdd599e8d9a241027e54",
+    "ExtensionPrinciple/Proofs/TerminalMassRatioLimit.lean": "bf5993ec8761a109e04f5cac9d8f6d9dfeb235ef0ce5eefc94053bbf3f1864bc",
+    "ExtensionPrinciple/Proofs/TerminalConeConsequences.lean": "05c40ffb9a2ed33794d1e677fd22ffbeaf61bdc0a2d1ba5eadd9c21b80287627",
+    "ExtensionPrinciple/Proofs/TerminalCone.lean": "25c991b5563902940251a27ab38f9559aa644847b535ce34f8a2ce9287884b7f",
+    "ExtensionPrinciple/Proofs/DecayFailureThreshold.lean": "07dddce99ecccb6f45e73f753c5f621b0c41ca1adb83e79da63ebbf8123988af",
+    "ExtensionPrinciple/Proofs/RadiusEnvelopeBounds.lean": "46162bc2ca60b74303045eb746566bf07edb5ef7fc68c308acacb8c9a92e324a",
+    "ExtensionPrinciple/Proofs/LateConeSmallness.lean": "10db1f209609d7c39037b2c4a227bcd8629857c6924d89fb4f76d8fc42b64aec",
+    "ExtensionPrinciple/Proofs/RadiusEnvelopeDecay.lean": "e70f132b09f4b807473a9e3042676c31b786522f6e14e1cfa427fa54cba3a74a",
+    "ExtensionPrinciple/Proofs/BadPointFuturePersistence.lean": "a72d1fca91fd59d6f807c709e76bdb0ccbc68d2c3ad5ba5da988e5a4c50403c1",
+    "ExtensionPrinciple/Proofs/RadiusEnvelopeRightContinuity.lean": "407350b71682afb9806417ca81ac93d950b01040691ff4c4e5b75df2bc379605",
+    "ExtensionPrinciple/Proofs/DyadicLongIntervals.lean": "57ded17d3d5febbbe03696078ee4ab4a73e648f2481af6fe13533f679ec0415d",
+    "ExtensionPrinciple/Proofs/BadPointLargerRadius.lean": "404d5a4ef3c55a78062e726db87bc7e08c76f1b8ee040c426f334b2e8bb8b322",
+    "ExtensionPrinciple/Proofs/RadiusEnvelopeExterior.lean": "8cfb889f0385f986f058f64aa4e4aab6b46de8ea9eee8aecea607d8a6b59530e",
+    "ExtensionPrinciple/Proofs/RightContinuousThresholdCrossing.lean": "bfaaf3971a99d917a9e4ef350b7c0e1f19d2cba70cd3662d7d5a0abef21e9951",
+    "ExtensionPrinciple/Proofs/EnvelopeCrossingExistence.lean": "495fce72aa87e4cf7424f6668949f85a67a270f83d6c15bad6755f57a47c890e",
+    "ExtensionPrinciple/Proofs/EnvelopeFirstCrossing.lean": "81bb05d82c518438fd0207fc0055aa6aa91a98683e93e0d4714bff0ea32c85ea",
+    "ExtensionPrinciple/Proofs/EnvelopeCrossingOrder.lean": "173bf843e98a61653356f9199a48cf6b9734156ffff8f37fe72b5c051e5cae96",
+    "ExtensionPrinciple/Proofs/DyadicRadiusCalculus.lean": "e8c62ca5f2429c10df31be4de63387a6352812107d2d0dcb6c64c2a981893ba2",
+    "ExtensionPrinciple/Proofs/DyadicCrossingBasics.lean": "bc28d43fad7c937d8457c0a6ae4f952e7bcca0b312112e09acd8949d8544ad12",
+    "ExtensionPrinciple/Proofs/DyadicCrossingLimit.lean": "51dc0d39fed8cb63bec1ec2d8ee6a2231a746934ede8c53e5eb9fbaafca24cb9",
+    "ExtensionPrinciple/Proofs/EnvelopeCrossingMassBound.lean": "6ae04149d9d320167f47d2e446ddab7f891fab8ece2e1ccafd8eef3895a169f1",
+    "ExtensionPrinciple/Proofs/BoundaryDurationLower.lean": "7ac67e589483c4d6d4c2fdd5a331c758c633fb681eb69ad23c41ab39a3284e00",
+    "ExtensionPrinciple/Proofs/DyadicCrossingRatioLimit.lean": "040af642ec707fc8766747299eaa606f07998005e3dc28857d8dac33eed51531",
+    "ExtensionPrinciple/Proofs/DyadicCrossings.lean": "c2f87c1c4decf39934d19ebcf4868b931c947143bc72195bbb8517bbdd53ad4b",
+    "ExtensionPrinciple/Proofs/BoundaryTimeLevel.lean": "68d88204ae9e42ede710edd89da145d986a7accfcf7cb2f936e85c7d23aad36b",
+    "ExtensionPrinciple/Proofs/DyadicCylinderHighMass.lean": "1583d6053e34619944d33d01733bcecb2106e35ab7016ec232b3b6c838ad7f88",
+    "ExtensionPrinciple/Proofs/DyadicCylinderSelection.lean": "8b31e73021ac38ca9d71a36e5deda98afdb0433d0b7bc2b0af98a7393a91922d",
+    "ExtensionPrinciple/Proofs/BoundaryClockPartition.lean": "2866535332caa3a3c77f4d88e74fcd0d55270fb03afe411b0531c2c932456b1a",
+    "ExtensionPrinciple/Proofs/BoundaryClockBudget.lean": "4ad7b2d778aad821d1ee4e6ad0ec45a97541356981cb189e83ca3ca240d99f8a",
+    "ExtensionPrinciple/Proofs/DurationBudgetPartition.lean": "efa01ea67c103a4defcdad88bcf67fed8167fb652aad5d6be1ac306cf68ec056",
+    "ExtensionPrinciple/Proofs/LongCylinder.lean": "6ca876bd6919780014d7a8705f01543e53fdca9db17883a7072d563c0440bd80",
+    "ExtensionPrinciple/Proofs/CylinderSelection.lean": "1607519a37f26b8987f324455adf6dabdba1e8f435f53c1ece4a1a643ce7fada",
+    "ExtensionPrinciple/Proofs/BoundaryAlphaRatioDerivative.lean": "81fc7ce871dbc4ebe4eff8b6da6458e662af2606218484a3086e59502f3bd58c",
+    "ExtensionPrinciple/Proofs/SmallObservationInitialScalar.lean": "648c1811113fad051a2d49097a806a1fa5096efde868f460ba1f1328c3bd4fb1",
+    "ExtensionPrinciple/Proofs/SmallExteriorForcingBound.lean": "3bc536677cb45c6b73b9ed80e8938f99a01b38c93c5857be513c7e630ba26e22",
+    "ExtensionPrinciple/Proofs/SquareObservationEnergyBound.lean": "8c1b4a277791c0bb891d17030282e026ee32e8eb5fec01fb268d03498d18f761",
+    "ExtensionPrinciple/Proofs/SmallMassInitialEnergyBound.lean": "3c6de4c30120ea06a9a0f89697ba6d009b5bde94689210b9d3dd10f685c57645",
+    "ExtensionPrinciple/Proofs/SmallObservationEnergyControl.lean": "34e03c17f21eb193ff0b3f1ae9b63c94417b9fbd14d11ce00c85604f61767c01",
+    "ExtensionPrinciple/Proofs/SmallObservationInitialEnergy.lean": "a1d934f9bb31c6d8f611c58fa2cf7ec2945ba770315f9fbf2ea2e11b35796ac9",
+    "ExtensionPrinciple/Proofs/SmallExteriorRayIntegral.lean": "bc272061edcc62097a0a7ec26ee3bbf57a33984cde58123f9988a1627eef7bd1",
+    "ExtensionPrinciple/Proofs/IncomingGeometryRadiusLower.lean": "5ccf69629158db8b108684d0f4c5d297ed15b1a0196279aba4b12ed73beb16bd",
+    "ExtensionPrinciple/Proofs/IncomingSubsegmentRadiusWeights.lean": "b70d1290d779357d5bd71e2878a23e52b46cb9aef2f2fd95844e82a48216adb9",
+    "ExtensionPrinciple/Proofs/SmallObservationEnergyBounds.lean": "1f70a7057b18215231c7651bfbee8b30e4942d7788d5e566c74a1933798c3568",
+    "ExtensionPrinciple/Proofs/SubintervalSquareObservation.lean": "b621a29a37c52134af428613abee0bea31c4616a6a7d9fab0462bd4196efc011",
+    "ExtensionPrinciple/Proofs/SmallObservationInteriorMass.lean": "edef58bf9e8bd7fcb643b64c76b419595494c42ac10b782ba9b737322b244413",
+    "ExtensionPrinciple/Proofs/SmallObservationPrimitiveBound.lean": "dd24d3a409aef54b805ac17014819d04700a94973c8916fb8d6960fda23988bf",
+    "ExtensionPrinciple/Proofs/SmallExteriorForceIntegralBound.lean": "fc1a891107cdcbd12256bcc6619d4ec35338aec3d19c1cd03378d8a685bf3b1b",
+    "ExtensionPrinciple/Proofs/ClosedIntervalPrimitiveDerivative.lean": "ad30d83f0b2a6a8af717e5f607338cae327ae30915c58ffb0d45e201c351c595",
+    "ExtensionPrinciple/Proofs/SmallObservationBoundaryCoefficient.lean": "62ff53811c95bfff2289a7c84dc7b1d491fa9cecfc43de1dc04fae2fc8a7f30f",
+    "ExtensionPrinciple/Proofs/SmallExteriorWeightedAlphaBound.lean": "0088a54a256978816599c62df09444046905bb822ed585c3f75fb9833ab57b1e",
+    "ExtensionPrinciple/Proofs/SmallObservationAxisSlope.lean": "7c6cdcaa33b3f23ca41282ba0d057f9d30829903673b3c8cda175f3d3858740e",
+    "ExtensionPrinciple/Proofs/MovingEndpointSquareIntegral.lean": "900fcf59c940005c0d60fad425822827f06aac9d4a33e8199fc8c300c5e1b0a4",
+    "ExtensionPrinciple/Proofs/SmallExteriorCylinderRays.lean": "bb5ebbec9234469b73c9a16ad3b4085d5da131997ddb5fa68b3d2242dc48863a",
+    "ExtensionPrinciple/Proofs/SmallObservationChargeEstimate.lean": "80b5183f193e105e5fab311a5281114002b86eb4d9dcd5ef04542dc75c4113c2",
+    "ExtensionPrinciple/Proofs/SmallExteriorBoundaryAlpha.lean": "a5f0e1c53e65615d04888ee726ddeef8d6254702721e568c4fcb072f06a1f5ca",
+    "ExtensionPrinciple/Proofs/SmallObservationSetup.lean": "a7ff9cc7599fdd5d065eda9e55070755893b72dde4317c2ee436c2cf6be452ce",
+    "ExtensionPrinciple/Proofs/SmallMassWeakMargin.lean": "8be92909bd6f5bcd31e7f79f6764447c839a47652a820bb14608c098db3e405b",
+    "ExtensionPrinciple/Proofs/SmallMassOutgoingLapse.lean": "0ebca4dfb2d8c088ea638cc5cc5b1be6ca262d21568f5b2c39589a9854b1eda4",
+    "ExtensionPrinciple/Proofs/SmallExteriorBoundaryDerivative.lean": "d8e9eba2cbd51195ed93913e7642038b1817c34ee3945d054275d175f6cb24d2",
+    "ExtensionPrinciple/Proofs/SmallMassIncomingWeightDerivative.lean": "5b1a628499a2a0a93602ce2d405328a44eff6a279c81dae5726abecbd7487438",
+    "ExtensionPrinciple/Proofs/SmallMassIncomingLapse.lean": "6777d6494d8a7e52b27d891102b5154db35fbf47a4bd4e72eedf92e3bc04159b",
+    "ExtensionPrinciple/Proofs/DerivativeTotalVariation.lean": "46308057f9b432af422153076fdec6b988416806a6b848ed33b92f3f85c54102",
+    "ExtensionPrinciple/Proofs/SmallExteriorChartDerivative.lean": "ef115474f621950a2d927c202caaf6c465e777506553505b583487ca09de7098",
+    "ExtensionPrinciple/Proofs/SmallMassWeakChartRates.lean": "b82b8def0c69dabb0bb69e31b5cc82bdde982e29d911b49387415d296027f086",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraRegion.lean": "6d9a8d96f5d88dd2c5137acefbf4ec55ffd60c142ebcb5dc3d23f51492dcdf67",
+    "ExtensionPrinciple/Proofs/CylinderCoordinateInverseMonotonicity.lean": "1ef416f5514c07823593bf67a56736ab5825fc0dfd335bc67cd9695dbf4b2fac",
+    "ExtensionPrinciple/Proofs/SmallExteriorVariation.lean": "e7239da17733e8ca98e93393d67b530e1606bc14535977139385296eba3e1d85",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraInvariance.lean": "a7db0839ba54cf33df442fc1f9e54b93099632e63b1ead7d9af4fc320e0f7123",
+    "ExtensionPrinciple/Proofs/SmallMassWeakRadiusGrowth.lean": "fe78d0fa109a601995f11917d79d8d52cb1f0876c6eb8626e8b45da2b25aad9d",
+    "ExtensionPrinciple/Proofs/SmallMassWeakPotential.lean": "aee1c8dfa669ef41046550475cf9a3fadc38cd94381aaa911edff494f0e76584",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraRegularity.lean": "a2a829cb8607048eb96818e812fa762a99b0121baf04b0d1e928d3124f515662",
+    "ExtensionPrinciple/Proofs/WeightedVolterraPowerIntegrals.lean": "517fbd469e01786832cd51da3c9005b0a47639164fa28235fad5bdc8fbe02c9c",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraNonempty.lean": "159be4087b16ba711095e0946fb6c75738ab476a78127e5bdf4d2b5110ece31f",
+    "ExtensionPrinciple/Proofs/WeightedRadiusPrimitive.lean": "e63e91817f1d5d0af16c039d8ecf9d2f5a06319feb7001bb0cb2ba64ff56a805",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraCompact.lean": "dfce4c7fa30b39b6bd68408ec79ab35649e99d68b9f9533f5f838d24a841a13b",
+    "ExtensionPrinciple/Proofs/WeightedVolterraAgeComparison.lean": "799a12378be20195a0f1e80786e270e4fb7d6872e20ee202b8810efb4abdd406",
+    "ExtensionPrinciple/Proofs/ClosedRegionVolterraContinuity.lean": "0c1ded87721b3c5ee9a75b25b692dff4b9310dbe5c44f204bbbbd7eaa7a2ee77",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraRadialIntegral.lean": "b9880ebf6488a349bdbb98edac9a19361061aca8dbfa038e7aae845e7bf456bb",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraOperatorContinuity.lean": "0bde2387961f3145fc015701be01a5e916ec7e64240a4be4f8407499e32b3503",
+    "ExtensionPrinciple/Proofs/SmallNormResolvent.lean": "0595ea57702237bd69b9fdaf95c8fba63bc3d60013ff7fdd1a516e1499a9f7e7",
+    "ExtensionPrinciple/Proofs/ClosedRegionInnerContinuity.lean": "f6e4a0474d4822d1dcd069b86d11cd3f4500314ef6079abf64fb467c877ca624",
+    "ExtensionPrinciple/Proofs/SmallMassWeightedVolterra.lean": "0d90e9aab3c3885c92ff64c1ebf10118a3166048ac5fc061f0fe5b3e6f124fa9",
+    "ExtensionPrinciple/Proofs/ClosedRegionContinuousExtension.lean": "7fabbdb0ccdbac91f822a0fc58193656c386c1f56a1614d9fa625421e6f5f4a2",
+    "ExtensionPrinciple/Proofs/ClosedRegionVolterraLinearity.lean": "1651cb5b069ba6d513c9d52aafb1097dd9dbfc9d9b9c137fbc1ec4801711b774",
+    "ExtensionPrinciple/Proofs/SmallMassWeightedVolterraMap.lean": "38fa68081ac1a96de120146d8cade3ed84c77aff3cfe4dde6060a79beff3b43b",
+    "ExtensionPrinciple/Proofs/ClosedRegionVolterraOrder.lean": "f04bf73eb82eb1d146c889c3e71dde7536cbd37ef4a2eb386c667e99c2e776c1",
+    "ExtensionPrinciple/Proofs/ClosedRegionVolterraCongruence.lean": "38a87130c45d3e66042b4a66fb6f71bf755d2a26b4a81e10c96e571ed66bc1e7",
+    "ExtensionPrinciple/Proofs/SmallMassWeightedVolterraDomination.lean": "6739b9f1eed8aa03185812e375e40160a1e8cbd437548c43f815e2f3e7ee1094",
+    "ExtensionPrinciple/Proofs/SmallMassWeightedVolterraPointwiseNorm.lean": "b8e502ca4166f9d3406ed47d31de89b29ee04e6f04104d4de51cce07c05cbdcc",
+    "ExtensionPrinciple/Proofs/SmallMassWeightedVolterraLinearity.lean": "a45853f4c3b509a61d4dceb1645d25d0fab25cc3cf543b84e0444c17bd8dbcfa",
+    "ExtensionPrinciple/Proofs/SmallMassWeightedVolterraNorm.lean": "cf60aacab16c8946670b4a786f06236c6d0bb5ebc8ad74478204b8b1554f17ae",
+    "ExtensionPrinciple/Proofs/SmallMassWeightedVolterraLinearOperator.lean": "71d6a69245b63cae44c4a08fde97d0a55049409e5f0ca247d818ecf0f55cdf11",
+    "ExtensionPrinciple/Proofs/SmallNormPositiveResolvent.lean": "92c5e25c55c2bbfefe8cb570f1af59322ac6bce1c195290d64880264150f9cba",
+    "ExtensionPrinciple/Proofs/SmallMassWeightedVolterraResolvent.lean": "6d1db9c99a5babfd0b3b2c5cc5bdcdd5dd66b772735a7a76ce7c3df5103fa95a",
+    "ExtensionPrinciple/Proofs/SmallMassWeightedVolterraPositivity.lean": "50b46c5339f90e9986de112abf0a3f07cf2460f1452a38490f062211f1f8d665",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraUnitSolution.lean": "e0a48926cbe85e69e99ec5a2a627544d874f649623c1c31e7de94bc95b921c54",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraUnitResolvent.lean": "995b7d5fbaea36c30b0a388cda6d1a7b2808bb56832bb6d4832272f64829ef30",
+    "ExtensionPrinciple/Proofs/WeightedVolterraAgeMoment.lean": "1bc2830274c3f3bd995ee8e0ad6a76ac5049c9a52ba9e9bcb2dfaf07e05720e9",
+    "ExtensionPrinciple/Proofs/ContinuousVolterraOutgoingDerivative.lean": "7773332c4e9891631acb390211ac8f79a120147c1d785e110ed89d80f6f04660",
+    "ExtensionPrinciple/Proofs/WeightedVolterraRadiusAgeMoment.lean": "edee5a6973f0a8ca98a12fa410fe9def7f209ad03c88f141470fcae46503bcfb",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraAgeMoment.lean": "8c0adaf8c37e3fddef0979fbd0310f25d683f199f3da7e7510152df796d533c6",
+    "ExtensionPrinciple/Proofs/ContinuousVolterraTriangleSwap.lean": "b2be397253ceacfd5154ce1a3b3ef00506c8883583962e802fd5b7c9d038841f",
+    "ExtensionPrinciple/Proofs/ClosedRegionVolterraOutgoingDerivative.lean": "9315ca9f47f188387a33ad0c8cb0c3ed774bb07debfffe68e1b2711ea4aa1a82",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingDerivative.lean": "99025db433e278b369f0ec3337dee9254828bdd550ca1288134b6156de553c11",
+    "ExtensionPrinciple/Proofs/ContinuousVolterraIncomingDerivative.lean": "7c64c4b3d4502b847b6977ef048030d362ac992d6d3d21725378605d3a106e65",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingEstimate.lean": "df7a1843f3c31c6c6d88f5585cb7f5e3a2eacddd9e7b266d7db49e0d98069dcd",
+    "ExtensionPrinciple/Proofs/ClosedRegionVolterraIncomingDerivative.lean": "8b136d5565075089d236f5c2dff31041a1d6d55231392906ba9ea34e45db34ff",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingDerivative.lean": "1f5e339182d0a51c21011bb8320723f013be96f8e953ebc1d9399d41ffbe430f",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingEstimate.lean": "213d34137a3305d09ff205d7c6e5aa9737c89c85f3af02ec481febdca5d2e65d",
+    "ExtensionPrinciple/Proofs/ClosedCoordinatePullbackDerivative.lean": "1260d2497d750ed5cb99bfafc95034d8c077ae99bd25b0c11c1a910b3503cf75",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraRadialDerivative.lean": "45e84bc808269f6e6d5ff1415832164674e5752ce64f4ef8d5ff3f878eedf5bc",
+    "ExtensionPrinciple/Proofs/CylinderRadialCoordinateCalculus.lean": "b70f936f4244b915dc68b5a4e237ebe69429a8713cf47ae7b878884cd4f3c1fd",
+    "ExtensionPrinciple/Proofs/ClosedIntervalDerivativeEnergy.lean": "e6a3ae673d5d759b960ea5c795c03f1cc6a95875dc13e0b89ebf0ef7881c4337",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraRadialEstimate.lean": "ac3d682f3f59edc0159992c79b32b451bf1fe61b68fcbb19021cca2e2db08a23",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraAnnulusCoverage.lean": "cfbd3965de2b0f8e8a335e8b71a04ca0a98cb3a706030fac1527c7b032bdff61",
+    "ExtensionPrinciple/Proofs/SmallObservationChargeIncrement.lean": "eaef813454ff7359aecc6f60afe85b9d0990c8c6597db3d5b51f0d8f2ea5f1c5",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraDerivativeContinuity.lean": "5aa76fd68eb6d6be7f9ed39322f2dbba72bcb08e616c3ac98699e1f1a02045b6",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraWaveIntegral.lean": "68dfaa98fe9928f4eb6372d798c0acee9b2cfc3d9e312eab4ad972558089f14f",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraSourceIdentity.lean": "ae753cc8b2bd93302670de6f15b324041f744965d0258cfc5725fe74d24de847",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraChargeIdentity.lean": "9c230421bdf330b69f1cba9e974bddacf0b4ff000d3bfb7988d6a5deb7ac6d7f",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraBoundaryContinuity.lean": "c6196523852811cb954e9110fe717a9350aa4ea6cf6b5e45f521104ae3005dc3",
+    "ExtensionPrinciple/Proofs/ClosedRegionVolterraRemainderEquation.lean": "9b9735f9fd8fe32a27825c5d50c782dcd8be266b26bf5461909d1c95cbd89773",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraRemainder.lean": "f0c4cc2be098fb8610ec62a8137bd280a0ba81871ca4be2d85a1917827710ef7",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraPrimitiveForcing.lean": "65c35b8f6be600fc57ea992d290b15f9f27b2bfedc14970514e1c0db91681b5a",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraRemainderEquation.lean": "29a679bd69a531f649f620e9230893c31566ed2feda015fa630ef336772afbf6",
+    "ExtensionPrinciple/Proofs/ClosedRegionVolterraAbsoluteBound.lean": "6d58a88973dfdfdacdd80faf152cc91c03007b343ae7159f71c53f75981ca109",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraChargeForcing.lean": "1fac972536837b5635e987121930abb8033c9df1723b0b7153b41849536680a9",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraRemainderForcingBound.lean": "30e2dd23c4d7b0423e0576dfddc0425cb4a9d4b334a1ee1bcef8ec840e42416c",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraWeightConjugacy.lean": "a0facd4dccf341e0fc7fc1b1c3310e7f74e4ea6684bb4cef6a9d18963b0af507",
+    "ExtensionPrinciple/Proofs/SmallNormResidualBound.lean": "6e5c9764d1983c3803850722c3cf4c9d98335aa5d192d39da6c107c32c2bc101",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingWaveIntegral.lean": "ea41a570bdc14c6a94ffa5f5be330ec5aa167b129990fbcdbbba7486cf1c9eed",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraRemainderResidualNorm.lean": "4472ae0013884d89dcf1886e0166e441f7a36b9a0d8b79a31722a60571e2e748",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraRemainderBound.lean": "0ed446b0912e05dbab2e5e959f38454b75152f0b2f190c297d7a2a82fc84525b",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraRemainderScale.lean": "576d0d475c9aa49b5d3628ce4545b752c22e543480bab3267ecfbd351da1699a",
+    "ExtensionPrinciple/Proofs/WeightedVolterraCubicAgeMoment.lean": "b5d2859b55732b000d4e988a3525e5fd6f1bcbc3290e199b3c1bf06986993d57",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraCubicAgeMoment.lean": "6a5bc7aae273411955d023c86a3d558cfea23860e2e0e0f914acaf041fec7867",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingScalarDerivative.lean": "5fa78c97700e98b33ff2b0ab1853c85329d7108869c6c90b4e4de63591ee4b65",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingScalarDerivative.lean": "de387e97f6ef50fcf19940b8c36d23259d5653c7719dd6f99769d6ff211e3fb9",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraColumnPower.lean": "636272029994727d7f6510a8f958aad43b84b098914e957098660cf41f0f4f9b",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingErrorIdentity.lean": "294b82a8f2a4e194f2fbdeb0ad233e169dfddff7da92a984b8a2d700bbfc0132",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingErrorIdentity.lean": "7e9a8f624fe5b25bdf4957ed1a6497b12ca7f2926438c8db57b271a759233a0a",
+    "ExtensionPrinciple/Proofs/ClosedIntervalPositiveKernelDomination.lean": "22a01875a46f74653c37dca6d277814ea104837033bf0ab93756652e0c0b1e09",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingWeightedKernel.lean": "d77fadbc0455c35e3126b7b57186d82e9e6634f1e2fe3c82e01708f0654d423f",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraScalarRadialValue.lean": "722a5ff73ec154efeddba194f85ac6839de084a5bc007ce066758e7a2dc9124f",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingAgeMoment.lean": "8f1c4d0530ed34fb55d211805b337487106dab9132f124a1cb1241501737cc1d",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingDomination.lean": "c556ebc1330fc153a2f01b9a4430f48bb3118a02e4da194ffea0da0a227b1208",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingPrimitiveBound.lean": "4dee96d76a4a0be55357d91dc649e3d197750b16b0ef4e7c54722f9184e9f60d",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingChargeBound.lean": "0eb9af6d44ed589a81ab938cd972b1f8d380b6a56c2f0570067df6a3a72c1f2c",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingRemainderBound.lean": "012714481c96507974615aae3940a0433355d6e76a8a507642451dcbe0650744",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingDomination.lean": "611d311b96e95ed0b05cd0fa3f6ac00330fbeeef9fbf4fb0d04cba38c6be38c1",
+    "ExtensionPrinciple/Proofs/SmallMassPowerAbsorption.lean": "b22ed57ad8993fd5efa3dafc8d18a073ec4f320d985fd5cacdec1ebea654eff8",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingPrimitiveBound.lean": "9c2323df67ead94c33ee3d909a0435ff37a2931adbf38d73035ad2a5feead521",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingRemainderAbsorption.lean": "9e67274bdf334a2e6781d1cbe86c3113571a9c9614ed71ab956b3688bc810535",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingRemainderBound.lean": "b0d9d175c0db5999a3d6ed1254ddcbaab3ddfd8c7e0dc81cfe0741070929a815",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingErrorBound.lean": "6c4a7857c1baad58502b72bd53e1ec4a768229693348de67a32fca07cee4cd1c",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingRemainderAbsorption.lean": "c31cc0acf986a368de55cc0943d0c9fc52c7cc201893a4da59961b07ca65d51d",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingRadialError.lean": "b9ae39ec3fa7c8771815055391812e34f181521672fb48de90c5d5b36210765e",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingErrorBound.lean": "39ee11ca5313866c1670e7acafa67f0924b7d25b034c4a132834febb03f272cb",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingRadialDecomposition.lean": "0b1506c810897d5d48cc7ca9db45b58f2af7f6951ee90fad2409c1496bba5e11",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingDerivativeError.lean": "81d949f18638928ce23750e61a371975397114808b1e32ea7fb9d55ac2358a33",
+    "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingDecomposition.lean": "9f64236170c1ce488d22ef9723d5d5c76fe1b36aa19c3f5a41ddd9a6294018c1",
+    "ExtensionPrinciple/Proofs/SmallMassVolterra.lean": "f286b3c1bd02df66bfc9fa12412cb1fb7ca9abed6884406b28594ecf7a65507a"
+  },
+  "accepted_P13_packets": [
+    {
+      "packet": "P13a",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_weak_margin"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassWeakMargin.lean": "8be92909bd6f5bcd31e7f79f6764447c839a47652a820bb14608c098db3e405b"
+      },
+      "evidence_sha256": "21883f2f3adebaa7fc427581aca7bb0d321eac08d9b4644d484d1b5e33921d8d"
+    },
+    {
+      "packet": "P13aa",
+      "exports": [
+        "ExtensionPrinciple.Proofs.closedRegion_sidewaysVolterraOperator_congr"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/ClosedRegionVolterraCongruence.lean": "38a87130c45d3e66042b4a66fb6f71bf755d2a26b4a81e10c96e571ed66bc1e7"
+      },
+      "evidence_sha256": "39717c842684eb83b74a72a627641077d0c2a04f8c9605109a2dcf9f22138ae5"
+    },
+    {
+      "packet": "P13ab",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_weighted_volterra_domination"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassWeightedVolterraDomination.lean": "6739b9f1eed8aa03185812e375e40160a1e8cbd437548c43f815e2f3e7ee1094"
+      },
+      "evidence_sha256": "3efb23b2cac7654b5d12423acf54268ce81077b7c0b768bb2ab4aa0c9dca65d7"
+    },
+    {
+      "packet": "P13ac",
+      "exports": [
+        "ExtensionPrinciple.Proofs.smallMassWeightedVolterraContinuousMap_add",
+        "ExtensionPrinciple.Proofs.smallMassWeightedVolterraContinuousMap_smul"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassWeightedVolterraLinearity.lean": "a45853f4c3b509a61d4dceb1645d25d0fab25cc3cf543b84e0444c17bd8dbcfa"
+      },
+      "evidence_sha256": "7731890cf82234d973178003859149e8f53c1eabd5db3779399de8b781e8652a"
+    },
+    {
+      "packet": "P13ad",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassWeightedVolterraContinuousMap_pointwise_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassWeightedVolterraPointwiseNorm.lean": "b8e502ca4166f9d3406ed47d31de89b29ee04e6f04104d4de51cce07c05cbdcc"
+      },
+      "evidence_sha256": "36f9e914ff062ee6a4c827622008fc98b7bcd7f09f48dec3a215172a912ed5c3"
+    },
+    {
+      "packet": "P13ae",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassWeightedVolterraContinuousMap_norm_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassWeightedVolterraNorm.lean": "cf60aacab16c8946670b4a786f06236c6d0bb5ebc8ad74478204b8b1554f17ae"
+      },
+      "evidence_sha256": "3e6801ee41874c0948edc3e3d5d637e95d18be7e5669359f279f86ec717c8f9a"
+    },
+    {
+      "packet": "P13af",
+      "exports": [
+        "ExtensionPrinciple.Proofs.smallMassWeightedVolterraLinearOperator",
+        "ExtensionPrinciple.Proofs.smallMassWeightedVolterraLinearOperator_apply",
+        "ExtensionPrinciple.Proofs.smallMassWeightedVolterraLinearOperator_norm_le"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassWeightedVolterraLinearOperator.lean": "71d6a69245b63cae44c4a08fde97d0a55049409e5f0ca247d818ecf0f55cdf11"
+      },
+      "evidence_sha256": "db1844276153c18959f2fd6e42ec8543ea1a0f27c84a6cc1f3045d22448d0210"
+    },
+    {
+      "packet": "P13ag",
+      "exports": [
+        "ExtensionPrinciple.Proofs.smallNorm_positive_resolvent_exists_unique"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallNormPositiveResolvent.lean": "92c5e25c55c2bbfefe8cb570f1af59322ac6bce1c195290d64880264150f9cba"
+      },
+      "evidence_sha256": "8e85279768a3bdd00af8ff1ed4d30d9c090998a2b5162345516691ee7b80ea91"
+    },
+    {
+      "packet": "P13ah",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassWeightedVolterraContinuousMap_nonneg"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassWeightedVolterraPositivity.lean": "50b46c5339f90e9986de112abf0a3f07cf2460f1452a38490f062211f1f8d665"
+      },
+      "evidence_sha256": "c73a57baa2807a8674424ff6595eae6e1cf257a023422bef039401ebbfeab25e"
+    },
+    {
+      "packet": "P13ai",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassWeightedVolterra_resolvent_exists_unique"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassWeightedVolterraResolvent.lean": "6d1db9c99a5babfd0b3b2c5cc5bdcdd5dd66b772735a7a76ce7c3df5103fa95a"
+      },
+      "evidence_sha256": "e8032792152a727282c7718a1f0cbff4a2a43b146573d78cf560903b0aaaf0eb"
+    },
+    {
+      "packet": "P13aj",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterra_unit_solution_exists_unique"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraUnitSolution.lean": "e0a48926cbe85e69e99ec5a2a627544d874f649623c1c31e7de94bc95b921c54"
+      },
+      "evidence_sha256": "8940801d809a264b184fc7057988fe01601b7eefb566a3cacec6d35155c9621c"
+    },
+    {
+      "packet": "P13ak",
+      "exports": [
+        "ExtensionPrinciple.Proofs.weightedVolterra_finite_age_moment_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/WeightedVolterraAgeMoment.lean": "1bc2830274c3f3bd995ee8e0ad6a76ac5049c9a52ba9e9bcb2dfaf07e05720e9"
+      },
+      "evidence_sha256": "540eeabc2d9326fa2e445b24b54f07b78b6b274d43b9b038a66075f3f9fe2383"
+    },
+    {
+      "packet": "P13al",
+      "exports": [
+        "ExtensionPrinciple.Proofs.smallMassVolterraUnitResolvent",
+        "ExtensionPrinciple.Proofs.smallMassVolterraUnitResolvent_spec"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraUnitResolvent.lean": "995b7d5fbaea36c30b0a388cda6d1a7b2808bb56832bb6d4832272f64829ef30"
+      },
+      "evidence_sha256": "7de2e2b544331441880584d66d51c8155eb1c6f982a6796622edae2460eee826"
+    },
+    {
+      "packet": "P13am",
+      "exports": [
+        "ExtensionPrinciple.Proofs.continuous_sidewaysVolterraOperator_hasDerivAt_outgoing"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/ContinuousVolterraOutgoingDerivative.lean": "7773332c4e9891631acb390211ac8f79a120147c1d785e110ed89d80f6f04660"
+      },
+      "evidence_sha256": "6f61e464162e3109bcde206ef5875119d597fc350952485e3f74ea83c06a4c49"
+    },
+    {
+      "packet": "P13an",
+      "exports": [
+        "ExtensionPrinciple.Proofs.continuous_volterra_triangle_swap"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/ContinuousVolterraTriangleSwap.lean": "b2be397253ceacfd5154ce1a3b3ef00506c8883583962e802fd5b7c9d038841f"
+      },
+      "evidence_sha256": "dd6816a48c2f72af790a1173f2896c480acda5fca84d15eccc81924164c632d4"
+    },
+    {
+      "packet": "P13ao",
+      "exports": [
+        "ExtensionPrinciple.Proofs.weightedVolterra_radius_age_moment_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/WeightedVolterraRadiusAgeMoment.lean": "edee5a6973f0a8ca98a12fa410fe9def7f209ad03c88f141470fcae46503bcfb"
+      },
+      "evidence_sha256": "1a5dfc16ccbce22846c0944405bfe16557396d8cd0c29dd6180f1c712dff2110"
+    },
+    {
+      "packet": "P13ap",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_age_moment_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraAgeMoment.lean": "8c0adaf8c37e3fddef0979fbd0310f25d683f199f3da7e7510152df796d533c6"
+      },
+      "evidence_sha256": "1a02f5c84f22f7daf2c3506e36aba0525c7d297667d38827e84c425d40b1c1f1"
+    },
+    {
+      "packet": "P13aq",
+      "exports": [
+        "ExtensionPrinciple.Proofs.closedRegion_volterra_solution_outgoing_derivative"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/ClosedRegionVolterraOutgoingDerivative.lean": "9315ca9f47f188387a33ad0c8cb0c3ed774bb07debfffe68e1b2711ea4aa1a82"
+      },
+      "evidence_sha256": "8297eeb5b6a67950fb17faa5b00e4cc3997791bc5046cd1b33675fed4d505b21"
+    },
+    {
+      "packet": "P13ar",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraUnitResolvent_outgoing_derivative"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingDerivative.lean": "99025db433e278b369f0ec3337dee9254828bdd550ca1288134b6156de553c11"
+      },
+      "evidence_sha256": "d72466e354a3685cad950461bd8489f19ab910b3faee6d0da791a48e1b2cbf18"
+    },
+    {
+      "packet": "P13as",
+      "exports": [
+        "ExtensionPrinciple.Proofs.continuous_sidewaysVolterraOperator_hasDerivWithinAt_incoming"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/ContinuousVolterraIncomingDerivative.lean": "7c64c4b3d4502b847b6977ef048030d362ac992d6d3d21725378605d3a106e65"
+      },
+      "evidence_sha256": "9f3af15d26b7a089e1bcc0a6b17c91dfe636aa98761678427aec087f8c28155f"
+    },
+    {
+      "packet": "P13at",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_outgoing_resolvent_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingEstimate.lean": "df7a1843f3c31c6c6d88f5585cb7f5e3a2eacddd9e7b266d7db49e0d98069dcd"
+      },
+      "evidence_sha256": "3f2fadc341ee368083c9e2edbf8cdb1d587beb24f1ee63522e4af6e03af8ca38"
+    },
+    {
+      "packet": "P13au",
+      "exports": [
+        "ExtensionPrinciple.Proofs.closedRegion_volterra_solution_incoming_derivative"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/ClosedRegionVolterraIncomingDerivative.lean": "8b136d5565075089d236f5c2dff31041a1d6d55231392906ba9ea34e45db34ff"
+      },
+      "evidence_sha256": "0797f3f8f486d72a35b6fd5cd99e632ac8f4e872f504ffb21c252b6c05534c83"
+    },
+    {
+      "packet": "P13av",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraUnitResolvent_incoming_derivative"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingDerivative.lean": "1f5e339182d0a51c21011bb8320723f013be96f8e953ebc1d9399d41ffbe430f"
+      },
+      "evidence_sha256": "d775f1446fd9fa8db83991e4eacb322414033b5856209304bdfdffe8b5b7d4ba"
+    },
+    {
+      "packet": "P13aw",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_incoming_resolvent_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingEstimate.lean": "213d34137a3305d09ff205d7c6e5aa9737c89c85f3af02ec481febdca5d2e65d"
+      },
+      "evidence_sha256": "31682691bdb793ad774730c4127a5e42b0d821f0a11b554759ea41f67b6aa82a"
+    },
+    {
+      "packet": "P13ax",
+      "exports": [
+        "ExtensionPrinciple.Proofs.closedIntervalCoordinateInverse_pullback_derivative"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/ClosedCoordinatePullbackDerivative.lean": "1260d2497d750ed5cb99bfafc95034d8c077ae99bd25b0c11c1a910b3503cf75"
+      },
+      "evidence_sha256": "a9028a768de58f1f37454432a8c8bdad4fa4c1efd2101f69141bb28461994389"
+    },
+    {
+      "packet": "P13ay",
+      "exports": [
+        "ExtensionPrinciple.Proofs.radiusCylinder_chart_radial_coordinate_calculus"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/CylinderRadialCoordinateCalculus.lean": "b70f936f4244b915dc68b5a4e237ebe69429a8713cf47ae7b878884cd4f3c1fd"
+      },
+      "evidence_sha256": "b9a9db0eb6384e1ab536d7fadff053608c49ccfd8edba0503f7feb8d64cf76ef"
+    },
+    {
+      "packet": "P13az",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraUnitResolvent_radial_derivative"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraRadialDerivative.lean": "45e84bc808269f6e6d5ff1415832164674e5752ce64f4ef8d5ff3f878eedf5bc"
+      },
+      "evidence_sha256": "221d504dd53352d8cbc5a8c81dc49504e17a8e58b73fa2b1efb4909b72a21413"
+    },
+    {
+      "packet": "P13b",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_normalizedLapse_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassOutgoingLapse.lean": "0ebca4dfb2d8c088ea638cc5cc5b1be6ca262d21568f5b2c39589a9854b1eda4"
+      },
+      "evidence_sha256": "6844a5d9b5a8b0826862f434e37c4a3c97535c445c2512614841125e3973caa7"
+    },
+    {
+      "packet": "P13ba",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_radial_resolvent_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraRadialEstimate.lean": "ac3d682f3f59edc0159992c79b32b451bf1fe61b68fcbb19021cca2e2db08a23"
+      },
+      "evidence_sha256": "2a011ad0388be4246574ab73b695a3413c4fe39be831bda3c0fa378ca7e17a2b"
+    },
+    {
+      "packet": "P13bb",
+      "exports": [
+        "ExtensionPrinciple.Proofs.closedInterval_derivative_energy_increment"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/ClosedIntervalDerivativeEnergy.lean": "e6a3ae673d5d759b960ea5c795c03f1cc6a95875dc13e0b89ebf0ef7881c4337"
+      },
+      "evidence_sha256": "92c799428315c207203393ad5f8694284885d9a892966239a9bf8f854b55996d"
+    },
+    {
+      "packet": "P13bc",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_radiusCylinder_boundaryCoefficient_increment"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallObservationChargeIncrement.lean": "eaef813454ff7359aecc6f60afe85b9d0990c8c6597db3d5b51f0d8f2ea5f1c5"
+      },
+      "evidence_sha256": "3bbaed01f5c1518b72d3886bd8ec842f1a3431684c5c2fac392b8bac585105f7"
+    },
+    {
+      "packet": "P13bd",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_annulus_coverage"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraAnnulusCoverage.lean": "cfbd3965de2b0f8e8a335e8b71a04ca0a98cb3a706030fac1527c7b032bdff61"
+      },
+      "evidence_sha256": "b3d76567f4ab549f4c1075e2c10d0a5564375217dbfb5a979185870087ad0e12"
+    },
+    {
+      "packet": "P13be",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_firstDerivatives_continuousOn"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraDerivativeContinuity.lean": "5aa76fd68eb6d6be7f9ed39322f2dbba72bcb08e616c3ac98699e1f1a02045b6"
+      },
+      "evidence_sha256": "46d5a85967afb8dbb5652878140a69942663f5e7fd4feaf6ce48d852a06e7bb1"
+    },
+    {
+      "packet": "P13bf",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_S_integral"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraWaveIntegral.lean": "68dfaa98fe9928f4eb6372d798c0acee9b2cfc3d9e312eab4ad972558089f14f"
+      },
+      "evidence_sha256": "554f4aa8f2dd8b43c1cae18f9c81284d4817f55cbcd10deb4ef0dafaa476a62c"
+    },
+    {
+      "packet": "P13bg",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_volterra_identity"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraSourceIdentity.lean": "ae753cc8b2bd93302670de6f15b324041f744965d0258cfc5725fe74d24de847"
+      },
+      "evidence_sha256": "0c173a17dc89e9cb117e4bd8de9bea4b36308f662369229f68ee1693f95571f0"
+    },
+    {
+      "packet": "P13bh",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_boundaryCoefficient_identity"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraChargeIdentity.lean": "9c230421bdf330b69f1cba9e974bddacf0b4ff000d3bfb7988d6a5deb7ac6d7f"
+      },
+      "evidence_sha256": "77880adf228ba388d8202aea2d303964762b0f64daafb1b4e612cf7101494ccc"
+    },
+    {
+      "packet": "P13bi",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_charge_and_radialPrimitive_continuousOn"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraBoundaryContinuity.lean": "c6196523852811cb954e9110fe717a9350aa4ea6cf6b5e45f521104ae3005dc3"
+      },
+      "evidence_sha256": "a1bc4a5588c62599e96af98c6f8edfe59ca832eb2a1aacbef204b2b629840771"
+    },
+    {
+      "packet": "P13bj",
+      "exports": [
+        "ExtensionPrinciple.Proofs.closedRegion_volterra_remainder_equation"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/ClosedRegionVolterraRemainderEquation.lean": "9b9735f9fd8fe32a27825c5d50c782dcd8be266b26bf5461909d1c95cbd89773"
+      },
+      "evidence_sha256": "ef18659e2ea9406263b715f8f019b549b2803e749e7e4ff9cf032f09f64cd2da"
+    },
+    {
+      "packet": "P13bk",
+      "exports": [
+        "ExtensionPrinciple.Proofs.smallMassVolterraRemainder",
+        "ExtensionPrinciple.Proofs.smallMassVolterraRemainder_apply"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraRemainder.lean": "f0c4cc2be098fb8610ec62a8137bd280a0ba81871ca4be2d85a1917827710ef7"
+      },
+      "evidence_sha256": "847c907533bdc0783b19b3b682a53b8c7a5f6e0968b612f20ba50ea3beb339f7"
+    },
+    {
+      "packet": "P13bl",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_remainder_equation"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraRemainderEquation.lean": "29a679bd69a531f649f620e9230893c31566ed2feda015fa630ef336772afbf6"
+      },
+      "evidence_sha256": "6ca26e96ef4d087502bbf092e36a9d5f7bcf1ecfa923e185c9eba04b092ee0b6"
+    },
+    {
+      "packet": "P13bm",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_primitive_forcing_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraPrimitiveForcing.lean": "65c35b8f6be600fc57ea992d290b15f9f27b2bfedc14970514e1c0db91681b5a"
+      },
+      "evidence_sha256": "6b8a729435318c99a2ed371be30453017f080d965f6044004c80faa0c8927bf2"
+    },
+    {
+      "packet": "P13bn",
+      "exports": [
+        "ExtensionPrinciple.Proofs.closedRegion_sidewaysVolterraOperator_abs_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/ClosedRegionVolterraAbsoluteBound.lean": "6d58a88973dfdfdacdd80faf152cc91c03007b343ae7159f71c53f75981ca109"
+      },
+      "evidence_sha256": "f7bb11ed16d77e3c0cc0cbeb90dd4a151f1a914ad5e28251101fe8f14002f1d4"
+    },
+    {
+      "packet": "P13bo",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_charge_forcing_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraChargeForcing.lean": "1fac972536837b5635e987121930abb8033c9df1723b0b7153b41849536680a9"
+      },
+      "evidence_sha256": "be356886d956563c030cd0f5a8531a8d7eb2ec3e0d4bb42579a842370899291b"
+    },
+    {
+      "packet": "P13bp",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_remainder_forcing_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraRemainderForcingBound.lean": "30e2dd23c4d7b0423e0576dfddc0425cb4a9d4b334a1ee1bcef8ec840e42416c"
+      },
+      "evidence_sha256": "ce720fd8ef1c788127dbe4abd13185e17c698de92b7043a8b61bdc0977acfa6c"
+    },
+    {
+      "packet": "P13bq",
+      "exports": [
+        "ExtensionPrinciple.Proofs.smallMassVolterraWeight",
+        "ExtensionPrinciple.Proofs.smallMassVolterraWeight_apply",
+        "ExtensionPrinciple.Proofs.smallMassWeightedVolterraContinuousMap_weight_conjugacy"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraWeightConjugacy.lean": "a0facd4dccf341e0fc7fc1b1c3310e7f74e4ea6684bb4cef6a9d18963b0af507"
+      },
+      "evidence_sha256": "6e910cd692136b2e926fd428fd712a7fb2ec0fec3283d30ab57bf8d7d7de79c7"
+    },
+    {
+      "packet": "P13br",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_remainder_residual_norm_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraRemainderResidualNorm.lean": "4472ae0013884d89dcf1886e0166e441f7a36b9a0d8b79a31722a60571e2e748"
+      },
+      "evidence_sha256": "19e7149bf7067b9076680a26d5746309fac1fab03c58556411c7b01d3c2dd020"
+    },
+    {
+      "packet": "P13bs",
+      "exports": [
+        "ExtensionPrinciple.Proofs.smallNorm_residual_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallNormResidualBound.lean": "6e5c9764d1983c3803850722c3cf4c9d98335aa5d192d39da6c107c32c2bc101"
+      },
+      "evidence_sha256": "18f699acf4d152bcad78e344d06656ddbb393a737c03142674c6ec5d69b8a8d9"
+    },
+    {
+      "packet": "P13bt",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_remainder_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraRemainderBound.lean": "0ed446b0912e05dbab2e5e959f38454b75152f0b2f190c297d7a2a82fc84525b"
+      },
+      "evidence_sha256": "1006e35adabf7760a40ffe6ff078ec5fd344fceeb5cd48a60ba59a5e8be7f90c"
+    },
+    {
+      "packet": "P13bu",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_T_integral"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingWaveIntegral.lean": "ea41a570bdc14c6a94ffa5f5be330ec5aa167b129990fbcdbbba7486cf1c9eed"
+      },
+      "evidence_sha256": "c84bac75c63ce0bc16f5101606a06d195fbd33448e6074908dcdb3ca74b5c06d"
+    },
+    {
+      "packet": "P13bv",
+      "exports": [
+        "ExtensionPrinciple.Proofs.smallMassVolterraRemainderConstant",
+        "ExtensionPrinciple.Proofs.smallMassVolterraRemainderConstant_pos",
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_remainder_source_scale"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraRemainderScale.lean": "576d0d475c9aa49b5d3628ce4545b752c22e543480bab3267ecfbd351da1699a"
+      },
+      "evidence_sha256": "faab812cc9a2af9cf87a0feab7fae96b533a0500ee93fd8ae19d180bdda26e12"
+    },
+    {
+      "packet": "P13bx",
+      "exports": [
+        "ExtensionPrinciple.Proofs.weightedVolterra_radius_cubic_age_moment_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/WeightedVolterraCubicAgeMoment.lean": "b5d2859b55732b000d4e988a3525e5fd6f1bcbc3290e199b3c1bf06986993d57"
+      },
+      "evidence_sha256": "6eb2099a7c3d6bfd621d349457fe24aeb8eed55263c313b46039917c2ab69cbc"
+    },
+    {
+      "packet": "P13by",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_shiftedScalar_radial_derivative"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingScalarDerivative.lean": "5fa78c97700e98b33ff2b0ab1853c85329d7108869c6c90b4e4de63591ee4b65"
+      },
+      "evidence_sha256": "d93179d7f287d96c7a02b1ee8768bc98bf88ea7f4daf3ec7e25f191debb21124"
+    },
+    {
+      "packet": "P13bz",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_cubic_age_moment_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraCubicAgeMoment.lean": "6a5bc7aae273411955d023c86a3d558cfea23860e2e0e0f914acaf041fec7867"
+      },
+      "evidence_sha256": "b08b52e45b3f935ee0ac8fc0e363f648880d56b13cdcc0c9db81284c7cddb820"
+    },
+    {
+      "packet": "P13c",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_collarIncomingLapse_weight_hasDerivWithinAt"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassIncomingWeightDerivative.lean": "5b1a628499a2a0a93602ce2d405328a44eff6a279c81dae5726abecbd7487438"
+      },
+      "evidence_sha256": "3ce173750139641f6b0dd608d9679b14415cb59a8c5c7a7a40b6f3ac2e22b6be"
+    },
+    {
+      "packet": "P13ca",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_shiftedBoundary_derivative_formula"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingScalarDerivative.lean": "de387e97f6ef50fcf19940b8c36d23259d5653c7719dd6f99769d6ff211e3fb9"
+      },
+      "evidence_sha256": "15682532bc48b275fd9e8d65717840c3b14428655f13ea163cdfe04ebffe6d32"
+    },
+    {
+      "packet": "P13cb",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_column_power_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraColumnPower.lean": "636272029994727d7f6510a8f958aad43b84b098914e957098660cf41f0f4f9b"
+      },
+      "evidence_sha256": "c8fbe266d99912cc6881a84bcc7eda9d2e5aa13b7d580eb0337c9ad715a35b5f"
+    },
+    {
+      "packet": "P13cc",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_incoming_error_identity"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingErrorIdentity.lean": "294b82a8f2a4e194f2fbdeb0ad233e169dfddff7da92a984b8a2d700bbfc0132"
+      },
+      "evidence_sha256": "3c8008d1ba279b46286b49557a8d72d264a2f8d5eb62fab459108a7aac82bfac"
+    },
+    {
+      "packet": "P13cd",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_incoming_weighted_kernel_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingWeightedKernel.lean": "d77fadbc0455c35e3126b7b57186d82e9e6634f1e2fe3c82e01708f0654d423f"
+      },
+      "evidence_sha256": "0a6ccfba73bef0a434364a47ec8f2c5ea6732b6308e2281342b3dfde3c1dcbd5"
+    },
+    {
+      "packet": "P13ce",
+      "exports": [
+        "ExtensionPrinciple.Proofs.closedInterval_positiveKernel_abs_integral_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/ClosedIntervalPositiveKernelDomination.lean": "22a01875a46f74653c37dca6d277814ea104837033bf0ab93756652e0c0b1e09"
+      },
+      "evidence_sha256": "efdaca694cb62e4fd7c8513d282028c4acf021b476d745487516012d47fc5fc3"
+    },
+    {
+      "packet": "P13cf",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_outgoing_error_identity"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingErrorIdentity.lean": "7e9a8f624fe5b25bdf4957ed1a6497b12ca7f2926438c8db57b271a759233a0a"
+      },
+      "evidence_sha256": "59a9142433761a14e760bc30fc311ef38624a9d0c85748564d968263b2bd1378"
+    },
+    {
+      "packet": "P13cg",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_scalar_radial_value"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraScalarRadialValue.lean": "722a5ff73ec154efeddba194f85ac6839de084a5bc007ce066758e7a2dc9124f"
+      },
+      "evidence_sha256": "d6ea8dfca8180f38e28f8e8742b3631cc5d7651a776ed2b8ac0a2ffb03083cac"
+    },
+    {
+      "packet": "P13ch",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_incoming_weighted_domination"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingDomination.lean": "c556ebc1330fc153a2f01b9a4430f48bb3118a02e4da194ffea0da0a227b1208"
+      },
+      "evidence_sha256": "4ca010c929d9c3f2a3b8a4c6338c77249e407cf0e041755b59dc095feda1d64e"
+    },
+    {
+      "packet": "P13ci",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_incoming_age_moment_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingAgeMoment.lean": "8f1c4d0530ed34fb55d211805b337487106dab9132f124a1cb1241501737cc1d"
+      },
+      "evidence_sha256": "f66e891f909577e2f7090f479cfc204918c16d44021b924cee0a685421802149"
+    },
+    {
+      "packet": "P13cj",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_incoming_primitive_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingPrimitiveBound.lean": "4dee96d76a4a0be55357d91dc649e3d197750b16b0ef4e7c54722f9184e9f60d"
+      },
+      "evidence_sha256": "92b1f8b9151ab3ce60e05da4d21bb856dc569625ade25c1e6299244c8280ad5a"
+    },
+    {
+      "packet": "P13ck",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_incoming_charge_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingChargeBound.lean": "0eb9af6d44ed589a81ab938cd972b1f8d380b6a56c2f0570067df6a3a72c1f2c"
+      },
+      "evidence_sha256": "56df1119675ba685d711f7182df4e72978589b37ba9d1829fa2ceff64b84509c"
+    },
+    {
+      "packet": "P13cl",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_incoming_remainder_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingRemainderBound.lean": "012714481c96507974615aae3940a0433355d6e76a8a507642451dcbe0650744"
+      },
+      "evidence_sha256": "ddd983e0272feac356cbb19f8dd801289724c0ccf767326b3b8f8ab0fb45d4a7"
+    },
+    {
+      "packet": "P13cm",
+      "exports": [
+        "ExtensionPrinciple.Proofs.smallMass_remainder_power_absorption"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassPowerAbsorption.lean": "b22ed57ad8993fd5efa3dafc8d18a073ec4f320d985fd5cacdec1ebea654eff8"
+      },
+      "evidence_sha256": "b6317135b1c08dbfd9af66cae31f5cd922f68aa0300571d69339dc0a7f95bfc0"
+    },
+    {
+      "packet": "P13cn",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_outgoing_weighted_domination"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingDomination.lean": "611d311b96e95ed0b05cd0fa3f6ac00330fbeeef9fbf4fb0d04cba38c6be38c1"
+      },
+      "evidence_sha256": "e702a875aa171c14109da5d126bcee2d4220b52714952c55e8ee74fe2e047bbb"
+    },
+    {
+      "packet": "P13co",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_incoming_remainder_absorbed"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingRemainderAbsorption.lean": "9e67274bdf334a2e6781d1cbe86c3113571a9c9614ed71ab956b3688bc810535"
+      },
+      "evidence_sha256": "72c7b143eee215118b784bcf5c259f2d118ff54d27bc0dd3aea4a61528d7e5f7"
+    },
+    {
+      "packet": "P13cp",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_outgoing_primitive_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingPrimitiveBound.lean": "9c2323df67ead94c33ee3d909a0435ff37a2931adbf38d73035ad2a5feead521"
+      },
+      "evidence_sha256": "b3c5fb12757ee71b909f529c594a132f5b72913682670eba61ce50b3da588361"
+    },
+    {
+      "packet": "P13cq",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_outgoing_remainder_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingRemainderBound.lean": "b0d9d175c0db5999a3d6ed1254ddcbaab3ddfd8c7e0dc81cfe0741070929a815"
+      },
+      "evidence_sha256": "6f48da5db8cd53f319906e4fdfaba777646c2471c86335d19845d2f3c6c763bf"
+    },
+    {
+      "packet": "P13cr",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_incoming_error_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingErrorBound.lean": "6c4a7857c1baad58502b72bd53e1ec4a768229693348de67a32fca07cee4cd1c"
+      },
+      "evidence_sha256": "95b92e065a6b14cb24a2f8f7820dee6ee3188e91e82c995fa4e448dd2f875419"
+    },
+    {
+      "packet": "P13cs",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_outgoing_remainder_absorbed"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingRemainderAbsorption.lean": "c31cc0acf986a368de55cc0943d0c9fc52c7cc201893a4da59961b07ca65d51d"
+      },
+      "evidence_sha256": "eef2da5bdaca779c752732b1ea23c592318d12261aa7338f7ad0af32713e86ed"
+    },
+    {
+      "packet": "P13ct",
+      "exports": [
+        "ExtensionPrinciple.Proofs.smallMassVolterraIncomingDerivativeConstant",
+        "ExtensionPrinciple.Proofs.smallMassVolterraIncomingDerivativeConstant_pos",
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_incoming_radial_error_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingRadialError.lean": "b9ae39ec3fa7c8771815055391812e34f181521672fb48de90c5d5b36210765e"
+      },
+      "evidence_sha256": "d6839702aec67dcfd98cfe795fa7b6ceef26d9e0b1a81b467239b8f394fd740c"
+    },
+    {
+      "packet": "P13cu",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_outgoing_error_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingErrorBound.lean": "39ee11ca5313866c1670e7acafa67f0924b7d25b034c4a132834febb03f272cb"
+      },
+      "evidence_sha256": "8782b7aa4541726bf8fbfc430b2869329d5f5ed098d707c39bc6da33605be9d4"
+    },
+    {
+      "packet": "P13cv",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_incoming_radial_decomposition"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingRadialDecomposition.lean": "0b1506c810897d5d48cc7ca9db45b58f2af7f6951ee90fad2409c1496bba5e11"
+      },
+      "evidence_sha256": "1fd79b0f9976a622999785b6a716ddc1210f8d932cc079a109336b3097f2aa03"
+    },
+    {
+      "packet": "P13cw",
+      "exports": [
+        "ExtensionPrinciple.Proofs.smallMassVolterraOutgoingErrorConstant",
+        "ExtensionPrinciple.Proofs.smallMassVolterraOutgoingErrorConstant_pos",
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_outgoing_derivative_error"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingDerivativeError.lean": "81d949f18638928ce23750e61a371975397114808b1e32ea7fb9d55ac2358a33"
+      },
+      "evidence_sha256": "c701ca3448bb9b154fbe542e3b386c5a8d01b84c084589b66efd81fe1e8a8ae6"
+    },
+    {
+      "packet": "P13cx",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_outgoing_decomposition"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingDecomposition.lean": "9f64236170c1ce488d22ef9723d5d5c76fe1b36aa19c3f5a41ddd9a6294018c1"
+      },
+      "evidence_sha256": "16089e4ac1e5f6b2b04f7dad46724774be8bf5ff8d1ba2973d4a25ffea478c14"
+    },
+    {
+      "packet": "P13cy",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterra_actual_data"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterra.lean": "f286b3c1bd02df66bfc9fa12412cb1fb7ca9abed6884406b28594ecf7a65507a"
+      },
+      "evidence_sha256": "fb2772a019a168e2d5cfc649c1bb0ad228ba0c86f38ddb163b4f670e15ea2602"
+    },
+    {
+      "packet": "P13d",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_incomingLapse_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassIncomingLapse.lean": "6777d6494d8a7e52b27d891102b5154db35fbf47a4bd4e72eedf92e3bc04159b"
+      },
+      "evidence_sha256": "8890365839cf5b8c688e8e901c0dbae03f5cdce2f1afbc9f48273df3c05c0624"
+    },
+    {
+      "packet": "P13e",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_weak_chart_rates"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassWeakChartRates.lean": "b82b8def0c69dabb0bb69e31b5cc82bdde982e29d911b49387415d296027f086"
+      },
+      "evidence_sha256": "fc12180345a19fac94e22f997f259db1ed43e136debc8e70704b3ba3a1e8cc6f"
+    },
+    {
+      "packet": "P13f",
+      "exports": [
+        "ExtensionPrinciple.Proofs.radiusCylinder_chartAxis_strictMonoOn"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraRegion.lean": "6d9a8d96f5d88dd2c5137acefbf4ec55ffd60c142ebcb5dc3d23f51492dcdf67"
+      },
+      "evidence_sha256": "cce5881c7af2cc31a7444ced38839a32a375b7172aa978c19c9ac3a62fda056d"
+    },
+    {
+      "packet": "P13g",
+      "exports": [
+        "ExtensionPrinciple.Proofs.radiusCylinder_coordinate_inverse_strictMonoOn"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/CylinderCoordinateInverseMonotonicity.lean": "1ef416f5514c07823593bf67a56736ab5825fc0dfd335bc67cd9695dbf4b2fac"
+      },
+      "evidence_sha256": "d46ad75ff1c098db8f841c16f6ec4c86522fe687ab27519a1fbde0c7e5df586d"
+    },
+    {
+      "packet": "P13h",
+      "exports": [
+        "ExtensionPrinciple.Proofs.smallMassVolterraRegion_integration_points"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraInvariance.lean": "a7db0839ba54cf33df442fc1f9e54b93099632e63b1ead7d9af4fc320e0f7123"
+      },
+      "evidence_sha256": "94d712fc0b59fcb32dd040c0c229c6727594b232c402659652ddce9a6f4b5151"
+    },
+    {
+      "packet": "P13i",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_weak_radius_growth"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassWeakRadiusGrowth.lean": "fe78d0fa109a601995f11917d79d8d52cb1f0876c6eb8626e8b45da2b25aad9d"
+      },
+      "evidence_sha256": "784a35b032cffc8537ca05681630d967b9066771aa74a7f3d13f5f2252d74235"
+    },
+    {
+      "packet": "P13j",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_fields_continuousOn"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraRegularity.lean": "a2a829cb8607048eb96818e812fa762a99b0121baf04b0d1e928d3124f515662"
+      },
+      "evidence_sha256": "a4799ed5230bcf2e98ee02d0faf3fb45f797a1716675d82185a3338c399230a8"
+    },
+    {
+      "packet": "P13k",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_weak_potential_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassWeakPotential.lean": "aee1c8dfa669ef41046550475cf9a3fadc38cd94381aaa911edff494f0e76584"
+      },
+      "evidence_sha256": "948ca119a899b147b6aaa6110bdfa959aeaa7804027dae43f697af674267f610"
+    },
+    {
+      "packet": "P13l",
+      "exports": [
+        "ExtensionPrinciple.Proofs.weightedVolterra_radial_power_integral",
+        "ExtensionPrinciple.Proofs.weightedVolterra_age_power_integral"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/WeightedVolterraPowerIntegrals.lean": "517fbd469e01786832cd51da3c9005b0a47639164fa28235fad5bdc8fbe02c9c"
+      },
+      "evidence_sha256": "6db9f86d36a89ff27920a82761b4a96161e3a124c18e61843fd5d6ff67541b57"
+    },
+    {
+      "packet": "P13m",
+      "exports": [
+        "ExtensionPrinciple.Proofs.intervalIntegral_weighted_radius_rpow"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/WeightedRadiusPrimitive.lean": "e63e91817f1d5d0af16c039d8ecf9d2f5a06319feb7001bb0cb2ba64ff56a805"
+      },
+      "evidence_sha256": "5387360372fd60fbf83ab4b767cf78c5f0bd56cfe93298ce0cfcde1fcd391849"
+    },
+    {
+      "packet": "P13n",
+      "exports": [
+        "ExtensionPrinciple.Proofs.smallMassVolterraRegion_nonempty"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraNonempty.lean": "159be4087b16ba711095e0946fb6c75738ab476a78127e5bdf4d2b5110ece31f"
+      },
+      "evidence_sha256": "406c5183f43e16e8fab6f226df7277e2ba460a1093ba04848fd12f42616c6b1d"
+    },
+    {
+      "packet": "P13o",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_radial_volterra_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraRadialIntegral.lean": "b9880ebf6488a349bdbb98edac9a19361061aca8dbfa038e7aae845e7bf456bb"
+      },
+      "evidence_sha256": "c7cecbf120c7986199e484b532bf76bf444cc35a383cf9055d2b7d1a5963a02b"
+    },
+    {
+      "packet": "P13p",
+      "exports": [
+        "ExtensionPrinciple.Proofs.smallMassVolterraRegion_isCompact"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraCompact.lean": "dfce4c7fa30b39b6bd68408ec79ab35649e99d68b9f9533f5f838d24a841a13b"
+      },
+      "evidence_sha256": "5ed6f1e911b8f12d0adbd24bda3a0cabafacd193900c09a1e399b01d3f2b550c"
+    },
+    {
+      "packet": "P13q",
+      "exports": [
+        "ExtensionPrinciple.Proofs.weightedVolterra_radius_age_comparison"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/WeightedVolterraAgeComparison.lean": "799a12378be20195a0f1e80786e270e4fb7d6872e20ee202b8810efb4abdd406"
+      },
+      "evidence_sha256": "be19cc6667209df212a8ef3337cfe54bf6f3ebbb840967819cced8d862e0b046"
+    },
+    {
+      "packet": "P13r",
+      "exports": [
+        "ExtensionPrinciple.Proofs.sidewaysVolterraOperator_continuousOn_closed_region"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/ClosedRegionVolterraContinuity.lean": "0c1ded87721b3c5ee9a75b25b692dff4b9310dbe5c44f204bbbbd7eaa7a2ee77"
+      },
+      "evidence_sha256": "a466110f94aa7416b240c4dec367e53821ed2b3bbf4838347fb2827c12bc8e39"
+    },
+    {
+      "packet": "P13s",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_smallMassVolterraOperator_continuousOn"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassVolterraOperatorContinuity.lean": "0bde2387961f3145fc015701be01a5e916ec7e64240a4be4f8407499e32b3503"
+      },
+      "evidence_sha256": "0fa43bbc58dae4fa0f5d9f304dd8c9e41f5072e27f56c5905d43911e2067d055"
+    },
+    {
+      "packet": "P13t",
+      "exports": [
+        "ExtensionPrinciple.Proofs.smallNorm_resolvent_exists_unique"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallNormResolvent.lean": "0595ea57702237bd69b9fdaf95c8fba63bc3d60013ff7fdd1a516e1499a9f7e7"
+      },
+      "evidence_sha256": "c23c9eb1c2eb021634909f96f335ae82dcdc9869b65bec9516f70680b1fb725f"
+    },
+    {
+      "packet": "P13u",
+      "exports": [
+        "ExtensionPrinciple.Proofs.closedRegion_inner_integral_continuousOn"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/ClosedRegionInnerContinuity.lean": "f6e4a0474d4822d1dcd069b86d11cd3f4500314ef6079abf64fb467c877ca624"
+      },
+      "evidence_sha256": "db9304819a910134e614f3d71e52035daa76538b7ce9ca5b23b3cabbbe60ae73"
+    },
+    {
+      "packet": "P13v",
+      "exports": [
+        "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_weighted_volterra_bound"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassWeightedVolterra.lean": "0d90e9aab3c3885c92ff64c1ebf10118a3166048ac5fc061f0fe5b3e6f124fa9"
+      },
+      "evidence_sha256": "6f062c5cc84f5b726923649edb4b48b6f588550468bcfdb94d7cf2b9e495b55b"
+    },
+    {
+      "packet": "P13w",
+      "exports": [
+        "ExtensionPrinciple.Proofs.closedRegionContinuousExtension_restrict_eq",
+        "ExtensionPrinciple.Proofs.closedRegionContinuousExtension_apply_eq"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/ClosedRegionContinuousExtension.lean": "7fabbdb0ccdbac91f822a0fc58193656c386c1f56a1614d9fa625421e6f5f4a2"
+      },
+      "evidence_sha256": "5ec68b906b59ffda22b8c30bf2a04ad31e23fe7cb93be59a74fd4d4ecdedeccf"
+    },
+    {
+      "packet": "P13x",
+      "exports": [
+        "ExtensionPrinciple.Proofs.closedRegion_sidewaysVolterraOperator_add",
+        "ExtensionPrinciple.Proofs.sidewaysVolterraOperator_const_mul"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/ClosedRegionVolterraLinearity.lean": "1651cb5b069ba6d513c9d52aafb1097dd9dbfc9d9b9c137fbc1ec4801711b774"
+      },
+      "evidence_sha256": "96ebdcc5b41257adaba8c3cdab7f2274ab0ada17f3274e8dacc3af5792c4062f"
+    },
+    {
+      "packet": "P13y",
+      "exports": [
+        "ExtensionPrinciple.Proofs.smallMassWeightedVolterraContinuousMap_apply"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/SmallMassWeightedVolterraMap.lean": "38fa68081ac1a96de120146d8cade3ed84c77aff3cfe4dde6060a79beff3b43b"
+      },
+      "evidence_sha256": "a1e4ec5fa1965f95e2401ef656bdbe0ffb4ebef772c943c2de4a8add6cb2a188"
+    },
+    {
+      "packet": "P13z",
+      "exports": [
+        "ExtensionPrinciple.Proofs.closedRegion_sidewaysVolterraOperator_mono",
+        "ExtensionPrinciple.Proofs.closedRegion_sidewaysVolterraOperator_nonneg"
+      ],
+      "modules": {
+        "ExtensionPrinciple/Proofs/ClosedRegionVolterraOrder.lean": "f04bf73eb82eb1d146c889c3e71dde7536cbd37ef4a2eb386c667e99c2e776c1"
+      },
+      "evidence_sha256": "87dfddec7fe7518693bb8b521ca86c89e831878c31767d7d6f63266b312ae644"
+    }
+  ],
+  "expanded_type_and_axiom_probe_sha256": "55e946625aa13cd6548260e1cb47e8785f903c5d6a02ee64c71ea304b573e17c",
+  "build": "PASS focused/direct and full 12-export expansion/axiom probe via scripts/lake.sh; all EXIT0",
+  "axioms": "PASS only propext, Classical.choice, Quot.sound for all accepted exports and integrated closure probe",
+  "independent_reviewer": "/root/packet_reviewer",
+  "independent_whole_node_audit": "PASS latest sole TeX1241-1374 and final fresh f286b3c1bd02df66bfc9fa12412cb1fb7ca9abed6884406b28594ecf7a65507a; complete coverage, expanded binder classification, no hidden premises",
+  "boundary": "Nonfrozen graph-node closure; no anchor or manifest edits. Local conditional small-observation cylinder branch only. Actual compact entered region, three weighted unique resolvents, W existence/uniqueness/spec/derivatives, internally proved age upper bounds, literal R identity/source scale, and original-integral incoming/outgoing errors. Nonempty helper radius conditions remain to be discharged in source branch. No BV black box proved and no frozen-root premise added."
+}

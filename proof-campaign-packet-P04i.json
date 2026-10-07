@@ -1,0 +1,21 @@
+{
+  "packet": "P04i",
+  "scope": [
+    "P04"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/ScalarLambdaComparison.lean",
+  "module_sha256": "7baefbbe00348efb0fa230605d8c58db69eb32629507d7929d9806385ab179e4",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.selectedWedge_logLambda_difference_bound"
+  ],
+  "source_lines": [
+    "611-630"
+  ],
+  "parent_build": "PASS direct worker, parent narrow target (21s), parent axiom probe via two-CPU wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS current exact hash",
+  "conditional_premises": "Rectangular theta bound is conditional internal bootstrap input; gauge discharges initial log difference; exact inverse-square integral supplies incoming estimate. No new root hypothesis."
+}

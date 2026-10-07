@@ -1,0 +1,22 @@
+{
+  "packet": "P21q",
+  "scope": [
+    "P21"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_firstCrossing_mass_bound"
+  ],
+  "source_lines": [
+    "1874-1879"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/EnvelopeCrossingMassBound.lean": "6ae04149d9d320167f47d2e446ddab7f891fab8ece2e1ccafd8eef3895a169f1"
+  },
+  "boundary": "At each actual regular crossing b\u22642M/\u03b5 follows from terminal mass continuity and the earlier envelope estimate; no envelope left-continuity premise."
+}

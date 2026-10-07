@@ -1,0 +1,22 @@
+{
+  "packet": "P14am",
+  "scope": [
+    "P14"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_smallMass_nested_boundary_observation_bound"
+  ],
+  "source_lines": [
+    "1460-1489"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassNestedBoundaryEnergy.lean": "5fd777f07d7ef896c4bcef6894582faff2c527f2142f58fb280ecc8e5022671a"
+  },
+  "boundary": "Actual nested observation integrated in the single outer-time chart; both lapse factors and internal continuity, trace, transport and duration-profile obligations proved; coefficient depends only on kappa and K."
+}

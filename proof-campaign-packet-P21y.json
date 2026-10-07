@@ -1,0 +1,22 @@
+{
+  "packet": "P21y",
+  "scope": [
+    "P21"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_clock_budget"
+  ],
+  "source_lines": [
+    "1893-1901"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/BoundaryClockBudget.lean": "4ad7b2d778aad821d1ee4e6ad0ec45a97541356981cb189e83ca3ca240d99f8a"
+  },
+  "boundary": "Conditional coordinate budget internally converted into strict actual boundary-clock budget; waiting point certified before future endpoint."
+}

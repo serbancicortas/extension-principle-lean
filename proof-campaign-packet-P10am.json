@@ -1,0 +1,22 @@
+{
+  "packet": "P10am",
+  "scope": [
+    "P10"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_stopped_chart_massDensity_slice_continuousOn"
+  ],
+  "source_lines": [
+    "1143-1148"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SidewaysChartDensitySliceContinuity.lean": "88c7cbfd43d122a9c8e10b08ea7fd8d143e57a6d687c2ca763786ac3816f9c1f"
+  },
+  "boundary": "Literal mass-density continuity is restricted to the certified final slice by explicitly typed composition. No extra estimate or premise."
+}

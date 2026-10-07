@@ -1,0 +1,22 @@
+{
+  "packet": "P17b3",
+  "scope": [
+    "P17"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.exists_interval_uniform_mesh"
+  ],
+  "source_lines": [
+    "1628-1651"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/monotonicity_writer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/IntervalUniformMesh.lean": "88fc42bff73fcabb19190504d499e1ebc245d6e18617468ab6d60a6b29497278"
+  },
+  "boundary": "Concrete affine uniform mesh derived by compact uniform continuity and Archimedean smallness, including singleton; approximation conditions internally discharged, not root premises."
+}

@@ -1,0 +1,23 @@
+{
+  "packet": "P11aa",
+  "scope": [
+    "P11"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.thresholdObservationDuration_log_growth"
+  ],
+  "source_lines": [
+    "1039-1043",
+    "1085-1090"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/ThresholdDurationOrder.lean": "a665f8a9a21e0ea6140507783ca0a435a64550b191f10b246ec05be52c8c6002"
+  },
+  "boundary": "Concrete delta/K-only duration order coefficient and exact logarithmic upper bound, independently of all cylinder/field data."
+}

@@ -1,0 +1,22 @@
+{
+  "packet": "P13ci",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_incoming_age_moment_bound"
+  ],
+  "source_lines": [
+    "1352-1366"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingAgeMoment.lean": "8f1c4d0530ed34fb55d211805b337487106dab9132f124a1cb1241501737cc1d"
+  },
+  "boundary": "Actual source incoming square-root age moment. All continuity, positive radius, potential positivity, and radius growth proved internally on certified Icc t s. Composition-normalized split focused/direct/exact expansion checks EXIT0, standard-only axioms, fresh independent byte source audit PASS. Whole P13 remains open."
+}

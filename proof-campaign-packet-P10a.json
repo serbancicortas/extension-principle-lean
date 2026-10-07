@@ -1,0 +1,26 @@
+{
+  "packet": "P10a",
+  "scope": [
+    "P10"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_sidewaysWavePotential0_continuousOn_original_offAxis",
+    "ExtensionPrinciple.Proofs.source_sidewaysWavePotential0_nonneg_original_offAxis",
+    "ExtensionPrinciple.Proofs.shiftedScalarOutgoingDerivative_eq_neg_sidewaysWavePotential0"
+  ],
+  "source_lines": [
+    "379-415",
+    "908-918",
+    "1107-1138"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SidewaysWavePotential.lean": "6bd0695a868b9eca283f39ae148bf6761affbcc1f60b641559366f01a1602e61"
+  },
+  "boundary": "Concrete original-coordinate potential C0/nonnegative and existing shifted mixed derivative; normalized positive chart-density transport remains internal and unproved, no new premise."
+}

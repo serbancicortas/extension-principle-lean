@@ -1,0 +1,27 @@
+{
+  "packet": "02b",
+  "scope": [
+    "P01"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/CharacteristicCalculus.lean",
+  "module_sha256": "f7bf6aa16abd871031cadb4dc3db0252dbc79db33d35923ba3d87fb7afc9b594",
+  "exports": [
+    "ExtensionPrinciple.Proofs.intervalIntegral_of_hasULaw",
+    "ExtensionPrinciple.Proofs.intervalIntegral_of_hasVLaw"
+  ],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_lines": [
+    "332-355",
+    "379-415"
+  ],
+  "parent_build": "PASS direct two-CPU compilation",
+  "axiom_check": "PASS two exports: propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS",
+  "required_corrections": [
+    "Corrected implicit subset argument application; binders/conclusions unchanged."
+  ],
+  "assigned_writer": "/root/monotonicity_writer (GPT-6 Luna high)",
+  "conditional_premises": "Actual slice and lawset segment certificates plus trace/rhs continuity, to be discharged by consumers from Source/domain geometry; interval integrability derived internally. Not root theorem assumptions."
+}

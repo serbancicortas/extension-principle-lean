@@ -1,0 +1,23 @@
+{
+  "packet": "P24a",
+  "scope": [
+    "P24"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.conformalCompatibility_of_untrappedSigns"
+  ],
+  "source_lines": [
+    "86-98",
+    "1946-1951"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/ConformalRecovery.lean": "b2329dabeda2377bc8301c0e27feb73c76835a89114b0228ab81fc495ca45dab"
+  },
+  "boundary": "Canonical positive square-root conformal compatibility derives algebraically from frozen UntrappedSigns onactualdomain. No independentC1Omega premise; source gives signs, preciseOmegaRecoveryfrozeninterface. Focusedvariant2/direct/expandedownexportstandardaxiomsEXIT0, parentguard/freshhashPASS and independentreadonly monotonicity_writer source/interfaceauditPASS. OnlyP24a accepted; compactrestriction nodeP24 remains open."
+}

@@ -1,0 +1,22 @@
+{
+  "packet": "P11s",
+  "scope": [
+    "P11"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.threshold_collar_radius_gap"
+  ],
+  "source_lines": [
+    "1047-1058"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/ThresholdCollarGap.lean": "97bfde6d93a5f5e53403d27a8454ad8b6e08872fb064d11e8317f5b6201e4811"
+  },
+  "boundary": "Internal local contradiction-branch algebra certifies radius gap and margin and derives epsilon/kappa range; no additional frozen premise."
+}

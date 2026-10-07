@@ -1,0 +1,27 @@
+{
+  "packet": "P11l",
+  "scope": [
+    "P11"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.scalarRatio_negatedScalarFields",
+    "ExtensionPrinciple.Proofs.alphaRatio_negatedScalarFields",
+    "ExtensionPrinciple.Proofs.shiftedScalar_negatedScalarFields",
+    "ExtensionPrinciple.Proofs.source_solution_negatedScalarFields",
+    "ExtensionPrinciple.Proofs.boundaryObservation_negatedScalarFields",
+    "ExtensionPrinciple.Proofs.chartShiftedBoundary_negatedScalarFields"
+  ],
+  "source_lines": [
+    "1109-1111"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/ScalarSignReversal.lean": "f5a95bc00b224be6c8439090af35a43e5e39e18118d02dd36391e4c1a0b35db5"
+  },
+  "boundary": "Internal scalar sign symmetry transports all ten explicit primitive laws and actual observation/shifted chart traces; no imported BV theorem proved or added premise."
+}

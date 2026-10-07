@@ -1,0 +1,22 @@
+{
+  "packet": "P09v",
+  "scope": [
+    "P09"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_collar_flux_bound"
+  ],
+  "source_lines": [
+    "1013-1019"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes",
+  "modules": {
+    "ExtensionPrinciple/Proofs/CollarFluxComparison.lean": "cb8a4c9403bac93e3e5a1ecbb7769513e52ab687fb0a707c3448de0769d79ae4"
+  },
+  "boundary": "Actual cylinder point and local collar gap; all internal energy and inverse-lapse estimates consumed as proofs."
+}

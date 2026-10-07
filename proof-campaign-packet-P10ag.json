@@ -1,0 +1,22 @@
+{
+  "packet": "P10ag",
+  "scope": [
+    "P10"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.intervalIntegral_div_radius_sq_of_hasDerivAt"
+  ],
+  "source_lines": [
+    "1143-1148"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SidewaysRadiusIntegral.lean": "3e04e0828703924e6eb7bac04cc6cdf2ce05b75beb2fd6cf85cd45ceff8b1207"
+  },
+  "boundary": "Reciprocal-radius primitive proved by FTC from continuity, positive radius and its derivative; integrability internal, no endpoint differentiation premise."
+}

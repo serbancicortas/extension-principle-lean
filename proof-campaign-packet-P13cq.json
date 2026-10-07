@@ -1,0 +1,22 @@
+{
+  "packet": "P13cq",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_outgoing_remainder_bound"
+  ],
+  "source_lines": [
+    "1367-1373"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingRemainderBound.lean": "b0d9d175c0db5999a3d6ed1254ddcbaab3ddfd8c7e0dc81cfe0741070929a815"
+  },
+  "boundary": "Actual outgoing remainder integral. Concrete extension agrees with Rem on certified S, accepted actual remainder bound and continuity discharge all CN test premises atq=-1/2. Exact16/5 M squared B r^-5/2. Focused/direct/expanded correct-export checks EXIT0, standard-only axioms, final freshbyte source/proof audit PASS. Whole P13 remains open."
+}

@@ -1,0 +1,22 @@
+{
+  "packet": "P14u",
+  "scope": [
+    "P14"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_leading_term_bound"
+  ],
+  "source_lines": [
+    "1421-1430"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassLeadingBound.lean": "801e86fc88a7d106cf84bff5a2b34b99cad3f2e0f7633216fe9b7b15ee0045da"
+  },
+  "boundary": "Independent unchanged-final-byte source audit PASS; actual P13 resolvent/closed extension and radial derivative, source cutoff and accepted charge give |leading|\u226418 Q M/r internally with \u03baK-only constant. Focused/direct/full expanded own-export standard-only axioms EXIT0. No estimate premise; all frozen/accepted guards PASS."
+}

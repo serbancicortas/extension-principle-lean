@@ -1,0 +1,28 @@
+{
+  "packet": "09e",
+  "scope": [
+    "P01",
+    "P07 infrastructure"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/DomainJointRegularity.lean",
+  "module_sha256": "d9941cd8db6353f710a1a0ac971fe40f21fdd50b5cc435759b3ef458c53af73e",
+  "exports": [
+    "ExtensionPrinciple.Proofs.puncturedTriangle_subset_domain",
+    "ExtensionPrinciple.Proofs.puncturedTriangle_mem_nhdsWithin_offAxis",
+    "ExtensionPrinciple.Proofs.source_radius_mass_C1On_puncturedPart",
+    "ExtensionPrinciple.Proofs.source_radius_mass_C1On_offAxis"
+  ],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_lines": [
+    "58-117",
+    "379-415",
+    "801-893"
+  ],
+  "parent_build": "PASS direct two-CPU compilation",
+  "axiom_check": "PASS four exports: propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS",
+  "assigned_writer": "orchestrator",
+  "conditional_premises": "Source regularity recovered on punctured part and off-axis locus; no futurecorner regularity premise or conclusion."
+}

@@ -1,0 +1,22 @@
+{
+  "packet": "P14aj",
+  "scope": [
+    "P14"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.annular_duration_profile_integral_bound"
+  ],
+  "source_lines": [
+    "1482-1489"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/monotonicity_writer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/AnnularDurationProfile.lean": "8614fd922de180af35a787d45dc379bf599fe6bf916221b43d57cf8d315eec5f"
+  },
+  "boundary": "Ordinary nonnegative constant-profile integration under the duration budget, with exact inner-radius=ell*M scaling to chi*H*(M/ell^3+E/ell^2). No order or H-sign premise is needed in this scalar helper; actual source conditions are discharged by the integration consumer. No source estimate made a root premise."
+}

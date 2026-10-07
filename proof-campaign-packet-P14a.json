@@ -1,0 +1,24 @@
+{
+  "packet": "P14a",
+  "scope": [
+    "P14"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.smallMassThetaDecompositionConstant",
+    "ExtensionPrinciple.Proofs.smallMassThetaDecompositionConstant_pos",
+    "ExtensionPrinciple.Proofs.source_smallMassVolterra_theta_over_lambda_decomposition"
+  ],
+  "source_lines": [
+    "1376-1388"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassThetaDecomposition.lean": "82341b4f0f86ee65751dc8b9254e6d4cb13eb00af024b5e10b5467361fcb2025"
+  },
+  "boundary": "Actual physical theta/lambda decomposition at certified S point, exact error-minus-Rem/r identity and K-only sum constant. Accepted P13 literal data and CV physical/incoming error consumed; positive radius internally derived. Focusedvariant2/direct/full3expanded exports+constantbody+all3axioms EXIT0 standard-only; final freshbyte independent source/proof audit PASS. Charge, Hardy and mass localization remain open; whole P14 IN_PROGRESS."
+}

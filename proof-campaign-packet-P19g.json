@@ -1,0 +1,22 @@
+{
+  "packet": "P19g",
+  "scope": [
+    "P19"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_smallExterior_weightedAlpha_ray_bound"
+  ],
+  "source_lines": [
+    "1764-1777"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallExteriorWeightedAlphaBound.lean": "0088a54a256978816599c62df09444046905bb822ed585c3f75fb9833ab57b1e"
+  },
+  "boundary": "Actual small-exterior weighted-alpha ray bound from exact explicit BV52 identity and produced P06/P19 estimates; constant precedes ray parameters."
+}

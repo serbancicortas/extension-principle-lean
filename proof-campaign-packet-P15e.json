@@ -1,0 +1,22 @@
+{
+  "packet": "P15e",
+  "scope": [
+    "P15"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.exists_small_mass_observation_scale"
+  ],
+  "source_lines": [
+    "1505-1519"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassObservationScale.lean": "9565a3d9b63a1fe54d8dd06f597031b4375f5c6672976fdb7a97fc3e2eb6f788"
+  },
+  "boundary": "Actual threshold scalar scale selection consumes proved P11 orders and cubic-log limit; produces positive q and H, q<=e*ell and strict chi*H/ell^3<q/4 before source data."
+}

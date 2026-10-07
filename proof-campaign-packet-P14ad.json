@@ -1,0 +1,22 @@
+{
+  "packet": "P14ad",
+  "scope": [
+    "P14"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.weighted_scalar_flux_error_bound"
+  ],
+  "source_lines": [
+    "1455-1489"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS independent review bound to the recorded final module bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/WeightedScalarFluxArithmetic.lean": "7c5a914a9b159312d7c43eb8dbc425c2820bd91ab9b680e2bf42a18f50e1f1be"
+  },
+  "boundary": "Ordinary exact two-lapse weighted quadratic estimate; rate/error premises are generic scalars discharged by actual source producers in later integration. No source estimate added to root or frozen proposition."
+}

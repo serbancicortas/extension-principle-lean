@@ -1,0 +1,22 @@
+{
+  "packet": "P13ba",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_radial_resolvent_bound"
+  ],
+  "source_lines": [
+    "1313-1319"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassVolterraRadialEstimate.lean": "ac3d682f3f59edc0159992c79b32b451bf1fe61b68fcbb19021cca2e2db08a23"
+  },
+  "boundary": "Actual incoming coefficient divided by internally produced rate bounded0to16M/r\u00b2. Certified derivative interpretation separately proved P13az; no source estimate assumed."
+}

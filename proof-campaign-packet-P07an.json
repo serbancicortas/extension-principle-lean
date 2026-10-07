@@ -1,0 +1,22 @@
+{
+  "packet": "P07an",
+  "scope": [
+    "P07"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/CylinderChartAxis.lean",
+  "module_sha256": "bdb0272cb7bab9cca556a29021552027ed9fcf8fbd7165bfe388c22b5a249304",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_chartAxis_properties"
+  ],
+  "source_lines": [
+    "824-850",
+    "1199-1211"
+  ],
+  "parent_build": "PASS focusedcompilation/expanded standard-onlyaxioms CPU2wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exactfinalhash",
+  "conditional_premises": "Source/cylinder/interval typing only, except entered-ray helper explicitly consumes already-proved P03 RayGeometry. No new root hypothesis. Whole P07 closure remains pending."
+}

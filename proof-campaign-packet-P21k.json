@@ -1,0 +1,23 @@
+{
+  "packet": "P21k",
+  "scope": [
+    "P21"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusEnvelope_tendsto_zero",
+    "ExtensionPrinciple.Proofs.source_crossingSet_nonempty_bddBelow"
+  ],
+  "source_lines": [
+    "1859-1868"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/EnvelopeCrossingExistence.lean": "495fce72aa87e4cf7424f6668949f85a67a270f83d6c15bad6755f57a47c890e"
+  },
+  "boundary": "Envelope limit and actual certified positive-threshold crossing sets from proved rate and nontrivial punctured filter; independent final-byte review PASS."
+}

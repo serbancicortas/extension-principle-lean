@@ -1,0 +1,22 @@
+{
+  "packet": "P13d",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_incomingLapse_bound"
+  ],
+  "source_lines": [
+    "1249-1258"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassIncomingLapse.lean": "6777d6494d8a7e52b27d891102b5154db35fbf47a4bd4e72eedf92e3bc04159b"
+  },
+  "boundary": "Actual entered-ray incoming lapse comparison from produced P12 mass envelope, explicit source differential laws and internally certified segment."
+}

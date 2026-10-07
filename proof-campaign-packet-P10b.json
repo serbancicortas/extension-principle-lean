@@ -1,0 +1,24 @@
+{
+  "packet": "P10b",
+  "scope": [
+    "P10"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.shiftedScalarIncomingDerivative_vLaw_eq_neg_sidewaysWavePotential0"
+  ],
+  "source_lines": [
+    "379-415",
+    "908-910",
+    "1110-1119"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SidewaysIncomingWave.lean": "7248893fb044270184dcbd1ca25e4670a802809e20e69707d99b0eab6e1aea4a"
+  },
+  "boundary": "Symmetric actual-slice mixed wave law derived internally from primitive NuV, ScalarV and ZetaV, without C2 data."
+}

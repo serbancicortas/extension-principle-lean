@@ -1,0 +1,22 @@
+{
+  "packet": "P13cr",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_incoming_error_bound"
+  ],
+  "source_lines": [
+    "1352-1366"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassVolterraIncomingErrorBound.lean": "6c4a7857c1baad58502b72bd53e1ec4a768229693348de67a32fca07cee4cd1c"
+  },
+  "boundary": "Full actual incoming coordinate error estimate from original CC scalar integral identity. Source C0 yields all three interval integrabilities; accepted primitive, charge, absorbedRem bounds consumed via exact integral split and triangle inequality. No estimates assumed and no remainder inequality differentiated. Focusedvariant2/expanded correct-export axiom checks EXIT0, standard axioms only, final freshbyte independent source/proof audit PASS. Whole P13 remains open until radial normalization, K-only constant order and outgoing assembly."
+}

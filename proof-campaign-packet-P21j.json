@@ -1,0 +1,22 @@
+{
+  "packet": "P21j",
+  "scope": [
+    "P21"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.right_continuous_threshold_infimum"
+  ],
+  "source_lines": [
+    "1859-1874"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/RightContinuousThresholdCrossing.lean": "bfaaf3971a99d917a9e4ef350b7c0e1f19d2cba70cd3662d7d5a0abef21e9951"
+  },
+  "boundary": "Attained interior first threshold of certified nonempty literal set, with all earlier times above threshold; independent final-byte review PASS."
+}

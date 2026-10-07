@@ -1,0 +1,25 @@
+{
+  "packet": "05a",
+  "scope": [
+    "P02"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/ReducedIdentities.lean",
+  "module_sha256": "f1ac58878b495d90db7b01467f0b62ea327d176d3aa0fee237ad124ef1e00429",
+  "exports": [
+    "ExtensionPrinciple.Proofs.mu_eq_mass_ratio_on",
+    "ExtensionPrinciple.Proofs.muULaw_from_source",
+    "ExtensionPrinciple.Proofs.muVLaw_from_source",
+    "ExtensionPrinciple.Proofs.logOneSubMuULaw_from_source"
+  ],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_lines": [
+    "58-117",
+    "379-415"
+  ],
+  "parent_build": "PASS direct two-CPU compilation",
+  "axiom_check": "PASS all four: propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS",
+  "required_corrections": []
+}

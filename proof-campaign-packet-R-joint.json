@@ -1,0 +1,23 @@
+{
+  "packet": "R-joint",
+  "scope": [
+    "R-joint"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.uniformly_bounded_blueshift_and_continuation_proved"
+  ],
+  "source_lines": [
+    "119-128",
+    "1924-1963"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/Main.lean": "62b3ff7e417a268ab06d55ad96a9b4b2b3a9819d5a7ee3c5803f63bd90a3516f"
+  },
+  "boundary": "Final exact joint root independently audited: all21 unchanged frozen inputs; derived decay via proved root and continuation via P26 with explicit BV51/BV31; all8 keystone seals checked; EXCESS0."
+}

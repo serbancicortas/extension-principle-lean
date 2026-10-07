@@ -1,0 +1,21 @@
+{
+  "packet": "P04m2",
+  "scope": [
+    "P04"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/ScalarConcentration.lean",
+  "module_sha256": "dc00a125d3ea0e2f9b7fbc766bb40a4f1f975b9a1dd5125bcfd2932f0e650fe0",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.selectedWedge_scalar_concentration"
+  ],
+  "source_lines": [
+    "683-697"
+  ],
+  "parent_build": "PASS parent fresh direct and expanded binder/standard-only axiom probe; worker target PASS via two-CPU wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS current exact hash",
+  "conditional_premises": "Actual strip, max equality and variation certificate are internal width/maximizer outputs, to be supplied by pending full theta consumer. Source mass cap and nonnegative endpoint mass proved internally; only positive factors cancelled."
+}

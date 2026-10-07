@@ -1,0 +1,23 @@
+{
+  "packet": "R-decay",
+  "scope": [
+    "R-decay"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.uniformly_bounded_blueshift_implies_mu_decay_proved"
+  ],
+  "source_lines": [
+    "119-128",
+    "1886-1922"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/Decay.lean": "7d794bbfe8c137a2fa6172cff32420dbce17a4d13f0b74b47a80574806ca94c0"
+  },
+  "boundary": "Exact frozen decay root compiled and independently audited with SOURCE3 STANDING16 TYPING2 EXCESS0; all estimates internally produced, fixed geometry and same actual cylinder budget/witness; explicit BV410a/BV52 only, no BV51/BV31."
+}

@@ -1,0 +1,24 @@
+{
+  "packet": "P10ab",
+  "scope": [
+    "P10"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_stopped_chartMass_continuousOn",
+    "ExtensionPrinciple.Proofs.radiusCylinder_chartMass_partialDerivative"
+  ],
+  "source_lines": [
+    "902-903",
+    "1143-1148"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SidewaysChartMass.lean": "49840b56864eab74c377d25a812ef14fe8013ca7acdebd0c9616ef9cae6708c9"
+  },
+  "boundary": "Actual mass is continuous on the stopped source chart and its incoming chart derivative is derived from the explicit primitive MassV law with the actual inverse Jacobian."
+}

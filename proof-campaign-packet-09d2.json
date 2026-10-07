@@ -1,0 +1,25 @@
+{
+  "packet": "09d2",
+  "scope": [
+    "P01"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/JointMassBoundary.lean",
+  "module_sha256": "dea149d496f59041011f5d4de333f723b54be6442de300d260399a3257cc572d",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_mass_hasFDerivWithinAt_clippedTriangle",
+    "ExtensionPrinciple.Proofs.source_mass_hasFDerivWithinAt_originalTriangle",
+    "ExtensionPrinciple.Proofs.source_mass_C1On_originalTriangle"
+  ],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_lines": [
+    "58-117",
+    "332-415"
+  ],
+  "parent_build": "PASS direct two-CPU compilation",
+  "axiom_check": "PASS three exports: propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS",
+  "required_corrections": [],
+  "assigned_writer": "/root/monotonicity_writer (GPT-6 Luna high)"
+}

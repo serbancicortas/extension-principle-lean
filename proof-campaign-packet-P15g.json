@@ -1,0 +1,22 @@
+{
+  "packet": "P15g",
+  "scope": [
+    "P15"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.exists_small_mass_observation_smallness"
+  ],
+  "source_lines": [
+    "1515-1535"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassObservationSmallness.lean": "79ea5e08d907314cd7175a174e4f243b5c02245264d706821ef3e80e3e7527c9"
+  },
+  "boundary": "Concrete positive min choices shrink numerical epsilon/delta base parameters, meet radius and duration budgets, and make observation-error coefficient strictly below q/4. Ordinary scalar conditions only."
+}

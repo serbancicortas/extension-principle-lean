@@ -1,0 +1,23 @@
+{
+  "packet": "P10c",
+  "scope": [
+    "P10"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.shiftedScalarIncomingDerivative_v_integral"
+  ],
+  "source_lines": [
+    "908-910",
+    "1110-1119"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SidewaysWaveIntegral.lean": "4dc96416dd069a32a05dcac331e9d8862de0bda96519df4db98f57cd8f58f30d"
+  },
+  "boundary": "Once-integrated actual mixed wave law with continuity/integrability internally derived on compact off-axis segment; normalized transport and Volterra remain unfinished."
+}

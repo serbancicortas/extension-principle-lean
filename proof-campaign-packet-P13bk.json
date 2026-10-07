@@ -1,0 +1,23 @@
+{
+  "packet": "P13bk",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.smallMassVolterraRemainder",
+    "ExtensionPrinciple.Proofs.smallMassVolterraRemainder_apply"
+  ],
+  "source_lines": [
+    "1320-1326"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassVolterraRemainder.lean": "f0c4cc2be098fb8610ec62a8137bd280a0ba81871ca4be2d85a1917827710ef7"
+  },
+  "boundary": "Literal continuous source remainder on certified S, with full formula characterization. Source term continuity and unique constructed W internally justify object; no assumed R property or estimate."
+}

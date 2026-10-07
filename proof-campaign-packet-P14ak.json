@@ -1,0 +1,23 @@
+{
+  "packet": "P14ak",
+  "scope": [
+    "P14"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_nested_boundary_observation_continuity"
+  ],
+  "source_lines": [
+    "801-850",
+    "1460-1489"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/NestedBoundaryObservationContinuity.lean": "65b7d506ddbf2b4fd3ee4b99c49732a52d22f50f41309d42351cac9c4559f6b7"
+  },
+  "boundary": "Actual inverse continuity, mapping into native nested label interval, right-inverse identity and literal nested observation density continuity derived from source regularity and signs. No radius/rate/curve/estimate premise; all traces stay on certified intervals. Integration consumer remains pending."
+}

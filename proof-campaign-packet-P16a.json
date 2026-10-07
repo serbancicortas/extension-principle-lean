@@ -1,0 +1,22 @@
+{
+  "packet": "P16a",
+  "scope": [
+    "P16"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_initial_shifted_energy_bounds"
+  ],
+  "source_lines": [
+    "1558-1563"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/FullEnergyInitialBounds.lean": "0d4d46606e7e0ed226aefaa04115e23d6be11a97f62a39c6976bbae96935cd43"
+  },
+  "boundary": "Initial shifted-energy/mass/scalar bounds and actual zero-time chart identity derived from source signs, geometry and accepted logarithmic inequality. Conditional branch premises supplied by later case split; no new root assumptions. Full P16 remains open."
+}

@@ -1,0 +1,23 @@
+{
+  "packet": "P03h1",
+  "scope": [
+    "P03",
+    "P07 shared infrastructure"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/CylinderBoundaryContinuity.lean",
+  "module_sha256": "64726db5ea028d2d0b1ddc8d63987572b7711435478d983c479edec7abcedf32",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_boundary_continuousOn"
+  ],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_lines": [
+    "487-492"
+  ],
+  "parent_build": "PASS direct two-CPU compilation",
+  "axiom_check": "PASS both exports: propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS",
+  "assigned_writer": "/root/monotonicity_writer",
+  "conditional_premises": "SourceSolution and IsRadiusCylinder only. Compact level graph and strict radius monotonicity prove continuity on the complete certified interval."
+}

@@ -1,0 +1,21 @@
+{
+  "packet": "P04h3",
+  "scope": [
+    "P04"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/ScalarCoefficientComparison.lean",
+  "module_sha256": "556a5c5b178a4fa33ec28b9d63f7b3e7d879e55957edc4657260dc97097e71f2",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.selectedWedge_coefficient_difference_bounds"
+  ],
+  "source_lines": [
+    "606-616"
+  ],
+  "parent_build": "PASS direct and target via two-CPU wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS final hash; joint constants and actual segments preserved",
+  "conditional_premises": "Only local theta bootstrap bound, SourceSolution, proved P03 geometry and source-local width. Conditional estimate consumed internally by later strip bootstrap, no new root input."
+}

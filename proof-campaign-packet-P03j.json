@@ -1,0 +1,24 @@
+{
+  "packet": "P03j",
+  "scope": [
+    "P03",
+    "P07 shared infrastructure"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/CylinderRayComparison.lean",
+  "module_sha256": "491fb7865328a83a99875db49dd2545b78c47dd3f186f18d563d4c7e338ad4c0",
+  "exports": [
+    "ExtensionPrinciple.Proofs.pointwiseGeometry_cylinder_ray_lapse_bound",
+    "ExtensionPrinciple.Proofs.pointwiseGeometry_cylinder_radial_width_bound"
+  ],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_lines": [
+    "487-492"
+  ],
+  "parent_build": "PASS direct two-CPU compilation",
+  "axiom_check": "PASS both exports: propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS",
+  "assigned_writer": "orchestrator",
+  "conditional_premises": "PointwiseGeometry is the internally proved P03f certificate, never a root premise. Actual radial FTC and certified cylinder support discharge the geometric conclusions."
+}

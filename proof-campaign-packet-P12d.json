@@ -1,0 +1,22 @@
+{
+  "packet": "P12d",
+  "scope": [
+    "P12"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_energy_change_le_observation"
+  ],
+  "source_lines": [
+    "1184-1197"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallObservationEnergyControl.lean": "34e03c17f21eb193ff0b3f1ae9b63c94417b9fbd14d11ce00c85604f61767c01"
+  },
+  "boundary": "Actual shifted-energy absolute change is bounded by complete source boundary observation; all trace/chart regularity produced internally."
+}

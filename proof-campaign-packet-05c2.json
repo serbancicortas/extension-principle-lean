@@ -1,0 +1,24 @@
+{
+  "packet": "05c2",
+  "scope": [
+    "P02"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/LapseIdentities.lean",
+  "module_sha256": "c48bd65f0ac1caa59c224cebaf555f6839bff9addef0d2a3fde526f39ef8903f",
+  "exports": [
+    "ExtensionPrinciple.Proofs.log_oneMinusMu_uLaw_on_domain",
+    "ExtensionPrinciple.Proofs.log_negNu_over_oneMinusMu_radialDerivative_on_domain",
+    "ExtensionPrinciple.Proofs.focusingRadialExpressionDerivative_on_domain"
+  ],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "source_lines": [
+    "58-117",
+    "379-415"
+  ],
+  "parent_build": "PASS direct two-CPU compilation",
+  "axiom_check": "PASS three exports: propext, Classical.choice, Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS",
+  "required_corrections": []
+}

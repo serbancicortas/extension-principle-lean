@@ -1,0 +1,22 @@
+{
+  "packet": "P13bo",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_charge_forcing_bound"
+  ],
+  "source_lines": [
+    "1335-1340"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassVolterraChargeForcing.lean": "1fac972536837b5635e987121930abb8033c9df1723b0b7153b41849536680a9"
+  },
+  "boundary": "Actual charge forcing from produced late-time increment W bounds nonnegative kernel and finite-age moment. Comparison restricted to closed S intersect sigma<=s; no source estimate assumed."
+}

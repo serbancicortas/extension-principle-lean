@@ -1,0 +1,22 @@
+{
+  "packet": "P11m",
+  "scope": [
+    "P11"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.interval_small_initial_trace_square_bound"
+  ],
+  "source_lines": [
+    "1086-1103"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/ThresholdSmallScalarIntegral.lean": "bd141ffc087d5902a75a1a9ed0d86c7e74fee6f629924fa8997f5a09a1b3e0a6"
+  },
+  "boundary": "Exact internal small-initial-trace Cauchy\u2013Schwarz estimate; primitive and branch initial bound remain source-consumer obligations, not frozen premises."
+}

@@ -1,0 +1,21 @@
+{
+  "packet": "P07l",
+  "scope": [
+    "P07"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/CylinderChartNormalization.lean",
+  "module_sha256": "bd01f9bc05e2e54ea6cfe8b83db4a3c3d76976f80af378f7576b92c88c58d04e",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_chart_boundary_normalization"
+  ],
+  "source_lines": [
+    "824-850"
+  ],
+  "parent_build": "PASS root target and expanded axiom probe via two-CPU wrapper",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS current exact hash",
+  "conditional_premises": "Only actual source+certified cylinder. Positive extension and matching/normalization internally derived. Lapse quotient rates not yet a transformed-solution derivative claim."
+}

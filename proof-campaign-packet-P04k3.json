@@ -1,0 +1,21 @@
+{
+  "packet": "P04k3",
+  "scope": [
+    "P04"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/SelectedThetaFTC.lean",
+  "module_sha256": "b88148d05efecd0caeacba4f923ba755cd0cb993f1804e4de83f8611337fbcdd",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_theta_ray_integral_closed"
+  ],
+  "source_lines": [
+    "632-654"
+  ],
+  "parent_build": "PASS parent target via two-CPU wrapper and final three-export axiom probe",
+  "axiom_check": "PASS propext Classical.choice Quot.sound only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS current exact hash",
+  "conditional_premises": "Actual off-axis compact segments; primitive theta law consumed explicitly. Any rectangular theta bound remains an internal bootstrap premise. No new root hypothesis."
+}

@@ -1,0 +1,22 @@
+{
+  "packet": "P13ca",
+  "scope": [
+    "P13"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_smallMassVolterraRegion_shiftedBoundary_derivative_formula"
+  ],
+  "source_lines": [
+    "1342-1348"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassVolterraOutgoingScalarDerivative.lean": "de387e97f6ef50fcf19940b8c36d23259d5653c7719dd6f99769d6ff211e3fb9"
+  },
+  "boundary": "Original outgoing integral formula as actual within-derivative of source boundary trace. No inequality for R differentiated. Focused/probe EXIT0, standard-only axioms, final independent fresh-byte audit PASS. Whole P13 open."
+}

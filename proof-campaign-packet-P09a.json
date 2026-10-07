@@ -1,0 +1,28 @@
+{
+  "packet": "P09a",
+  "scope": [
+    "P09"
+  ],
+  "whole_nodes_closed": [],
+  "module": "ExtensionPrinciple/Proofs/CollarFluxBounds.lean",
+  "module_sha256": "f024a5b2330b54df66d9fc76c6c7789c6e94892157edd0b83599b355d421b3f4",
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.radiusCylinder_boundaryFlux_densities_continuous_nonnegative",
+    "ExtensionPrinciple.Proofs.radiusCylinder_boundaryMass_balance"
+  ],
+  "source_lines": [
+    "801-850",
+    "897-929",
+    "949-979"
+  ],
+  "parent_build": "PASS focusedCPU2build and expandedstandardonlyaxiomprobe",
+  "axiom_check": "PASS standardonly",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exactfinalhash",
+  "conditional_premises": "Only SourceSolution and actual radius cylinder, certified subinterval endpoints; all regularity/integrability/nonnegative flux facts produced internally.",
+  "definitions": [
+    "ExtensionPrinciple.Proofs.radiusCylinderIncomingFluxDensity",
+    "ExtensionPrinciple.Proofs.radiusCylinderOutgoingFluxDensity"
+  ]
+}

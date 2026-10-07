@@ -1,0 +1,23 @@
+{
+  "packet": "P14y",
+  "scope": [
+    "P14"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.smallMass_retention_from_outer_bounds",
+    "ExtensionPrinciple.Proofs.smallMass_retention_parameters"
+  ],
+  "source_lines": [
+    "1444-1454"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/monotonicity_writer",
+  "source_and_proof_review": "PASS independent review bound to the recorded final module bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassRetentionArithmetic.lean": "7be3f55b77d39a5e7086ac94ac129b25fff7119a20d5ed1128f2ff75c1003a76"
+  },
+  "boundary": "Ordinary retained-mass arithmetic and ordered ell/epsilon/delta choices; scalar estimate premises must be discharged by actual source producers. Source assembly will halve epsilon for strict b<L. No new root premise or whole-node closure."
+}

@@ -1,0 +1,24 @@
+{
+  "packet": "P14ag",
+  "scope": [
+    "P14"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_outer_diagonal_partial_energy"
+  ],
+  "source_lines": [
+    "801-850",
+    "1137-1140",
+    "1476-1482"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS independent review bound to the recorded final module bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/OuterTangentialPartialEnergy.lean": "16995bc9477888c7bc276a20ca076f3705850acbcabef9761bb39cf1c2e59834"
+  },
+  "boundary": "Actual outer diagonal derivative energy on every certified subinterval bounded by twice full source observation. G-beta identity derived by within-derivative uniqueness on nondegenerate full interval; continuity, integrability and nonnegative observation tails proved internally, no estimate premise."
+}

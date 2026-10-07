@@ -1,0 +1,22 @@
+{
+  "packet": "P14t",
+  "scope": [
+    "P14"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_small_observation_outer_boundary_energy"
+  ],
+  "source_lines": [
+    "1421-1430"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/packet_reviewer",
+  "source_and_proof_review": "PASS exact final bytes unchanged from preliminary compiled identity",
+  "modules": {
+    "ExtensionPrinciple/Proofs/SmallMassOuterBoundaryEnergy.lean": "9449b0e7a28fc5505eaad0e94a737d425b992d861368c63081f0d4725e37ed4b"
+  },
+  "boundary": "Independent final-byte audit PASS; full b..L actual boundary derivative energy\u22642E via one global inverse, source-produced rate-half bound and certified \u03b2 interval0T, includes b=L. Focused/direct/full expanded own-export standard-only axioms EXIT0. No transport/rate/energy estimate premise."
+}

@@ -1,0 +1,22 @@
+{
+  "packet": "P17j",
+  "scope": [
+    "P17"
+  ],
+  "whole_nodes_closed": [],
+  "source_sha256": "d72ca1ad418e9cde39301519fcbbff0bc7cd14fad216275f295734231726ef37",
+  "exports": [
+    "ExtensionPrinciple.Proofs.source_radiusCylinder_intrinsic_energy_flux_balance"
+  ],
+  "source_lines": [
+    "1626-1651"
+  ],
+  "parent_build": "PASS focused two-CPU target and expanded binder/axiom probe",
+  "axiom_check": "PASS standard only",
+  "independent_reviewer": "/root/monotonicity_writer",
+  "source_and_proof_review": "PASS independent review bound to recorded final bytes and latest pinned TeX",
+  "modules": {
+    "ExtensionPrinciple/Proofs/IntrinsicEnergyFluxBalance.lean": "e863e98bade21af5488bc328d667cf046d59db736b5b1a3add184ebde4361cc5"
+  },
+  "boundary": "Exact native energy change equals actual work minus literal Icc flux over2, consuming proved P08 identity with loss algebra and internal integrability; no law premise."
+}
